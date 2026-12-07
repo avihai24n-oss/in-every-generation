@@ -7,6 +7,7 @@
 | `dashboard.html` | הדשבורד: התוכן נמצא בבלוק `PROJECT` בראש הקובץ |
 | `script.html` | התסריט: אנגלית, עברית, פרקים ועברית מעודכן (`UPDATED`) |
 | `materials/` | התסריט המקורי של הלקוח |
+| `israel/index.html` | הדשבורד של הסרט על ישראל (The Story of Israel), עם `israel/synopsis.html`. עותק של הסינופסיס מ-`docs/shoah-101-israel/synopsis-israel-film-v5.html`: עורכים שם ומעתיקים לכאן |
 | `index.html` | דף התסריט המקורי, בלי השינויים. נשאר בכתובת הישנה |
 
 הריפו ציבורי, והתסריט של הלקוח עוד לא יצא: לא להפיץ את הקישורים.
