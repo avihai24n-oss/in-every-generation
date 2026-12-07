@@ -4,7 +4,8 @@
 
 | קובץ | מה זה |
 |---|---|
-| `dashboard.html` | הדשבורד: התוכן נמצא בבלוק `PROJECT` בראש הקובץ |
+| `dashboard.html` | הדשבורד של The Story of Israel (מ-7.12.2026): עותק של `israel/index.html`, והסינופסיס נטען מ-`israel/synopsis.html`. שינוי בדשבורד של ישראל = לעדכן את שני הקבצים |
+| `in-every-generation.html` | הדשבורד הקודם של In Every Generation, שמור כמו שהיה |
 | `script.html` | התסריט: אנגלית, עברית, פרקים ועברית מעודכן (`UPDATED`) |
 | `materials/` | התסריט המקורי של הלקוח |
 | `israel/index.html` | הדשבורד של הסרט על ישראל (The Story of Israel), עם `israel/synopsis.html`. עותק של הסינופסיס מ-`docs/shoah-101-israel/synopsis-israel-film-v5.html`: עורכים שם ומעתיקים לכאן |
