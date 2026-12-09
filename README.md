@@ -4,7 +4,8 @@
 
 | קובץ | מה זה |
 |---|---|
-| `dashboard.html` | הדשבורד של The Story of Israel (מ-7.12.2026): עותק של `israel/index.html`, והסינופסיס נטען מ-`israel/synopsis.html`. שינוי בדשבורד של ישראל = לעדכן את שני הקבצים |
+| `dashboard.html` | הפניה ל-`israel/index.html` (מ-9.12.2026). הלינק הישן ממשיך לעבוד, ויש רק עותק אחד של הדשבורד |
+| `israel/collab.js` | הערות בלייב על שוטים, דמויות ולוקיישנים (`israel/comments.json`), שמירה, ובשרת המקומי גם "משוך" ו"דחוף לאוויר". השרת: `scripts/dashboard_server.py` (פורט 8642) |
 | `in-every-generation.html` | הדשבורד הקודם של In Every Generation, שמור כמו שהיה |
 | `script.html` | התסריט: אנגלית, עברית, פרקים ועברית מעודכן (`UPDATED`) |
 | `materials/` | התסריט המקורי של הלקוח |

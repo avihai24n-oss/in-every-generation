@@ -57,14 +57,15 @@ details ul{margin:4px 0 8px}
   <span class="state" id="state"></span>
   <span class="sp"></span>
   <button type="button" id="reset" title="מבטל את מה שסימנת בדפדפן הזה וחוזר לבחירה שכולם רואים">חזרה לבחירה המשותפת</button>
-  <button type="button" class="main" id="copy" title="מעתיק את רשימת הבחירה. שולחים לקלוד, והוא שומר אותה לכולם">העתק בחירה לשמירה</button>
+  <button type="button" class="main" id="copy" title="שומר את הבחירה כך שכל מי שפותח את הדשבורד יראה אותה">💾 שמירה לכולם</button>
   <a href="index.html#elements">← לדשבורד</a>
 </div>
 <main>
-  <p class="lead">מסמנים ✓ על כל תמונה שצריכה להיכנס לרפרנסים. התמונות המסומנות מופיעות בדשבורד, בטאב הלוקיישנים, בכפתור "ראה רפרנסים" בתוך הכרטיס של הלוקיישן. הסימון נשמר מיד בדפדפן הזה. כדי שגם עידו יראה: "העתק בחירה לשמירה", ושולחים לקלוד.</p>
+  <p class="lead">מסמנים ✓ על כל תמונה שצריכה להיכנס לרפרנסים. התמונות המסומנות מופיעות בדשבורד, בטאב הלוקיישנים, בכפתור "ראה רפרנסים" בתוך הכרטיס של הלוקיישן. הסימון נשמר מיד בדפדפן הזה. כדי שגם עידו יראה: "💾 שמירה לכולם". בשרת המקומי זה נשמר במחשב, ועולה לאוויר עם "⬆ דחוף לאוויר".</p>
   <div id="root"></div>
 </main>
 <div class="toast" id="toast"></div>
+<script src="collab.js"></script>
 <script src="research/data.js"></script>
 <script src="research/refs.js"></script>
 <script>
@@ -122,8 +123,13 @@ details ul{margin:4px 0 8px}
     localStorage.removeItem(KEY); local = null; sel = new Set(SHARED); paint(); toast('חזרת לבחירה המשותפת');
   });
   document.getElementById('copy').addEventListener('click', function () {
-    var txt = 'רפרנסים שנבחרו (' + sel.size + '): ' + JSON.stringify(Array.from(sel).sort());
-    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { toast('הועתק. עכשיו שולחים לקלוד'); }, function () { prompt('להעתיק ולשלוח לקלוד:', txt); });
+    var C = window.COLLAB, ids = Array.from(sel).sort(), path = 'israel/research/refs.js', btn = this;
+    var text = 'window.RESEARCH_REFS = ' + JSON.stringify(ids) + ';\n';
+    btn.disabled = true; toast('שומר…');
+    C.loadFile(path).then(function (f) { return C.saveFile(path, text, f && f.sha, 'Save reference selection from the research page'); }).then(function () {
+      SHARED = ids; localStorage.removeItem(KEY); local = null; status();
+      toast(C.local ? 'נשמר במחשב ✓ לאוויר: ⬆ דחוף לאוויר' : 'נשמר ✓ כולם יראו את הבחירה הזאת');
+    }).catch(function (e) { toast(e.code === 'cancel' ? 'לא נשמר' : 'השמירה נכשלה: ' + e.message); }).then(function () { btn.disabled = false; });
   });
   paint();
 })();
