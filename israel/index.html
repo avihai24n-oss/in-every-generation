@@ -683,7 +683,7 @@ const PROJECT = {
   function cardRefs(path) {
     var ids = new Set(refIds()), parts = [], has = false;
     ((window.RESEARCH || {}).stations || []).forEach(function (st) { st.parts.forEach(function (p) {
-      if ((p.cards || []).indexOf(path) >= 0) { has = true; var ims = p.images.filter(function (im) { return ids.has(im.id); }); if (ims.length) parts.push({ p: p, ims: ims }); }
+      if ((p.cards || []).indexOf(path) >= 0) { has = true; var ims = p.images.filter(function (im) { return im.pinned || ids.has(im.id); }); if (ims.length) parts.push({ p: p, ims: ims }); }
     }); });
     return { has: has, parts: parts, n: parts.reduce(function (a, x) { return a + x.ims.length; }, 0) };
   }

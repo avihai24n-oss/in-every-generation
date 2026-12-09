@@ -63,7 +63,8 @@ window.RESEARCH = {
        "credit": "J. Fontana, ציור דיו ושטיפה, AGAD Warszawa F.402 T.453 Nr.6; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(J._Fontana,_1769-78).jpg",
        "use": "שוט פתיחה של העיר, מבנה הנוף, היחס בין עץ לאבן, צפיפות הבתים",
-       "caveat": "שרטוט מלפני עידן זוריץ' (כ-30 שנה לפני 1808). הראטושה, שורות המסחר והארמון של זוריץ' עדיין לא מופיעים"
+       "caveat": "שרטוט מלפני עידן זוריץ' (כ-30 שנה לפני 1808). הראטושה, שורות המסחר והארמון של זוריץ' עדיין לא מופיעים",
+       "pinned": false
       },
       {
        "id": "S2-A02",
@@ -76,7 +77,8 @@ window.RESEARCH = {
        "credit": "J. Fontana, ציור דיו ושטיפה, AGAD Warszawa F.402 T.453 Nr.6; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(J._Fontana,_1769-78).jpg",
        "use": "רחוב מרכזי, גובה הבניינים, גגות, הגשר",
-       "caveat": "חיתוך שלנו מהפנורמה ברזולוציה מלאה"
+       "caveat": "חיתוך שלנו מהפנורמה ברזולוציה מלאה",
+       "pinned": false
       },
       {
        "id": "S2-A03",
@@ -89,7 +91,8 @@ window.RESEARCH = {
        "credit": "J. Fontana, ציור דיו ושטיפה, AGAD Warszawa F.402 T.453 Nr.6; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(J._Fontana,_1769-78).jpg",
        "use": "יציאה מהעיר, הדרך החוצה, שוט עזיבה",
-       "caveat": "חיתוך מהפנורמה. לא ידוע אם השער עוד עמד ב-1808"
+       "caveat": "חיתוך מהפנורמה. לא ידוע אם השער עוד עמד ב-1808",
+       "pinned": false
       },
       {
        "id": "S2-A04",
@@ -102,7 +105,8 @@ window.RESEARCH = {
        "credit": "J. Fontana, ציור דיו ושטיפה, AGAD Warszawa F.402 T.453 Nr.6; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(J._Fontana,_1769-78).jpg",
        "use": "המרקם הכללי של העיר: נמוך, עץ, חקלאי למחצה",
-       "caveat": "חיתוך מהפנורמה"
+       "caveat": "חיתוך מהפנורמה",
+       "pinned": false
       },
       {
        "id": "S2-A05",
@@ -115,7 +119,8 @@ window.RESEARCH = {
        "credit": "J. Fontana, ציור דיו ושטיפה, AGAD Warszawa F.402 T.453 Nr.6; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(J._Fontana,_1769-78).jpg",
        "use": "מושב בעל העיר, הרקע האריסטוקרטי של שקלוב",
-       "caveat": "זה הבניין שלפני זוריץ'. הארמון של זוריץ' נבנה אחרי 1778"
+       "caveat": "זה הבניין שלפני זוריץ'. הארמון של זוריץ' נבנה אחרי 1778",
+       "pinned": false
       },
       {
        "id": "S2-A06",
@@ -128,7 +133,8 @@ window.RESEARCH = {
        "credit": "לא ידוע. פורסם אצל В.А. Чантурия, История архитектуры Белоруссии, Минск 1977; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ._Шклоў_(XIX).jpg",
        "use": "מבנים ממלכתיים בסגנון 'עידן זוריץ'' (טיח בהיר, עמודים, גג גבוה)",
-       "caveat": "שרטוט אדריכלי, לא מבט אמיתי. התאריך המדויק לא ידוע"
+       "caveat": "שרטוט אדריכלי, לא מבט אמיתי. התאריך המדויק לא ידוע",
+       "pinned": false
       },
       {
        "id": "S2-A07",
@@ -141,7 +147,8 @@ window.RESEARCH = {
        "credit": "לא ידוע, גלויה (delcampe.net); Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ,_Rynak._Шклоў,_Рынак_(1918).jpg",
        "use": "יום שוק או יריד, המבנה של הכיכר, העגלות",
-       "caveat": "צילום מאוחר של מבנה ישן. הלבוש והכובעים מ-1918, לא להעתיק. ייתכן שהגגות הוחלפו"
+       "caveat": "צילום מאוחר של מבנה ישן. הלבוש והכובעים מ-1918, לא להעתיק. ייתכן שהגגות הוחלפו",
+       "pinned": false
       },
       {
        "id": "S2-A08",
@@ -154,7 +161,8 @@ window.RESEARCH = {
        "credit": "JDC Archives, New York, NY_45513; Wikimedia Commons",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ,_Vialikaja_synagoga._Шклоў,_Вялікая_сынагога_(1920-29).jpg",
        "use": "בית הכנסת או בית המדרש של הקהילה, חוץ",
-       "caveat": "צילום מאוחר של מבנה ישן (המאה ה-17 או ה-18, התאריך שנוי במחלוקת). גג הפח כנראה מאוחר"
+       "caveat": "צילום מאוחר של מבנה ישן (המאה ה-17 או ה-18, התאריך שנוי במחלוקת). גג הפח כנראה מאוחר",
+       "pinned": false
       },
       {
        "id": "S2-A09",
@@ -167,7 +175,8 @@ window.RESEARCH = {
        "credit": "Н.И. Максимович, Днепр и его бассейн, Киев 1901; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Škłoŭ,_Dniapro._Шклоў,_Дняпро_(1901)_(2).jpg",
        "use": "נוף הנהר, אור ואופק, יציאה מהעיר לאורך הדנייפר",
-       "caveat": "צילום מאוחר. לא להעתיק את מבנה הלבנים הדו-קומתי, את הדוברה ואת קורות הסכר"
+       "caveat": "צילום מאוחר. לא להעתיק את מבנה הלבנים הדו-קומתי, את הדוברה ואת קורות הסכר",
+       "pinned": false
       },
       {
        "id": "S2-A10",
@@ -180,7 +189,8 @@ window.RESEARCH = {
        "credit": "Józef Peszka; V. Stefanyk Library Lviv / Mahilioŭ History Museum; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Mahiloŭ,_Dniapro._Магілёў,_Дняпро_(J._Pieška,_1800).jpg",
        "use": "פלטת צבעים, שמיים ואור של התקופה, איך חוצים את הנהר",
-       "caveat": "עיר דומה (מוהילב), לא שקלוב"
+       "caveat": "עיר דומה (מוהילב), לא שקלוב",
+       "pinned": false
       },
       {
        "id": "S2-A11",
@@ -193,7 +203,8 @@ window.RESEARCH = {
        "credit": "N. Lvov; via A. Astapovič; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Mahiloŭ,_Školišča,_Alejnaja_brama._Магілёў,_Школішча,_Алейная_брама_(N._Lvov,_1800).jpg",
        "use": "בתי עץ מקרוב, צבע העץ והקש, עיר על גדת הנהר",
-       "caveat": "עיר דומה (מוהילב). התאריך לפי ויקישיתוף, ואין פרטי מוסד מלאים"
+       "caveat": "עיר דומה (מוהילב). התאריך לפי ויקישיתוף, ואין פרטי מוסד מלאים",
+       "pinned": false
       },
       {
        "id": "S2-A12",
@@ -206,7 +217,8 @@ window.RESEARCH = {
        "credit": "А.А. Миллер, Российский этнографический музей РЭМ 1308-1; Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Mahiloŭ,_Školišča,_Chałodnaja_synagoga._Магілёў,_Школішча,_Халодная_сынагога_(A._Miller,_1908).jpg",
        "use": "בית מדרש או בית תפילה מעץ בשקלוב (היו בה 22 בתי תפילה)",
-       "caveat": "עיר דומה + צילום מאוחר של מבנה ישן. גג הפח מאוחר, ב-1808 היו רעפי עץ"
+       "caveat": "עיר דומה + צילום מאוחר של מבנה ישן. גג הפח מאוחר, ב-1808 היו רעפי עץ",
+       "pinned": false
       }
      ]
     },
@@ -288,7 +300,8 @@ window.RESEARCH = {
        "credit": "Jean-Pierre Norblin de La Gourdaine, 'A Jewish Scholar', oil on canvas, National Museum in Wrocław (via Google Arts & Culture)",
        "url": "https://artsandculture.google.com/asset/a-jewish-scholar-gourdaine-jan-piotr-de-la-norblin-1745–1830/FgED01enHLoYOQ",
        "use": "חדר הלימוד של שמואל: תנור אריחים, שולחן מכוסה, מנורת פליז, ספרים גדולים בכריכות, אור חמים של נרות. רפרנס לאווירה ולחומרים.",
-       "caveat": "ציור לא גמור בהשראת רמברנדט, ולכן חלק מהפרטים מסוגננים. מפולין, לא מליטא, ומוקדם בכ-25 שנה. תמונת מוזיאון (Google Arts & Culture). היצירה עצמה ברשות הציבור."
+       "caveat": "ציור לא גמור בהשראת רמברנדט, ולכן חלק מהפרטים מסוגננים. מפולין, לא מליטא, ומוקדם בכ-25 שנה. תמונת מוזיאון (Google Arts & Culture). היצירה עצמה ברשות הציבור.",
+       "pinned": false
       },
       {
        "id": "S2-B02",
@@ -301,7 +314,8 @@ window.RESEARCH = {
        "credit": "Norblin (del.) / Debucourt (sculp.), hand-coloured aquatint, Bibliothèque nationale de France – Public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Norblin_-_Enfans_juifs.jpg",
        "use": "הרפרנס הטוב ביותר לנתן ולאחים: חיתוך המעילים, אבנטים צבעוניים, כובע פרווה לנער, כיפה לילד, נעליים נמוכות וגרביים.",
-       "caveat": "פולין ולא ליטא. משפחה פשוטה יותר: הנערה יחפה. למשפחה אמידה צריך בדים יקרים יותר."
+       "caveat": "פולין ולא ליטא. משפחה פשוטה יותר: הנערה יחפה. למשפחה אמידה צריך בדים יקרים יותר.",
+       "pinned": false
       },
       {
        "id": "S2-B03",
@@ -314,7 +328,8 @@ window.RESEARCH = {
        "credit": "Norblin (del.) / Debucourt (sculp.), hand-coloured aquatint, Bibliothèque nationale de France – Public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Norblin_-_Femme_juive.jpg",
        "use": "שכבות הלבוש של האם: ברוסטטוך, סינר, מעיל עליון, וכיסוי ראש מלא שאינו פאה.",
-       "caveat": "פולני: כיסוי הראש שונה מהבינדה הליטאית. לכיסוי הראש העדיפו את תמונות 05–06."
+       "caveat": "פולני: כיסוי הראש שונה מהבינדה הליטאית. לכיסוי הראש העדיפו את תמונות 05–06.",
+       "pinned": false
       },
       {
        "id": "S2-B04",
@@ -327,7 +342,8 @@ window.RESEARCH = {
        "credit": "Norblin (del.) / Debucourt (sculp.), hand-coloured aquatint, Bibliothèque nationale de France – Public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Norblin_-_Chartier_juif.jpg",
        "use": "לבוש הדרך: כובע פרווה, מעיל מרופד פרווה, כפפות. גם רפרנס לעגלון שמסיע את המשפחה.",
-       "caveat": "עגלון עני עם בגדים קרועים. למשפחה עשירה: אותו קרוי, אבל בבדים שלמים ויקרים."
+       "caveat": "עגלון עני עם בגדים קרועים. למשפחה עשירה: אותו קרוי, אבל בבדים שלמים ויקרים.",
+       "pinned": false
       },
       {
        "id": "S2-B05",
@@ -340,7 +356,8 @@ window.RESEARCH = {
        "credit": "Robert Johnston (del.), H. Dawe (sculp.), hand-coloured plate XXIII in Johnston, Travels through Part of the Russian Empire… (London 1815); scan: Internet Archive (University of California Libraries) – Public domain",
        "url": "https://archive.org/details/travelsthroughpa00johnrich",
        "use": "הרפרנס הכי מדויק לאם: אותו אזור ואותה תקופה. מטפחת לבנה מגולגלת עם בינדת פנינים, שמלת משי צבעונית, שכמייה. אפשר גם לרחוב ולשוק של שקלוב.",
-       "caveat": "ג'ונסטון כותב בטון עוין, ולכן הטקסט משמש רק לפרטי הלבוש. התמונה סובבה 90° לתצוגה תקינה. מוכרות בשוק, לא בהכרח מהשכבה העשירה ביותר."
+       "caveat": "ג'ונסטון כותב בטון עוין, ולכן הטקסט משמש רק לפרטי הלבוש. התמונה סובבה 90° לתצוגה תקינה. מוכרות בשוק, לא בהכרח מהשכבה העשירה ביותר.",
+       "pinned": false
       },
       {
        "id": "S2-B06",
@@ -353,7 +370,8 @@ window.RESEARCH = {
        "credit": "Detail of Johnston/Dawe plate XXIII (1815), Internet Archive – Public domain",
        "url": "https://archive.org/details/travelsthroughpa00johnrich",
        "use": "רפרנס ממוקד לאביזר הראש של האם בשבת, בחג וברגע העזיבה החגיגי.",
-       "caveat": "חיתוך מתחריט קטן, ולכן הפרטים מסוגננים. ג'ונסטון מתאר גם קישוטי פלדה תלויים."
+       "caveat": "חיתוך מתחריט קטן, ולכן הפרטים מסוגננים. ג'ונסטון מתאר גם קישוטי פלדה תלויים.",
+       "pinned": false
       },
       {
        "id": "S2-B07",
@@ -366,7 +384,8 @@ window.RESEARCH = {
        "credit": "Plate in Léon Hollaenderski, Les Israélites de Pologne (Paris, 1846); scan: Internet Archive (Google Books) – Public domain",
        "url": "https://archive.org/details/lesisralitesdep00hollgoog",
        "use": "הדימוי היחיד שמוגדר במפורש 'יהודי ליטאי': שמואל (קפוטה, אבנט, כובע פרווה, זקן ופאות), והצעיף הלבן הליטאי של האם לדרך.",
-       "caveat": "מאוחר ב-38 שנה, אחרי גזירות הלבוש של 1844, ונחרט בפריז. תחריט שחור-לבן. בגדי הבת כבר מושפעים מאופנה אירופית של שנות ה-40."
+       "caveat": "מאוחר ב-38 שנה, אחרי גזירות הלבוש של 1844, ונחרט בפריז. תחריט שחור-לבן. בגדי הבת כבר מושפעים מאופנה אירופית של שנות ה-40.",
+       "pinned": false
       }
      ]
     },
@@ -451,7 +470,8 @@ window.RESEARCH = {
        "credit": "Jean-Pierre Norblin de La Gourdaine (רישום); הדפס Gillé fils / Debucourt, הוצאת Bance, פריז. Bibliothèque nationale de France, דרך Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Norblin_-_Chartier_juif.jpg",
        "use": "דמות העגלון היהודי (בעל עגלה) שמוביל את המשפחה; לבוש, שוט, עגלה עמוסה ומכוסה ברקע",
-       "caveat": "מפולין ולא מבלארוס. העגלה ברקע קטנה ולא מפורטת"
+       "caveat": "מפולין ולא מבלארוס. העגלה ברקע קטנה ולא מפורטת",
+       "pinned": false
       },
       {
        "id": "S2-C02",
@@ -464,7 +484,8 @@ window.RESEARCH = {
        "credit": "ליתוגרפיה על פי Aleksander Orłowski. British Museum 1877,0210.41, דרך Wikimedia Commons",
        "url": "https://commons.wikimedia.org/wiki/File:Kibitka_with_a_passenger_inside_drawn_by_three_horses_with_a_driver_holding_the_reins._c.1820_Print_(BM_1877,0210.41).jpg",
        "use": "עגלת מסע מכוסה, רתמת טרויקה, דרך בוצית; מבנה הגגון והמטען",
-       "caveat": "זו גרסת חורף על מחלקים (מזחלת). בקיץ אותו גגון יושב על עגלה עם ארבעה גלגלים. העגלון רוסי ולא יהודי"
+       "caveat": "זו גרסת חורף על מחלקים (מזחלת). בקיץ אותו גגון יושב על עגלה עם ארבעה גלגלים. העגלון רוסי ולא יהודי",
+       "pinned": false
       },
       {
        "id": "S2-C03",
@@ -477,7 +498,8 @@ window.RESEARCH = {
        "credit": "Edward Daniel Clarke (del.), Joseph Skelton (sc.), Travels in Various Countries, Part I (London, Cadell & Davies, 1810). Wikimedia Commons, public domain (British Library scan)",
        "url": "https://commons.wikimedia.org/wiki/File:Passage_of_the_Oka,_shewing_the_manner_of_crossing_the_Rivers_in_Russia_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "סצנת חציית הדנייפר או נהר אחר במעבורת: עגלה וסוסים על רפסודה ומדורת לילה בגדה",
-       "caveat": "האוקה ולא הדנייפר. הכרכרה בתמונה של נוסע אנגלי, ואצלנו צריך עגלה יהודית פשוטה"
+       "caveat": "האוקה ולא הדנייפר. הכרכרה בתמונה של נוסע אנגלי, ואצלנו צריך עגלה יהודית פשוטה",
+       "pinned": false
       },
       {
        "id": "S2-C04",
@@ -490,7 +512,8 @@ window.RESEARCH = {
        "credit": "Edward Daniel Clarke (del.), Joseph Skelton (sc.), Travels in Various Countries, Part I (London, Cadell & Davies, 1810). Wikimedia Commons, public domain (British Library scan)",
        "url": "https://commons.wikimedia.org/wiki/File:General_appearance_of_the_Towns_throughout_the_Russian_Empire_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "עיירות בדרך בקטע הצפוני (בלארוס): רחוב עפר, בתי עץ, מרחב ריק",
-       "caveat": "תמונה סכמטית של עיירה רוסית. בעיירות בתחום המושב היו גם שוק, בית כנסת ופונדק. באוקראינה הבתים היו לרוב בתי טיט מסוידים לבן עם גגות קש"
+       "caveat": "תמונה סכמטית של עיירה רוסית. בעיירות בתחום המושב היו גם שוק, בית כנסת ופונדק. באוקראינה הבתים היו לרוב בתי טיט מסוידים לבן עם גגות קש",
+       "pinned": false
       },
       {
        "id": "S2-C05",
@@ -503,7 +526,8 @@ window.RESEARCH = {
        "credit": "Edward Daniel Clarke (del.), Joseph Skelton (sc.), Travels in Various Countries, Part I (London, Cadell & Davies, 1810). Wikimedia Commons, public domain (British Library scan)",
        "url": "https://commons.wikimedia.org/wiki/File:Mode_of_Travelling_across_the_deserts_of_Kuban_Tartary_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "נוף הערבה: שטוחה, בלי עצים, אופק נמוך; תחושת המרחק",
-       "caveat": "לרפרנס נוף בלבד. הכרכרה האנגלית והליווי הצבאי לא מתאימים למשפחה יהודית. הקובאן נמצא מזרחית למסלול שלנו"
+       "caveat": "לרפרנס נוף בלבד. הכרכרה האנגלית והליווי הצבאי לא מתאימים למשפחה יהודית. הקובאן נמצא מזרחית למסלול שלנו",
+       "pinned": false
       },
       {
        "id": "S2-C06",
@@ -516,7 +540,8 @@ window.RESEARCH = {
        "credit": "N. Gibele (sc.), אצל Gabriel de Castelnau, Essai sur l'histoire ancienne et moderne de la Nouvelle Russie (Paris 1820/1827). Wikimedia Commons, נחלת הכלל (סריקת British Library)",
        "url": "https://commons.wikimedia.org/wiki/File:CASTELNAU(1827)_p3.042_ODESSA.jpg",
        "use": "ההגעה לאודסה: עיר חדשה בתוכנית רשת על רמה מעל הים, עם נמל ספינות מפרש",
-       "caveat": "מצייר מצב של כ-1820, כשהעיר כבר גדולה פי שלושה מ-1808. ב-1808 היו פחות בניינים ויותר שטח ריק"
+       "caveat": "מצייר מצב של כ-1820, כשהעיר כבר גדולה פי שלושה מ-1808. ב-1808 היו פחות בניינים ויותר שטח ריק",
+       "pinned": false
       },
       {
        "id": "S2-C07",
@@ -529,7 +554,8 @@ window.RESEARCH = {
        "credit": "ליתוגרפיה אנונימית, Bildergallerie (1837). Wikimedia Commons, נחלת הכלל",
        "url": "https://commons.wikimedia.org/wiki/File:Litho_-_Odessa_-_Ansicht_-_um_1837.jpg",
        "use": "הנמל מלמטה: מזחי עץ, סירות, הצוק והעלייה לספינה",
-       "caveat": "1837: בתמונה ספינת קיטור עם עשן (באמצע ימין), וחלק מהבניינים על הצוק עוד לא היו קיימים ב-1808. לא להעתיק אותם"
+       "caveat": "1837: בתמונה ספינת קיטור עם עשן (באמצע ימין), וחלק מהבניינים על הצוק עוד לא היו קיימים ב-1808. לא להעתיק אותם",
+       "pinned": false
       },
       {
        "id": "S2-C08",
@@ -542,7 +568,8 @@ window.RESEARCH = {
        "credit": "Antoine Ignace Melling, Voyage pittoresque de Constantinople et des rives du Bosphore (Paris, Treuttel & Würtz, 1819). Wikimedia Commons, public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Vue_de_l'embouchure_de_la_Mer_Noire_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "הספינה מאודסה מגיעה לבוספורוס: סוגי הספינות, המפרשים והנוף",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
       },
       {
        "id": "S2-C09",
@@ -555,7 +582,8 @@ window.RESEARCH = {
        "credit": "Edward Daniel Clarke (del.), Joseph Skelton (sc.), Travels in Various Countries, Part I (London, Cadell & Davies, 1810). Wikimedia Commons, public domain (British Library scan)",
        "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Opening_to_the_Black_Sea,_from_the_north_eastern_extremity_of_the_Thracian_Bosporus,_with_the_site_of_the_Te_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "שוט נוף של המעבר מהים השחור לבוספורוס",
-       "caveat": "תחריט שחור-לבן קטן יחסית; משלים לתמונה 08"
+       "caveat": "תחריט שחור-לבן קטן יחסית; משלים לתמונה 08",
+       "pinned": false
       },
       {
        "id": "S2-C10",
@@ -568,7 +596,8 @@ window.RESEARCH = {
        "credit": "Antoine Ignace Melling, Voyage pittoresque de Constantinople et des rives du Bosphore (Paris, Treuttel & Würtz, 1819). Wikimedia Commons, public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Vue_d'une_partie_de_la_ville_de_Constantinople,_avec_la_pointe_du_Sérail,_prise_du_Faubourg_de_Péra;_Résidence_des_mi_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "שוט פתיחה של קושטא כנקודת מעבר: הנמל והעיר",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
       },
       {
        "id": "S2-C11",
@@ -581,7 +610,22 @@ window.RESEARCH = {
        "credit": "Antoine Ignace Melling, Voyage pittoresque de Constantinople et des rives du Bosphore (Paris, Treuttel & Würtz, 1819). Wikimedia Commons, public domain",
        "url": "https://commons.wikimedia.org/wiki/File:Vue_de_la_place_et_des_casernes_de_Top-Hané,_à_l'entré_du_port_de_Constantinople_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "הירידה מהספינה או העלייה אליה בקושטא: סירות קאיק, רציף, המולה",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S2-C12",
+       "label": "C12",
+       "src": "research/station-02/c-overland-journey/12_route-map-shklov-to-safed_blender.jpg",
+       "title": "מפת הדרך של תלמידי הגר\"א, 1808–1809",
+       "shows": "מפה שבנינו ב-Blender: שקלוב ← בעגלות עד קושטא ← בספינת מפרש לעכו ← ברגל ועל חמורים לטבריה ולצפת. גבולות בקירוב לשנת 1800.",
+       "date": "2026 (שחזור)",
+       "place": "שקלוב ← צפת",
+       "credit": "TodoAI · Blender",
+       "url": "",
+       "use": "מפה למעבר בסרט, וסדר התחנות בדרך",
+       "caveat": "המסלול משוער: אין מקור שמאשר את נמל היציאה",
+       "pinned": true
       }
      ]
     },
@@ -666,7 +710,8 @@ window.RESEARCH = {
        "credit": "Jean-Jérôme Baugean, Recueil de petites marines, pl. 22",
        "url": "https://archive.org/details/verzamelingvanal00baug",
        "use": "סוג הספינה שעליה הפליגו – חוץ, מפרשים, גודל, מבנה סיפון",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
       },
       {
        "id": "S2-D02",
@@ -679,7 +724,8 @@ window.RESEARCH = {
        "credit": "Jean-Jérôme Baugean, Recueil de petites marines, pl. 48",
        "url": "https://archive.org/details/verzamelingvanal00baug",
        "use": "אופציה לספינה גדולה יותר; עגינה מול חוף",
-       "caveat": "הדגל המצויר הוא דגל סוחר יווני-עות'מאני של התקופה – לא להחליף בדגל טורקי מודרני"
+       "caveat": "הדגל המצויר הוא דגל סוחר יווני-עות'מאני של התקופה – לא להחליף בדגל טורקי מודרני",
+       "pinned": false
       },
       {
        "id": "S2-D03",
@@ -692,7 +738,8 @@ window.RESEARCH = {
        "credit": "W. Stack after F. B. Spilsbury, Picturesque Scenery in the Holy Land and Syria",
        "url": "https://archive.org/details/39002055099304.med.yale.edu",
        "use": "המבט הראשון על עכו מהספינה; ים גלי; סירת חוף מקומית",
-       "caveat": "הספינה הגדולה היא ספינת מלחמה בריטית (HMS Tigre, מצור 1799) – לא להעתיק אותה ואת הדגל הבריטי; האוהלים על החוף הם של המצור"
+       "caveat": "הספינה הגדולה היא ספינת מלחמה בריטית (HMS Tigre, מצור 1799) – לא להעתיק אותה ואת הדגל הבריטי; האוהלים על החוף הם של המצור",
+       "pinned": false
       },
       {
        "id": "S2-D04",
@@ -705,7 +752,8 @@ window.RESEARCH = {
        "credit": "H. Lecomte, lith. G. Engelmann, in Forbin, Voyage dans le Levant, pl. 9",
        "url": "https://archive.org/details/gri_33125008675338",
        "use": "הרפרנס המדויק ביותר לעכו קרוב ל-1808: קו רקיע, ספינות בעגינה, הכרמל",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
       },
       {
        "id": "S2-D05",
@@ -718,7 +766,8 @@ window.RESEARCH = {
        "credit": "A. Deseynes, lith. G. Engelmann, in Forbin, Voyage dans le Levant, pl. 8",
        "url": "https://archive.org/details/gri_33125008675338",
        "use": "חומות האבן, המרקם, החוף והרי הגליל מאחור",
-       "caveat": ""
+       "caveat": "",
+       "pinned": false
       },
       {
        "id": "S2-D06",
@@ -731,7 +780,8 @@ window.RESEARCH = {
        "credit": "David Roberts / Louis Haghe, LOC LC-DIG/3g03484",
        "url": "https://www.loc.gov/pictures/item/2002717511/",
        "use": "רגע ההעברה מהספינה לחוף בסירות קטנות; צבעוניות",
-       "caveat": "30 שנה אחרי 1808, אחרי הפצצות 1832 ו-1840 (חלק מהחומות שונה). הסירות והמסגד מתאימים"
+       "caveat": "30 שנה אחרי 1808, אחרי הפצצות 1832 ו-1840 (חלק מהחומות שונה). הסירות והמסגד מתאימים",
+       "pinned": false
       },
       {
        "id": "S2-D07",
@@ -744,7 +794,8 @@ window.RESEARCH = {
        "credit": "W. H. Bartlett, in Carne, Syria, the Holy Land… (1836–38)",
        "url": "http://eng.travelogues.gr/item.php?view=39416",
        "use": "חומת הים מקרוב; ים לא שקט בכניסה לעכו",
-       "caveat": "רזולוציה נמוכה (800px); חריטה שחור-לבן"
+       "caveat": "רזולוציה נמוכה (800px); חריטה שחור-לבן",
+       "pinned": false
       },
       {
        "id": "S2-D08",
@@ -757,7 +808,8 @@ window.RESEARCH = {
        "credit": "W. H. Bartlett, engr. T. Barber, in Carne, Syria, the Holy Land… (1836–38)",
        "url": "http://eng.travelogues.gr/item.php?view=39379",
        "use": "מרקם העיר עכו מבפנים – אם יש שוט בתוך העיר",
-       "caveat": "רזולוציה נמוכה (800px)"
+       "caveat": "רזולוציה נמוכה (800px)",
+       "pinned": false
       },
       {
        "id": "S2-D09",
@@ -770,7 +822,8 @@ window.RESEARCH = {
        "credit": "W. H. Bartlett, engr. J. H. Le Keux, in Carne, Syria, the Holy Land… (1836–38)",
        "url": "http://eng.travelogues.gr/item.php?view=39444",
        "use": "איך נראית הורדת נוסעים בסירות לרציף בנמל עות'מאני; גם תחנת ביניים אפשרית במסלול",
-       "caveat": "זו רודוס, לא עכו – רק לאופי הנחיתה, לא לאדריכלות"
+       "caveat": "זו רודוס, לא עכו – רק לאופי הנחיתה, לא לאדריכלות",
+       "pinned": false
       },
       {
        "id": "S2-D10",
@@ -783,7 +836,8 @@ window.RESEARCH = {
        "credit": "W. H. Bartlett, engr. T. Jeavons, in Carne, Syria, the Holy Land… (1836–38)",
        "url": "http://eng.travelogues.gr/item.php?view=39447",
        "use": "אם הנחיתה בחיפה (לפי מקור 3): גודל העיירה, הכרמל, החוף",
-       "caveat": "רזולוציה נמוכה (800px)"
+       "caveat": "רזולוציה נמוכה (800px)",
+       "pinned": false
       },
       {
        "id": "S2-D11",
@@ -796,7 +850,8 @@ window.RESEARCH = {
        "credit": "David Roberts / Louis Haghe, LOC 3g03459",
        "url": "https://www.loc.gov/pictures/item/2002717486/",
        "use": "רגע ההגעה לטבריה מהדרך היורדת מההרים; נוף הגליל",
-       "caveat": "1839 – אחרי רעידת האדמה של 1837; החומות ב-1808 היו שלמות יותר"
+       "caveat": "1839 – אחרי רעידת האדמה של 1837; החומות ב-1808 היו שלמות יותר",
+       "pinned": false
       },
       {
        "id": "S2-D12",
@@ -809,7 +864,1068 @@ window.RESEARCH = {
        "credit": "David Roberts / Louis Haghe, LOC 3g03458",
        "url": "https://www.loc.gov/pictures/item/2002717485/",
        "use": "השהות בטבריה והמבט צפונה אל הר צפת – רק מרחוק",
-       "caveat": "1839, אחרי רעידת האדמה של 1837; צפת עצמה כמעט לא נראית"
+       "caveat": "1839, אחרי רעידת האדמה של 1837; צפת עצמה כמעט לא נראית",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "E",
+     "key": "e-safed-before-earthquake",
+     "label": "צפת לפני הרעידה",
+     "cards": [
+      "assets/locations/02-natan/safed/"
+     ],
+     "topic": "E – צפת לפני רעש 1837 (בערך 1790–1836): העיר, הרובע היהודי, החיים היומיומיים, נוסעים",
+     "summary": "צפת לפני רעש 1837 הייתה עיירה מסודרת שבנויה סביב גבעה גבוהה, ובראשה מצודה צלבנית-ממלוכית שתוקנה במאה ה-18 (בורקהרט, 1812: חומה טובה וחפיר רחב, כלומר עדיין לא חורבה). העיר מחולקת לרבעים על כמה גבעות; הרובע היהודי הוא הגדול, על המדרון הצפוני-מערבי והמערבי מתחת למצודה, והרובע המוסלמי בדרום ובמזרח. בורקהרט מונה כ-600 בתים, מהם כ-150 של יהודים. הבתים מאבן גיר לבנה ובוהקת, גגות שטוחים, בנויים בטרסות זה מעל זה, עד כדי כך שגגות השורה התחתונה שימשו דרך לשורה העליונה (Bonar & M'Cheyne, 1839, על המצב שלפני הרעש). על הגגות מייבשים תבואה. סביב העיר מטעי זיתים, כרמים על טרסות ושבילים חצובים בסלע הגיר הלבן. ביום שישי שוק שבועי שאליו מגיעים פלאחים ובדואים חמושים; עיסוקי העיר: צביעת אינדיגו ואריגת כותנה. מהמצודה רואים את הכנרת כאליפסה כחולה (כ-4 שעות רכיבה), את הר תבור ובכיוון מערב את הר מירון והקברים הלבנים של מירון. היהודים: רוב ספרדי, ולצידם חסידים (מ-1777) ופרושים תלמידי הגר\"א (הגיעו 1809–1810; Encyclopaedia Judaica ב-JVL נותנת 1810). יש שני בתי כנסת אשכנזיים, שניים ספרדיים ושש ישיבות (נתון של 1839). בית כנסת אשכנזי מתואר כנקי ומסודר, מואר במנורות שמן זית, זקנים עם זקן לבן ושיער ארוך על הכתפיים, מתנועעים בתפילה. ערב שבת: נשים מוציאות מהתנור לחם חיטה לבן, נר שבת דולק בכל בית. הלבוש (לפי תחריטי ברטלט מ-1842 ותיאורי נוסעים): הספרדים בלבוש עות'מאני מקומי (טורבן, גלימה ארוכה, אבנט); האשכנזים בגלימות כהות וכובעי פרווה/כובעים עגולים, וחלקם אימצו פריטים מקומיים. נשים בעטיפה לבנה גדולה (איזאר) בחוץ. כרונולוגיה: מגפה 1812–1814, ביזה 1834, רעש 1.1.1837 (לפי JVL כ-5,000 הרוגים, מהם כ-4,000 יהודים); אחרי הרעש הבתים 'הושלכו זה על זה' בגלל הבנייה במדרון.",
+     "notes": {},
+     "avoid": [
+      "לא להראות את המצודה כחורבה מפוזרת כמו בכל התמונות שאחרי 1837: לפני הרעש הייתה לה חומה שלמה יחסית וחפיר (בורקהרט 1812). הרסה הגדול הוא תוצאת הרעש.",
+      "לא להשתמש בבניינים מהתצלומים של 1900–1920 כפי שהם: בתי שני קומות עם חלונות מלבניים גדולים, גגות רעפים אדומים, כנסיות, בית החולים והמיסיון הם תוספות של סוף המאה ה-19 ותחילת ה-20.",
+      "בלי כבישים סלולים, עמודי חשמל, עצי אורן מסודרים או קירות מטויחים לבן-סיד אחיד מודרני. הדרכים הן שבילים חצובים בגיר ומדרגות.",
+      "לא לצייר את צפת כעיר מוקפת חומה כמו ירושלים: היא עיירה פתוחה על גבעה, עם מצודה בפסגה.",
+      "לא להלביש את הפרושים כחסידים של המאה ה-20 (שטריימל גבוה, קפוטה שחורה מבריקה, כובע לבד שחור מודרני). אצל הפרושים: גלימה ארוכה כהה, כובע פרווה נמוך או כיפה גדולה, ולעיתים פריטים מקומיים (אבנט, נעלי עור).",
+      "לא לערבב את בתי הכנסת הנוכחיים (האר\"י, אבוהב) כפי שהם היום: שניהם נבנו מחדש אחרי 1837 (האשכנזי של האר\"י בשנות ה-50 של המאה ה-19), עם צבע כחול וקישוטים מאוחרים.",
+      "בלי צבע כחול על דלתות וקירות (מנהג מאוחר), בלי גלריות אמנים ושלטים.",
+      "בלי עצי דקל בצפת עצמה (יש בטבריה, לא בהר); בצפת: זיתים, תאנים, גפנים.",
+      "הכנרת לא נראית 'מתחת לרגליים': היא רחוקה כ-4 שעות רכיבה ונראית אחרי שלושה רכסים.",
+      "לא להעתיק את איקונות הנוצרים מתמונת הפנים (10) לבית יהודי; לא להעתיק את כותל ירושלים (09) כרקע לצפת."
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "John Lewis Burckhardt, Travels in Syria and the Holy Land (London 1822), pp. 317–318 – ביקור בצפת, 22 ביוני 1812",
+       "url": "https://archive.org/details/b22017355"
+      },
+      {
+       "n": 2,
+       "title": "Andrew Bonar & Robert Murray M'Cheyne, Narrative of a Mission of Inquiry to the Jews from the Church of Scotland in 1839 (1842/1843), pp. 272–284 – צפת ביולי 1839 ותיאור המצב שלפני הרעש",
+       "url": "https://archive.org/details/narrativeofmissi00bonauoft"
+      },
+      {
+       "n": 3,
+       "title": "John Carne & W.H. Bartlett, Syria, the Holy Land, Asia Minor &c. Illustrated, vol. 3 (Fisher, 1838), pp. 77–78 – טבריה לפני הרעש, יהודים פולנים וגרמנים, צפת על ההר",
+       "url": "https://archive.org/details/11122766bsb"
+      },
+      {
+       "n": 4,
+       "title": "Jewish Virtual Library / Encyclopaedia Judaica – Safed (חסידים 1777, פרושים 1810, מגפות 1812–14, ביזה 1834, רעש 1837)",
+       "url": "https://www.jewishvirtuallibrary.org/safed"
+      },
+      {
+       "n": 5,
+       "title": "Charles Wilson (ed.), Picturesque Palestine, Sinai and Egypt, vol. 2 (1881) – פרק Safed, סריקות NYPL ב-Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Picturesque_Palestine,_Sinai,_and_Egypt_(IA_picturesquepales02wils).pdf"
+      }
+     ],
+     "images": [
+      {
+       "id": "S2-E01",
+       "label": "E1",
+       "src": "research/station-02/e-safed-before-earthquake/01_bartlett-view-from-castle-over-town-and-lake_safed_c1842.jpg",
+       "title": "הכנרת מהמצודה של צפת – ברטלט",
+       "shows": "חורבות המצודה בפסגה משמאל, ובמדרון שמתחת בתים לבנים קוביים בטרסות, צריח, זיתים, רועה עם עזים ואישה בעטיפה לבנה; ברקע הכנרת והרמה שממזרח.",
+       "date": "צויר כ-1842, פורסם 1847",
+       "place": "צפת – המצודה והעיר מצפון-מערב לכיוון הכנרת",
+       "credit": "W.H. Bartlett, חרט C. Cousen, The Christian in Palestine (Virtue, London 1847); סריקה ב-Internet Archive",
+       "url": "https://archive.org/details/gravures_the_christian_in_palestine_par_henry_stebbing_et_wh_bartlett_virtue_londres_1847",
+       "use": "הרפרנס הכי קרוב למבט של נתן מהגבעה: יחס המצודה-עיר-כנרת, צורת הבתים, הנוף.",
+       "caveat": "מצויר 5 שנים אחרי הרעש: המצודה כאן חורבה, ולפני 1837 הייתה שלמה יותר. נוסף לסריקה כיתוב מודרני – חתכתי אותו.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E02",
+       "label": "E2",
+       "src": "research/station-02/e-safed-before-earthquake/02_vandevelde-lake-from-castle-ruins_safed_1852-57.jpg",
+       "title": "אגם גנוסר מטירת צפת – ון דה ולדה",
+       "shows": "מבט מהמצודה ההרוסה אל הכנרת: חומות וחורבות במישור הפסגה, בתי אבן קוביים עם גגות שטוחים, שביל מוקף גדר אבן, רוכב על חמור, עצי זית. ליתוגרפיה צבעונית – נותנת את גווני הגיר והאדמה.",
+       "date": "צויר 1852, פורסם 1857",
+       "place": "צפת – פסגת המצודה",
+       "credit": "C.W.M. van de Velde, Le Pays d'Israël (1857), לוח 82; Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:82.Le_lac_de_Tiberaide_vue_prise_du_chateau_de_Safed.jpg",
+       "use": "פלטת צבעים (גיר בהיר, אוקר, ירוק זית), גגות שטוחים וקירות אבן, האופק של הכנרת.",
+       "caveat": "אחרי הרעש (1852); החורבה של המצודה חמורה יותר מאשר לפני 1837.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E03",
+       "label": "E3",
+       "src": "research/station-02/e-safed-before-earthquake/03_picturesque-palestine-jewish-quarter-below-castle_safed_1881.jpg",
+       "title": "צפת – הרובע היהודי מתחת למצודה",
+       "shows": "תחריט: הרובע היהודי בטרסות על המדרון המערבי והצפון-מערבי, מצודה בראש הגבעה, בניין אבן גדול עם כיפה ושער מקושת, שביל עפר, יהודים בגלימות ארוכות וכובעים גבוהים, נשים עם כדים.",
+       "date": "1881 (צויר בשנות ה-70 של המאה ה-19)",
+       "place": "צפת – מדרון מערבי",
+       "credit": "Picturesque Palestine, vol. 2, p. 328; סריקת NYPL (b10607452-80464), Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Safed,_one_of_the_four_holy_places_of_the_Jews_in_Palestine;_showing_the_Jewish_quarter_on_the_western_and_north-western_side_of_the_hill,_just_below_the_castle_(NYPL_b10607452-80464).jpg",
+       "use": "מיקום הרובע היהודי ביחס למצודה, צפיפות הבתים במדרון, שבילי עפר בין קירות אבן.",
+       "caveat": "מאוחר (1881), הרובע כבר נבנה מחדש. הדמויות והבגדים של סוף המאה – לא להעתיק אחד לאחד.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E04",
+       "label": "E4",
+       "src": "research/station-02/e-safed-before-earthquake/04_picturesque-palestine-castle-hill-terraces_safed_1881.jpg",
+       "title": "גבעת המצודה של צפת והטרסות",
+       "shows": "פסגת הגבעה עם חורבות המצודה, מדרון מלא טרסות אבן, זיתים ותאנים, צריח מסגד וכיפת קבר ברובע המוסלמי למטה.",
+       "date": "1881",
+       "place": "צפת – גבעת המצודה, צד צפוני",
+       "credit": "Picturesque Palestine, vol. 2, p. 329; NYPL (b10607452-80465), Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Safed,_on_the_northern_crest_of_the_hill,_with_the_Moslem_quarter_in_the_foreground_(NYPL_b10607452-80465).jpg",
+       "use": "הטופוגרפיה של הגבעה והטרסות – הקרקע לכל שוט חוץ.",
+       "caveat": "אחרי הרעש: המצודה מופיעה כגבעת חורבות. לפני 1837 היו בה חומות שלמות וחפיר. חתכתי את טקסט הספר.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E05",
+       "label": "E5",
+       "src": "research/station-02/e-safed-before-earthquake/05_roberts-tiberias-safed-in-distance_galilee_1839.jpg",
+       "title": "טבריה מהחומות, צפת במרחק – דייוויד רוברטס",
+       "shows": "טבריה על שפת הכנרת עם חומות, מסגד וצריח, רכסים, החרמון המושלג ברקע וצפת הרחוקה על ההרים מימין; דמויות בלבוש עות'מאני מקומי.",
+       "date": "22 באפריל 1839 (ליתוגרפיה צבעונית)",
+       "place": "טבריה והכנרת, צפת ברקע",
+       "credit": "David Roberts, The Holy Land; Cleveland Museum of Art 1927.132 (CC0)",
+       "url": "https://www.clevelandart.org/art/1927.132",
+       "use": "הנוף של הכנרת והגליל בשנות ה-30 של המאה ה-19, לבוש מקומי, אור וצבע.",
+       "caveat": "צפת עצמה קטנה מאוד בתמונה. נרשם שנתיים אחרי הרעש, שגם טבריה נפגעה בו.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E06",
+       "label": "E6",
+       "src": "research/station-02/e-safed-before-earthquake/06_matson-stone-houses-on-slope_safed_c1900.jpg",
+       "title": "בתי אבן במדרון צפת – תצלום",
+       "shows": "בתי אבן מסותתת ובתים מטויחים בלבן על טרסות, קירות אבן יבשה, שביל משופע, זיתים וטמריסק.",
+       "date": "בערך 1900",
+       "place": "צפת – מדרון העיר",
+       "credit": "American Colony / Matson Collection, Library of Congress (matpc.01113), Wikimedia Commons; חצי שמאלי של זוג סטריאו",
+       "url": "https://commons.wikimedia.org/wiki/File:Northern_views._Safed_looking_east_LOC_matpc.01113.jpg",
+       "use": "חומרים ומרקמים אמיתיים: אבן גיר, טיח סיד, קירות יבשים, מדרגות.",
+       "caveat": "תצלום מ-1900 בערך, שמונים שנה אחרי שהמשפחה מגיעה: בנייה מחדש אחרי הרעש, חלונות ומבנים מאוחרים. רק לחומרים ולטופוגרפיה.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E07",
+       "label": "E7",
+       "src": "research/station-02/e-safed-before-earthquake/07_matson-town-on-hillside_safed_c1900.jpg",
+       "title": "צפת על הגבעה – תצלום",
+       "shows": "מבט מעל גגות שטוחים אל העיר שמטפסת במדרון, בתים צפופים בטרסות, כיפות קטנות.",
+       "date": "1900",
+       "place": "צפת",
+       "credit": "American Colony / Matson Collection, LOC (matpc.01114), Wikimedia Commons; חצי ימני של זוג סטריאו",
+       "url": "https://commons.wikimedia.org/wiki/File:Northern_views._Safed,_'a_city_built_on_a_hill'_LOC_matpc.01114.jpg",
+       "use": "צפיפות ומבנה העיר בטרסות.",
+       "caveat": "1900 – יש בניינים מאוחרים (בתים גדולים בני שתי קומות). לא להעתיק בניינים מסוימים.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E08",
+       "label": "E8",
+       "src": "research/station-02/e-safed-before-earthquake/08_matson-flat-roofs-drying_safed_c1920.jpg",
+       "title": "גגות שטוחים בצפת – ייבוש על הגג",
+       "shows": "גגות שטוחים מטויחים, גללים/עוגות דלק מתייבשים על הגג, אישה עם סל, העיר הצפופה במדרון.",
+       "date": "1920 בערך",
+       "place": "צפת",
+       "credit": "American Colony / Matson Collection, LOC (matpc.15355), Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Northern_views._Safad_looking_across_the_town_showing_Greek_convent_on_horizon_LOC_matpc.15355.jpg",
+       "use": "חיי היומיום על הגג – ייבוש תבואה ודלק (נזכר אצל Bonar 1839), גגות שטוחים מחוברים.",
+       "caveat": "1920: הכנסייה היוונית באופק, בניינים עם חלונות מודרניים – להשמיט. לגג ולאווירה בלבד.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E09",
+       "label": "E9",
+       "src": "research/station-02/e-safed-before-earthquake/09_bartlett-sephardi-ashkenazi-jews-dress_jerusalem_c1842.jpg",
+       "title": "יהודים בכותל – לבוש ספרדי ואשכנזי",
+       "shows": "יהודים יושבים וקוראים בספרים: טורבנים וגלימות ארוכות (ספרדים), כובעי פרווה כהים (אשכנזים), נשים עטופות בסדין לבן גדול (איזאר).",
+       "date": "צויר 1842 בערך, פורסם 1847",
+       "place": "ירושלים – הכותל המערבי",
+       "credit": "W.H. Bartlett, חרט E. Challis, The Christian in Palestine (1847); Internet Archive",
+       "url": "https://archive.org/details/gravures_the_christian_in_palestine_par_henry_stebbing_et_wh_bartlett_virtue_londres_1847",
+       "use": "רפרנס הלבוש הכי קרוב לתקופה ליהודי ארץ ישראל: ספרדים ואשכנזים זה לצד זה, וגם הנשים.",
+       "caveat": "ירושלים, לא צפת – לבגדים בלבד. כיתוב מודרני נחתך.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E10",
+       "label": "E10",
+       "src": "research/station-02/e-safed-before-earthquake/10_bartlett-ottoman-house-interior_jerusalem_c1842.jpg",
+       "title": "פנים בית עות'מאני – ברטלט",
+       "shows": "חדר מקומרה בקמרון צלב/כיפה, ספות דיוואן עם כריות לאורך הקירות, שולחן נמוך משושה, חלונות עם תריסי עץ, רצפת אבן; משפחה בבגדים מקומיים, נשים בשמלות ארוכות ואבנט.",
+       "date": "צויר כ-1842, פורסם 1847",
+       "place": "ירושלים – בית של משפחה נוצרית",
+       "credit": "W.H. Bartlett, חרט J. Carter, The Christian in Palestine (1847); Internet Archive",
+       "url": "https://archive.org/details/gravures_the_christian_in_palestine_par_henry_stebbing_et_wh_bartlett_virtue_londres_1847",
+       "use": "פנים של בית אבן לבנטיני: קמרון, דיוואן, שולחן נמוך – לבית של נתן ושיינדל (שאצלם יהיה צנוע יותר, כי הפרושים היו עניים).",
+       "caveat": "בית נוצרי בירושלים: התמונות הדתיות על הקיר אסור להעתיק. כיתוב מודרני נחתך.",
+       "pinned": false
+      },
+      {
+       "id": "S2-E11",
+       "label": "E11",
+       "src": "research/station-02/e-safed-before-earthquake/11_picturesque-palestine-meron-with-safed-beyond_meron_1881.jpg",
+       "title": "קבר רשב\"י במירון וצפת ברקע",
+       "shows": "מבנה הקבר עם כיפות במירון, עמוד להדלקה, עולי רגל, וברקע ההרים; לפי הכיתוב צפת נראית על הגבעה שמעבר.",
+       "date": "1881",
+       "place": "מירון",
+       "credit": "Picturesque Palestine, vol. 2, p. 332; NYPL (b10607452-80467), Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_shrine_at_Meirôn._The_town_of_Safed_appears_on_the_hill_beyond,_and_on_the_right_there_is_a_glimpse_of_the_Sea_of_Galilee._During_the_annual_festival_pilgrims_burn_shawls,_robes,_and_(NYPL_b10607452-80467).jpg",
+       "use": "הקשר בין צפת להר מירון, עלייה לקבר רשב\"י (אירוע שנתי של יהודי צפת).",
+       "caveat": "1881; צפת בתמונה קטנה וכמעט לא נראית. מבנה הקבר עצמו ישן ולא נפגע מהותית מהרעש, אבל אין לכך אימות.",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "F",
+     "key": "f-safed-earthquake-1837",
+     "label": "צפת ברעידת האדמה, 1837",
+     "cards": [
+      "assets/locations/02-natan/safed-earthquake/"
+     ],
+     "topic": "F – רעידת האדמה בגליל 1837 (כ\"ד טבת תקצ\"ז): צפת וטבריה, ההרס, הניצולים והמעבר לירושלים",
+     "summary": "ביום ראשון, 1 בינואר 1837 (כ\"ד בטבת תקצ\"ז), אחר הצהריים לפני השקיעה, הרסה רעידת אדמה חזקה (בהערכה Ms≈7) את צפת ופגעה קשות בטבריה. היו שני זעזועים ורעידות משנה לאורך חודשים. הרובע היהודי היה בנוי על מדרון תלול שבו גג הבית התחתון שימש רחוב לבית שמעליו, והבתים קרסו בשרשרת זה על זה. לא נשאר בית עומד. חילצו אנשים חיים גם אחרי 7 עד 10 ימים. הניצולים חיו באוהלים מאולתרים מקרשים, שטיחים, מחצלות וענפים, בחורף גשום וקר. משלחת עזרה מבירות הגיעה ב-18 בינואר ופתחה בית חולים ב-19 בינואר. מספרי ההרוגים שנויים במחלוקת: מ-500 יהודים במכתב מוקדם, דרך 1,700–1,800 בצפת לפי דיווחי השלטון ועד 4,000 יהודים בהערכות הגבוהות. ההערכה המקובלת היא כאלפיים יהודים, מהם כ-200 פרושים. בטבריה נהרגו כ-600. רוב הפרושים עברו לירושלים.",
+     "notes": {},
+     "avoid": [
+      "צפת הכחולה והמשופצת של המאה ה-20",
+      "גגות רעפים אדומים: בגליל של 1837 הגגות היו שטוחים, מאבן וטיח",
+      "תהומות, להבות, לבה וצונאמי בצפת (הגל העומד היה רק בכנרת)",
+      "צוותי הצלה מאורגנים, צלב אדום, ציוד מודרני ופנסים: בלילה הראשון לא היה אור",
+      "שלג בצפת: אין מקור לזה. גשם, קור ובוץ, ושלג רק על החרמון",
+      "להציג תמונות מ-1881 כאילו הן מראות את ההריסות של 1837",
+      "להעתיק את הדמויות של רוברטס כאילו הן יהודי צפת",
+      "לבלבל בין טבריה (אגם, חומות, דקלים) לבין צפת (פסגת הר)",
+      "דגלים, מגיני דוד על בניינים, לבוש חסידי של המאה ה-20",
+      "לכתוב 4,000 הרוגים יהודים כעובדה, או לכתוב שהרעידה הייתה בשבת (היא הייתה ביום ראשון)",
+      "להתעלם מהשלטון המצרי של איברהים פחה (1831–1840)"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "W. M. Thomson, The Land and the Book (1859), pp. 276–279 – eyewitness 18 Jan 1837",
+       "url": "https://archive.org/details/landbookorbiblic0000wmth"
+      },
+      {
+       "n": 2,
+       "title": "1837 Galilee earthquake – Wikipedia (based on Ambraseys 1997, Annals of Geophysics 40(4))",
+       "url": "https://en.wikipedia.org/wiki/1837_Galilee_earthquake"
+      },
+      {
+       "n": 3,
+       "title": "רעידת האדמה בצפת (תקצ\"ז) – המכלול",
+       "url": "https://www.hamichlol.org.il/רעידת_האדמה_בצפת_(תקצ%22ז)"
+      },
+      {
+       "n": 4,
+       "title": "Safed – Jewish Virtual Library (Encyclopaedia Judaica)",
+       "url": "https://www.jewishvirtuallibrary.org/safed"
+      },
+      {
+       "n": 5,
+       "title": "Perushim – Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Perushim"
+      },
+      {
+       "n": 6,
+       "title": "David Roberts, The Holy Land vol. 1 (1842), text to 'Tiberias from the walls'",
+       "url": "https://commons.wikimedia.org/wiki/File:Tiberias_from_the_walls._Safed_in_the_distance._David_Roberts._1855.jpg"
+      },
+      {
+       "n": 7,
+       "title": "The Times, 1 March 1837 – 'Late earthquake in Palestine' (Chasseaud letter)",
+       "url": "https://commons.wikimedia.org/wiki/File:Galilee_Earthquake_report_in_the_Times_1_March_1837.jpg"
+      },
+      {
+       "n": 8,
+       "title": "Ambraseys 1997, The earthquake of 1 January 1837 in Southern Lebanon and Northern Israel",
+       "url": "https://doaj.org/article/d7fa4af711ed44b69eaa35f39e8b62b2"
+      },
+      {
+       "n": 9,
+       "title": "Dead Sea Earthquake Catalog – 1837 CE Safed Quake",
+       "url": "https://deadseaquake.info/EarthquakeCatalogOfTheDeadSea/1837CESafedQuake_Summary.html"
+      }
+     ],
+     "images": [
+      {
+       "id": "S2-F01",
+       "label": "F1",
+       "src": "research/station-02/f-safed-earthquake-1837/01_thomson-eyewitness-collapse-text_safed_1837-pub1859.jpg",
+       "title": "עדות תומסון: הקריסה המדורגת",
+       "shows": "עמוד 278 בספר. תומסון מגיע לצפת ב-18.1.1837: 'גגות הבתים התחתונים היו הרחוב של אלה שמעליהם', הבתים קרסו בשרשרת, חילוץ אחרי 5–7 ימים, הלילה השחור בלי אור ו'ארבע חמישיות תחת ההריסות'.",
+       "date": "האירוע 1837, ההדפסה 1859",
+       "place": "צפת",
+       "credit": "W. M. Thomson, The Land and the Book, Harper 1859 – Internet Archive",
+       "url": "https://archive.org/details/landbookorbiblic0000wmth/page/278",
+       "use": "בסיס לבימוי רגע הקריסה והלילה, ולקריינות",
+       "caveat": "טקסט ולא תמונה. נכתב 22 שנה אחרי האירוע, מתוך זיכרונות ורשימות",
+       "pinned": false
+      },
+      {
+       "id": "S2-F02",
+       "label": "F2",
+       "src": "research/station-02/f-safed-earthquake-1837/02_thomson-eyewitness-tents-hospital-text_safed_1837-pub1859.jpg",
+       "title": "עדות תומסון: מחסות, קמרונות, בית חולים",
+       "shows": "עמוד 279. הניצולים 'באוהלים של קרשים ישנים, שטיחים ישנים, מחצלות, ענפים ועפר', פצועים בקמרונות, נשיאת גופות, בית חולים זמני ב-19.1, ונזק בטבריה (600 הרוגים, המעיינות החמים).",
+       "date": "האירוע 1837, ההדפסה 1859",
+       "place": "צפת וטבריה",
+       "credit": "W. M. Thomson, The Land and the Book, Harper 1859 – Internet Archive",
+       "url": "https://archive.org/details/landbookorbiblic0000wmth/page/279",
+       "use": "עיצוב המחנה המאולתר של הניצולים ומה שקרה בימים שאחרי",
+       "caveat": "טקסט ולא תמונה",
+       "pinned": false
+      },
+      {
+       "id": "S2-F03",
+       "label": "F3",
+       "src": "research/station-02/f-safed-earthquake-1837/03_times-report-chasseaud-letter_safed-tiberias_1837.jpg",
+       "title": "The Times, מרץ 1837: מכתב הקונסול הבריטי",
+       "shows": "מכתב מבירות מ-25.1.1837: הרעידה ביום ראשון לפני השקיעה, 'כ-500 ישראלים ועוד כמותם נוצרים ומוסלמים בצפת בלבד', חילוץ חיים אחרי 8–10 ימים, בקשה לאוהלים ולכיסויים. הערכה אחרת: 3,000. קהילת גיברלטר מתאבלת ואוספת תרומות.",
+       "date": "1 במרץ 1837",
+       "place": "צפת וטבריה (דיווח מבירות ומגיברלטר)",
+       "credit": "The Times (London), 1 March 1837 – Wikimedia Commons, נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Galilee_Earthquake_report_in_the_Times_1_March_1837.jpg",
+       "use": "מסמך מתקופת האירוע לאינסרט ולבדיקת עובדות. מראה שהעולם היהודי שמע על האסון",
+       "caveat": "גרסה ברזולוציה של 960 פיקסלים (המקור 613). מספר ההרוגים מוקדם ונמוך",
+       "pinned": false
+      },
+      {
+       "id": "S2-F04",
+       "label": "F4",
+       "src": "research/station-02/f-safed-earthquake-1837/04_roberts-tiberias-from-walls-safed-distance_tiberias_1839.jpg",
+       "title": "רוברטס: טבריה מהחומות, וצפת ברקע",
+       "shows": "טבריה ב-22.4.1839, כשנתיים אחרי הרעידה: חומות פרוצות, מצודה סדוקה, סוכות וצריפים מאולתרים בחזית, חורבות קשתות במים. החרמון המושלג ברקע. לפי הכותרת, צפת נמצאת על ההר הרחוק.",
+       "date": "שורטט 22.4.1839, ליתוגרפיה 1842",
+       "place": "טבריה (צפת ברקע)",
+       "credit": "David Roberts / Louis Haghe – Cleveland Museum of Art 1927.132, CC0",
+       "url": "https://www.clevelandart.org/art/1927.132",
+       "use": "איך נראית עיר שנפגעה, שנתיים אחרי. סוכות מאולתרות. אבן, אור וצבע של הגליל",
+       "caveat": "צפת עצמה כמעט לא נראית. הצבעים והדמויות רומנטיים, ויש לא מעט תוספות של האמן",
+       "pinned": false
+      },
+      {
+       "id": "S2-F05",
+       "label": "F5",
+       "src": "research/station-02/f-safed-earthquake-1837/05_roberts-tiberias-damaged-citadel-walls_tiberias_1839.jpg",
+       "title": "רוברטס: טבריה והכנרת, המצודה הפרוצה",
+       "shows": "מבט מלמעלה על טבריה ב-1839: המצודה עם פרצה גדולה בקיר, חומות שבורות ומגדלים עגולים לאורך החוף, בתים נמוכים עם גגות שטוחים.",
+       "date": "אפריל 1839, ליתוגרפיה 1842",
+       "place": "טבריה",
+       "credit": "David Roberts / Louis Haghe – Cleveland Museum of Art 1927.80, CC0",
+       "url": "https://www.clevelandart.org/art/1927.80",
+       "use": "שוט פתיחה רחב של טבריה אחרי הרעידה, ועיר בגליל עם גגות שטוחים",
+       "caveat": "לפי המוזיאון הכותרת היא 'looking towards Hebron', אבל בפועל המבט הוא אל הכנרת והגולן. המבט רחוק",
+       "pinned": false
+      },
+      {
+       "id": "S2-F06",
+       "label": "F6",
+       "src": "research/station-02/f-safed-earthquake-1837/06_vandevelde-view-from-ruined-castle_safed_1852-pub1857.jpg",
+       "title": "ואן דה ולדה: מבט מהמצודה ההרוסה של צפת",
+       "shows": "מראש גבעת המצודה של צפת אל הכנרת: שרידי קירות המצודה ההרוסה, בתי אבן נמוכים עם גגות שטוחים, דרך עם חמור, וזיתים. נראית הכנרת ומאחוריה הגולן.",
+       "date": "שורטט 1851–52, הודפס 1857",
+       "place": "צפת, גבעת המצודה",
+       "credit": "C. W. M. van de Velde, Le Pays d'Israël (1857), lith. Terry – Wikimedia Commons, נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:82.Le_lac_de_Tiberaide_vue_prise_du_chateau_de_Safed.jpg",
+       "use": "הנוף מצפת למטה. איך נראית המצודה ההרוסה. רפרנס לשוט שבו נתן מביט אל הכנרת",
+       "caveat": "15 שנה אחרי הרעידה. רואים בעיקר את האזור שליד המצודה ולא את הרובע היהודי",
+       "pinned": false
+      },
+      {
+       "id": "S2-F07",
+       "label": "F7",
+       "src": "research/station-02/f-safed-earthquake-1837/07_jewish-quarter-terraced-slope-below-castle_safed_1881.jpg",
+       "title": "הרובע היהודי בצפת על המדרון",
+       "shows": "הרובע היהודי במערב ובצפון-מערב הגבעה, מתחת למצודה: בתים לבנים בטורים מדורגים על מדרון תלול, גג מעל גג. בחזית מבנה אבן עם כיפה, וגברים יהודים בגלימות ובכובעים.",
+       "date": "1881 (חריטה)",
+       "place": "צפת",
+       "credit": "Picturesque Palestine, Sinai and Egypt, ed. C. W. Wilson, 1881 – NYPL Digital Collections (image 80464), נחלת הכלל",
+       "url": "https://digitalcollections.nypl.org/",
+       "use": "הכי ברור לגבי הבנייה המדורגת שגרמה לקריסה בשרשרת. רפרנס לבניית הרובע לפני הרעידה ולהבנה איך הוא קרס",
+       "caveat": "מראה את העיר אחרי השיקום, 44 שנה אחרי הרעידה, ולא את ההריסות. הבתים ב-1837 היו באותה שיטה, אבל לא בהכרח באותו מראה",
+       "pinned": false
+      },
+      {
+       "id": "S2-F08",
+       "label": "F8",
+       "src": "research/station-02/f-safed-earthquake-1837/08_ruined-castle-hill-page_safed_1881.jpg",
+       "title": "גבעת המצודה ההרוסה של צפת",
+       "shows": "עמוד מהספר: שרידי המצודה על פסגת הגבעה, מדרגות חקלאיות על הצלע, צריח ומבנה עם כיפה ברובע המוסלמי בחזית. בטקסט: מסע בגשם ובברד, קור עז, הגעה לצפת בחצות.",
+       "date": "1881 (חריטה)",
+       "place": "צפת",
+       "credit": "Picturesque Palestine, Sinai and Egypt, 1881 – NYPL Digital Collections (image 80465), נחלת הכלל",
+       "url": "https://digitalcollections.nypl.org/",
+       "use": "צורת ההר והמצודה ההרוסה. מזג אוויר חורפי בגליל העליון",
+       "caveat": "1881. עמוד שלם עם טקסט, והחריטה אינה מלבנית. תיאור הסופה הוא של נוסע מאוחר, לא מ-1837",
+       "pinned": false
+      },
+      {
+       "id": "S2-F09",
+       "label": "F9",
+       "src": "research/station-02/f-safed-earthquake-1837/09_tiberias-castle-earthquake-damage-page_tiberias_1881.jpg",
+       "title": "מצודת טבריה: הנזק של רעידת 1837",
+       "shows": "קירות מצודה סדוקים וקרועים, מגדל שהתפצל, ופרדות ליד נחל בתחתית. לפי הכיתוב: 'מראה את הנזק שגרמה רעידת האדמה של 1837'.",
+       "date": "1881 (חריטה)",
+       "place": "טבריה",
+       "credit": "Picturesque Palestine, Sinai and Egypt, 1881 – NYPL Digital Collections (image 80450), נחלת הכלל",
+       "url": "https://digitalcollections.nypl.org/",
+       "use": "איך נראים קירות אבן שנסדקו ברעידה: סדקים אלכסוניים, פינות שנפלו, ראשי קירות שבורים",
+       "caveat": "44 שנה אחרי הרעידה. החריטה נמצאת בפרק על כנה, והנוף שמתחתיה נראה מוגזם. מדובר בטבריה ולא בצפת",
+       "pinned": false
+      },
+      {
+       "id": "S2-F10",
+       "label": "F10",
+       "src": "research/station-02/f-safed-earthquake-1837/10_roberts-jerusalem-from-north_jerusalem_1839.jpg",
+       "title": "רוברטס: ירושלים מהצפון, 1839",
+       "shows": "ירושלים מרחוק מכיוון צפון: חומות, כיפת הסלע וצריחים מעל גבעות חשופות. בחזית שיירה עם גמל ליד בריכה, ואור של בין ערביים.",
+       "date": "אפריל 1839, ליתוגרפיה 1842",
+       "place": "ירושלים, מהדרך הצפונית",
+       "credit": "David Roberts / Louis Haghe – Cleveland Museum of Art 1927.136, CC0",
+       "url": "https://www.clevelandart.org/art/1927.136",
+       "use": "רגע ההגעה של הניצולים לירושלים מהצפון, ואיך נראתה העיר ב-1837–1840",
+       "caveat": "רומנטי. שנתיים אחרי ההגעה. הדמויות אינן יהודים פרושים",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "G",
+     "key": "g-hurva-ruin-and-1864",
+     "label": "החורבה: לפני 1864 ובנויה",
+     "cards": [
+      "assets/locations/02-natan/hurva-1864/"
+     ],
+     "topic": "G — החורבה לפני 1864, ובית הכנסת החורבה כפי שנבנה (1864–1948)",
+     "summary": "חצר האשכנזים של ר' יהודה החסיד נשרפה בידי נושים ב-1720/21 ונודעה כ'חורבה'. הפרושים חנכו בפינתה הצפון-מערבית את בית הכנסת הצנוע 'מנחם ציון' (ינואר 1837), אבל המגרש הגדול נשאר הרוס. הבנייה החלה ב-1855/56 לפי תכנון אסעד אפנדי, אדריכל הסולטן, בסגנון נאו-ביזנטי ובמימון עיקרי של יחזקאל ראובן מבגדד, עם עזרת מונטיפיורי, רוטשילד ואחרים. ב-1859 עמדו הקירות והתוף בלי כיפה, והכיפה הושלמה ב-1862. החנוכה הייתה באלול תרכ\"ד (ספטמבר 1864) בשם 'בית יעקב'. מבחוץ: כיפה אפורה של כ-24 מ' על תוף עם 12 חלונות ומרפסת ברזל, קשתות ענק, חלון תלתן, אבן מסותתת, רק מגדל פינה אחד מתוך ארבעה הושלם, ומינרט סידנא עומר צמוד. מבפנים: אולם 15.5×14 מ', עזרת נשים בשלושה צדדים, ארון קודש של 12 מ' מחרסון (הגיע ב-1865), בימת עץ גבוהה עם מעקות ברזל (עד 1927), ונברשות ומנורות שמן. המתפללים האשכנזים לבשו לבוש אירופי-מזרח-אירופי.",
+     "notes": {},
+     "avoid": [
+      "לא לבלבל עם תפארת ישראל (ניסן ב\"ק), שנחנכה ב-1872; החורבה היא זו שליד המינרט",
+      "לא להעתיק את החורבה המשוחזרת של 2010 (ויטראז'ים, ציורים חדשים, 4 מגדלים שלמים)",
+      "לא לשים בימת שיש משושה ב-1864, כי היא מאחרי 1927; המקורית הייתה מעץ עם מעקות ברזל",
+      "ארון הקודש מחרסון הגיע כ-9 חודשים אחרי החנוכה (1865)",
+      "לא חשמל, לא כיפה מוזהבת, לא פרוכת עם מגן דוד כפרט ודאי",
+      "ציורי הכיפה (תכלת עם כוכבים) וציורי הקיר מתועדים מהמאה ה-20 ואינם ודאיים ל-1864",
+      "לפני 1862 אין כיפה; לפני 1855 במגרש יש רק הריסות, ובפינה בית הכנסת הקטן מנחם ציון",
+      "לא לבוש ספרדי/מזרחי לאשכנזים, לא חליפות או בגדים של המאה ה-20",
+      "לא להשתמש בחורבות של 1948/1967 כרפרנס לחורבה של המאה ה-18",
+      "להסיר מבנים מאוחרים מצילומי 1900+ (תפארת ישראל, גגות רעפים, המגדל הרוסי בהר הזיתים)"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Hurva Synagogue — Wikipedia (EN)",
+       "url": "https://en.wikipedia.org/wiki/Hurva_Synagogue"
+      },
+      {
+       "n": 2,
+       "title": "בית הכנסת החורבה — ויקיפדיה העברית",
+       "url": "https://he.wikipedia.org/wiki/בית_הכנסת_החורבה"
+      },
+      {
+       "n": 3,
+       "title": "Arie Morgenstern, 'The Hurva Synagogue 1700–2010', Jewish Action (OU), 2010",
+       "url": "https://jewishaction.com/jewish-world/history/the_hurva_synagogue_1700-2010/"
+      },
+      {
+       "n": 4,
+       "title": "Philipp Wolff, Jerusalem (Leipzig: J.J. Weber, 1872) — Internet Archive",
+       "url": "https://archive.org/details/jerusalem00wolf"
+      },
+      {
+       "n": 5,
+       "title": "Louis de Clercq, 'Jérusalem: Synagogue juive et environs', Dec. 1859 — Penn Libraries",
+       "url": "https://digitalcollections.library.upenn.edu/items/76c8aebb-1df2-4f8e-8fc7-16dbdc89c1ad"
+      }
+     ],
+     "images": [
+      {
+       "id": "S2-G01",
+       "label": "G1",
+       "src": "research/station-02/g-hurva-ruin-and-1864/01_hurva-under-construction-before-dome_jewish-quarter_1859.jpg",
+       "title": "החורבה בבנייה, לפני הכיפה (דה קלרק)",
+       "shows": "מבט מגג ממערב על הרובע היהודי: במרכז בניין החורבה בבנייה, עם קשת גדולה, חלון תלתן, שלושה פתחים מקושתים ותוף עם חלונות, בלי כיפה. מימין מינרט סידנא עומר, ברקע כיפת הסלע והר הזיתים. בחזית גגות שטוחים וכיפות אבן.",
+       "date": "דצמבר 1859",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Louis De Clercq (Met Museum DP345510; Penn Libraries, Lenkin Collection), Public Domain via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9rusalem._Synagogue_juive_et_environs_MET_DP345510.jpg",
+       "use": "מצב האתר בשנים שבין החורבה לחנוכה; קו רקיע של הרובע ב-1859–1862",
+       "caveat": "הצילום דהוי. זה שלב ביניים: לא מצב החורבה של לפני 1855 ולא המבנה הגמור",
+       "pinned": false
+      },
+      {
+       "id": "S2-G02",
+       "label": "G2",
+       "src": "research/station-02/g-hurva-ruin-and-1864/02_detail-hurva-walls-and-drum-no-dome_jewish-quarter_1859.jpg",
+       "title": "פרט: קירות ותוף בלי כיפה",
+       "shows": "הגדלה מהתמונה 01: חזית עם קשת ענק, חלון תלתן ושלושה פתחי כניסה מקושתים, תוף פתוח עם חלונות מקושתים בלי כיפה, ומינרט סידנא עומר צמוד מימין.",
+       "date": "דצמבר 1859",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Louis De Clercq, Public Domain via Wikimedia Commons (חיתוך)",
+       "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9rusalem._Synagogue_juive_et_environs_MET_DP345510.jpg",
+       "use": "רפרנס לחזית, לחלון התלתן ולפרופורציות",
+       "caveat": "רזולוציה בינונית אחרי החיתוך",
+       "pinned": false
+      },
+      {
+       "id": "S2-G03",
+       "label": "G3",
+       "src": "research/station-02/g-hurva-ruin-and-1864/03_hurva-dome-and-sidna-omar-minaret_jewish-quarter_1860s-1880.jpg",
+       "title": "החורבה הגמורה ומינרט סידנא עומר",
+       "shows": "החורבה עם הכיפה האפורה הגדולה על תוף עם חלונות, בלי מרפסת ברזל בולטת. משמאל מינרט סידנא עומר. בחזית חצר פתוחה, חומות אבן נמוכות, גגות שטוחים וכיפות של בתי הרובע. סביר שבחזית רואים את שטח החצר ההרוס.",
+       "date": "1860–1880 (לפי פיקיוויקי)",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "John Cramb (מיוחס), PikiWiki Israel, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_72471_the_h39churva_synagogue.jpg",
+       "use": "מראה חיצוני הכי קרוב לשנות ה-60 של המאה ה-19; רפרנס לשוט ההגעה של נתן",
+       "caveat": "התיארוך רחב (1860–1880). הייחוס לקראמב לפי פיקיוויקי בלבד",
+       "pinned": false
+      },
+      {
+       "id": "S2-G04",
+       "label": "G4",
+       "src": "research/station-02/g-hurva-ruin-and-1864/04_engraving-new-ashkenazi-synagogue-with-ruins_jerusalem_1872.jpg",
+       "title": "תחריט: 'בית הכנסת החדש של האשכנזים'",
+       "shows": "תחריט עץ מספרו של פיליפ וולף: כיפה על תוף, חזית עם קשת וחלון תלתן, אגף קשת גבוה מימין, מינרט סידנא עומר. בחזית הריסות, קשתות שבורות וקמרונות. זו תמונה של שרידי חצר החורבה הישנה שעוד לא נוקתה. על הגג נראים שני אנשים בגלימות.",
+       "date": "1872 (פורסם)",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Philipp Wolff, Jerusalem (Leipzig: J.J. Weber, 1872), Internet Archive (jerusalem00wolf), Public Domain",
+       "url": "https://archive.org/details/jerusalem00wolf/page/n126/mode/1up",
+       "use": "הרפרנס הטוב ביותר לחיבור בין ההריסות הישנות לבניין החדש, כמעט בזמן הסיפור",
+       "caveat": "תחריט, ולכן יש בו פישוט אמנותי",
+       "pinned": false
+      },
+      {
+       "id": "S2-G05",
+       "label": "G5",
+       "src": "research/station-02/g-hurva-ruin-and-1864/05_hurva-dome-veranda-tiferet-israel-behind_jewish-quarter_before1899.jpg",
+       "title": "החורבה עם מרפסת הכיפה, ותפארת ישראל ברקע",
+       "shows": "מימין החורבה: כיפה גדולה ותוף עם מרפסת היקפית ומעקה ברזל. במרכז הרחוק כיפת תפארת ישראל (ניסן ב\"ק). משמאל מגדל הרוסי בהר הזיתים. בתים עם גגות רעפים.",
+       "date": "לפני 1899",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Unknown (סריקה מספר), Public Domain via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Synagogue_(before_1899).jpg",
+       "use": "רפרנס למרפסת סביב הכיפה ולהבחנה בין החורבה לתפארת ישראל",
+       "caveat": "יש בה גגות רעפים ומגדל רוסי (1880s), שהם מאוחרים ל-1864. איכות סריקה מספר",
+       "pinned": false
+      },
+      {
+       "id": "S2-G06",
+       "label": "G6",
+       "src": "research/station-02/g-hurva-ruin-and-1864/06_jewish-quarter-panorama-hurva-right-tiferet-left_jerusalem_1900.jpg",
+       "title": "הרובע היהודי ושני בתי הכנסת הגדולים",
+       "shows": "מבט מהר ציון/החומה: בחזית שטח פתוח עם שרידים, באמצע מקבץ בתים עם כיפות אבן לבנות. מימין החורבה ליד המינרט, משמאל תפארת ישראל, ברקע הר הזיתים.",
+       "date": "1900",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Underwood & Underwood (סטריאוגרף), Public Domain via Wikimedia Commons (חצי שמאלי)",
+       "url": "https://commons.wikimedia.org/wiki/File:The_Jewish_Quarter_of_Jerusalem_with_its_two_Synagogues_-_Palestine.jpg",
+       "use": "שוט פתיחה רחב של הרובע, טקסטורת גגות",
+       "caveat": "תפארת ישראל (1872) לא הייתה קיימת ב-1864, יש להסיר אותה בסצנה של 1864",
+       "pinned": false
+      },
+      {
+       "id": "S2-G07",
+       "label": "G7",
+       "src": "research/station-02/g-hurva-ruin-and-1864/07_hurva-dome-drum-veranda-closeup_jewish-quarter_1900.jpg",
+       "title": "החורבה מקרוב: כיפה, תוף ומרפסת",
+       "shows": "מבט קרוב יחסית: כיפה אפורה, תוף עם חלונות מקושתים ומרפסת ברזל, מגדל פינה עם חלונות, מינרט סידנא עומר מימין, ובתי אבן עם כיפות מסביב.",
+       "date": "1900",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "Underwood & Underwood, Public Domain via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem,_Hurva_Synagogue.jpg",
+       "use": "רפרנס מפורט לכיפה, לתוף ולסביבה המיידית",
+       "caveat": "חלק מהבתים סביב נבנו אחרי 1864",
+       "pinned": false
+      },
+      {
+       "id": "S2-G08",
+       "label": "G8",
+       "src": "research/station-02/g-hurva-ruin-and-1864/08_interior-original-bimah-and-ark_hurva_c1920.jpg",
+       "title": "פנים: הבימה המקורית וארון הקודש",
+       "shows": "גלויה: בימה גבוהה מוגבהת עם מעקות ברזל מסולסלים, ארבעה עמודים לבנים עם כותרות וכתר מעוטר מעליה. ברקע ארון הקודש בשתי קומות עם עמודים, ונברשות עטופות בבד. כיתוב: 'Jerusalem, The Synagogue Hurva' / 'חורבת ר' יהודה החסיד'.",
+       "date": "כ-1920 (לפני 1927)",
+       "place": "ירושלים, בית הכנסת החורבה",
+       "credit": "Eliahu Bros. (גלויה מס' 217), Public Domain via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Churva.jpg",
+       "use": "הרפרנס הכי חשוב לפנים בשנים 1864–1927: זו הבימה המקורית מלפני רעידת 1927",
+       "caveat": "הצילום מכ-1920, וייתכנו שינויים מאז 1864 (נברשות, ציורים)",
+       "pinned": false
+      },
+      {
+       "id": "S2-G09",
+       "label": "G9",
+       "src": "research/station-02/g-hurva-ruin-and-1864/09_aron-kodesh-detail_hurva_pre1948.jpg",
+       "title": "ארון הקודש מקרוב",
+       "shows": "ארון קודש מגולף רב-קומות עם עמודים לבנים, עיטורי צמחים, פרוכת כהה רקומה, מדרגות עם מעקה, עמוד חזן מימין ומנורות תלויות.",
+       "date": "לפני 1948",
+       "place": "ירושלים, בית הכנסת החורבה",
+       "credit": "Unknown, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_holy_ark_detail.jpg",
+       "use": "פרטי גילוף ועיצוב לארון הקודש",
+       "caveat": "רזולוציה נמוכה (520×717). הארון הגיע מחרסון רק ב-1865, אחרי החנוכה",
+       "pinned": false
+      },
+      {
+       "id": "S2-G10",
+       "label": "G10",
+       "src": "research/station-02/g-hurva-ruin-and-1864/10_interior-full-view-dome-ark-bimah_hurva_1934-39.jpg",
+       "title": "פנים: מבט כללי",
+       "shows": "מבט מלא לעבר ארון הקודש: קשת ענק, ציורי מדליונים בפינות הכיפה, נברשות בדולח, ספסלי עץ, ובמרכז בימת השיש המשושה עם כוכבים.",
+       "date": "1934–1939",
+       "place": "ירושלים, בית הכנסת החורבה",
+       "credit": "Matson Photo Service / American Colony (LOC, matpc), Public Domain via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Syn_Jeru2.jpg",
+       "use": "קנה מידה, נפח האולם ומיקום הארון מול הבימה",
+       "caveat": "הבימה כאן מאחרי 1927 ולא מתאימה ל-1864. ציורי הקיר מאוחרים. רזולוציה נמוכה",
+       "pinned": false
+      },
+      {
+       "id": "S2-G11",
+       "label": "G11",
+       "src": "research/station-02/g-hurva-ruin-and-1864/11_interior-ark-lamps-wall-paintings_hurva_1934.jpg",
+       "title": "פנים: ארון הקודש, מנורות וקירות מצוירים",
+       "shows": "ארון הקודש הגבוה עם עמודים לבנים, מנורות שמן/נפט תלויות ונברשת בדולח, קירות עם עיטורי טיח מצוירים, ספסלי עץ ובימת שיש מימין.",
+       "date": "1934",
+       "place": "ירושלים, בית הכנסת החורבה",
+       "credit": "ד\"ר הנס לוירר (PikiWiki Israel), via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4655_Jerusalem_Synagogue.jpg",
+       "use": "מנורות שמן תלויות (מתאים לתקופה שלפני החשמל) וחומרים",
+       "caveat": "פרוכת עם מגן דוד ובימת שיש מאוחרות",
+       "pinned": false
+      },
+      {
+       "id": "S2-G12",
+       "label": "G12",
+       "src": "research/station-02/g-hurva-ruin-and-1864/12_hurva-over-old-city-rooftops_jewish-quarter_1934.jpg",
+       "title": "החורבה מעל גגות העיר העתיקה",
+       "shows": "מבט מגג: כיפה עם מרפסת, מגדל פינה, ובחזית בתי אבן, חצרות וכביסה. ברקע מינרט, כנסיות ונוף העיר.",
+       "date": "1934",
+       "place": "ירושלים, הרובע היהודי",
+       "credit": "ד\"ר הנס לוירר (PikiWiki Israel), via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4656_Jerusalem.jpg",
+       "use": "טקסטורת אבן, אור וצל וגגות, למבט 'מעל הגגות'",
+       "caveat": "בניינים ברקע מאוחרים ל-1864",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-hurva-destroyed-1948",
+     "label": "החורבה ההרוסה, 1948–1977",
+     "cards": [
+      "assets/locations/05-independence/jewish-quarter-1948/",
+      "assets/locations/05-independence/evacuation/",
+      "assets/locations/07-six-day/hurva-ruin/"
+     ],
+     "topic": "החורבה ההרוסה, 1948 עד 2005: הפיצוץ, נפילת הרובע, ההריסות והקשת של 1977",
+     "summary": "ב-1864 נחנך בית הכנסת 'חורבת רבי יהודה החסיד' (החורבה), בית הכנסת האשכנזי המרכזי בירושלים. הוא תוכנן על ידי אסעד אפנדי בסגנון נאו-ביזנטי, עם כיפה שגובהה כ-24 מטר וארבעה מגדלים בפינות. תאריכי מפתח: ב-27 במאי 1948 (י\"ח באייר תש\"ח), במהלך הקרב על העיר העתיקה, פוצץ בית הכנסת על ידי הלגיון הערבי הירדני בפיקודו של עבדאללה א-תל. פאוזי אל-קוטב הניח חבית נפץ ליד הקיר, והלגיון השלים את ההרס אחרי שכבש את המבנה. ב-28 במאי 1948 נכנע הרובע. לפי דיווח ועדת ההפוגה הכניעה הייתה בסביבות 18:00. התושבים פונו דרך שער ציון אל ירושלים המערבית, והגברים הלוחמים נלקחו לשבי בירדן. בין 1948 ל-1967 הרובע היה נטוש והרוס. ביוני 1967 מצאו חיילי צה\"ל קירות חיצוניים חלקיים בלי כיפה ובלי גג, וערימות אבנים. מקור אחד (JVL) טוען ש'נשארה רק קשת אחת', אבל זה לא מתאים לתמונות מ-1967, שבהן רואים קירות שלמים חלקית. לואי קאהן הציע שלוש תוכניות בין 1968 ל-1973, ואף אחת לא בוצעה. ב-1977 נבנתה קשת הנצחה אחת בגובה כ-16 מטר, שמשחזרת אחת מארבע הקשתות שנשאו את הכיפה. הקשת עמדה לבדה מעל השרידים עד שהשחזור התחיל.",
+     "notes": {},
+     "avoid": [
+      "לא לבלבל עם בית הכנסת תפארת ישראל (ניסן ב\"ק), שגם הוא פוצץ ב-1948 ונשארו ממנו שרידים ליד החורבה. אצלו אין קשת גבוהה",
+      "לא להראות את קשת 1977 בסצנות של 1948 או של יוני 1967. הקשת עוד לא הייתה קיימת אז",
+      "ב-1967 לא להראות שטח ריק עם קשת אחת. לפי התמונות עמדו קירות חלקיים גבוהים עם חלונות",
+      "לא להשתמש בפנים המשוחזר מ-2010 (קירות לבנים, ציורים כחולים, נברשות חדשות) כדי לתאר את 1864 או את 1948",
+      "מגדל המסגד סידנא עומר עומד צמוד לחורבה ונראה ברוב התמונות. לא למחוק אותו ולא להפוך אותו לבית כנסת",
+      "לא להציג את 'Jewish Quarter on fire' בתור רגע הפיצוץ של החורבה. לא ברור מאיזה מבנה עולה העשן",
+      "תמונות PikiWiki מ-1967 קיימות בקומונס גם כגרסאות מראה (71351, 71354). לא להשתמש בשתי הגרסאות יחד",
+      "לא להשתמש בצילומי ג'ון פיליפס (LIFE) מ-1948. הם מוגנים בזכויות יוצרים ולא הורדו"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Hurva Synagogue – Wikipedia (English), sections 'Destruction' and 'Commemorative arch'",
+       "url": "https://en.wikipedia.org/wiki/Hurva_Synagogue"
+      },
+      {
+       "n": 2,
+       "title": "בית הכנסת החורבה – ויקיפדיה העברית",
+       "url": "https://he.wikipedia.org/wiki/בית_הכנסת_החורבה"
+      },
+      {
+       "n": 3,
+       "title": "The Hurva Synagogue – Jewish Virtual Library (AICE)",
+       "url": "https://www.jewishvirtuallibrary.org/the-hurva-synagogue"
+      },
+      {
+       "n": 4,
+       "title": "FRUS 1948 vol. V part 2, doc. 345: telegram 867N.01/5-2948 (surrender of the Jewish Quarter, evacuation via Zion Gate) – U.S. Office of the Historian",
+       "url": "https://history.state.gov/historicaldocuments/frus1948v05p2/d345"
+      },
+      {
+       "n": 5,
+       "title": "Wikimedia Commons – Category:Historical images of the Hurva Synagogue / Category:Hurva arch",
+       "url": "https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hurva_Synagogue"
+      }
+     ],
+     "images": [
+      {
+       "id": "S5-A01",
+       "label": "A1",
+       "src": "research/station-05/a-hurva-destroyed-1948/01_jewish-quarter-burning_jerusalem-old-city_1948-05.jpg",
+       "title": "הרובע היהודי עולה בעשן",
+       "shows": "מבט מגג על הרובע היהודי, עמוד עשן שחור עולה מעל הבתים, אנשים בודדים ברחבה. סוף מאי 1948",
+       "date": "1948-05 (May/June 1948 according to the source)",
+       "place": "הרובע היהודי, העיר העתיקה, ירושלים",
+       "credit": "John Roy Carlson (Arthur Derounian), from the book 'From Cairo to Damascus', 1951 – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter_on_fire.jpg",
+       "use": "האווירה של יום הנפילה: עשן מעל הגגות, גגות הכיפה של העיר העתיקה, אור לבן ומאובק",
+       "caveat": "לא ברור אם העשן עולה מהחורבה עצמה או ממבנה אחר ברובע. לא להציג את התמונה בתור 'פיצוץ החורבה'",
+       "pinned": false
+      },
+      {
+       "id": "S5-A02",
+       "label": "A2",
+       "src": "research/station-05/a-hurva-destroyed-1948/02_rabbi-with-white-flag-surrender_jewish-quarter_1948-05-28.jpg",
+       "title": "רב עם דגל לבן ליד חייל הלגיון",
+       "shows": "רב זקן בגלימה שחורה ובכובע מחזיק דגל לבן, לידו חייל הלגיון הערבי עם כאפייה ורובה, על רקע קיר אבן",
+       "date": "1948-05-28 (expected; the Commons caption says 28 March 1948, apparently a mistake)",
+       "place": "הרובע היהודי, העיר העתיקה, ירושלים",
+       "credit": "John Roy Carlson (Arthur Derounian), 1952 – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Jewish_Quarter.jpg",
+       "use": "רגע הכניעה, הלבוש של רבני הרובע ושל חיילי הלגיון",
+       "caveat": "התיאור בקומונס אומר '28 March 1948', אבל הכניעה הייתה ב-28 במאי 1948. כנראה טעות בחודש, לאמת לפני שימוש בכתובית",
+       "pinned": false
+      },
+      {
+       "id": "S5-A03",
+       "label": "A3",
+       "src": "research/station-05/a-hurva-destroyed-1948/03_residents-evacuated-zion-gate_jerusalem_1948-05.jpg",
+       "title": "תושבי הרובע מפונים דרך השער",
+       "shows": "קהל צפוף של נשים, ילדים וזקנים עם מטפחות, כובעים ותיקים, דוחק אל פתח שער אבן גבוה",
+       "date": "1948-05-28/29",
+       "place": "שער ציון (לפי התיאור), העיר העתיקה, ירושלים",
+       "credit": "Unknown photographer – Public domain (Wikimedia Commons, 'Jewish Quarter Refugees.jpg')",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter_Refugees.jpg",
+       "use": "הרפרנס העיקרי לסצנת הפינוי של אליהו בן ה-7: לבוש, צפיפות, השער, ילדים בקהל",
+       "caveat": "אין שם צלם ותאריך מדויק בקומונס. הזיהוי כשער ציון לקוח מהתיאור בלבד",
+       "pinned": false
+      },
+      {
+       "id": "S5-A04",
+       "label": "A4",
+       "src": "research/station-05/a-hurva-destroyed-1948/04_arab-legion-soldier-in-hurva-ruins_jerusalem_1948-05.jpg",
+       "title": "חייל הלגיון בתוך הריסות החורבה",
+       "shows": "חייל עם כאפייה ורובה עומד על ערימת אבנים בתוך החורבה ההרוסה. מאחוריו קיר עם חלונות וקשת גדולה",
+       "date": "1948-05 (after May 27-28, 1948)",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "John Roy Carlson (Arthur Derounian), 1952 – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Arab_Legion_soldier_in_ruins_of_Hurva.jpg",
+       "use": "התמונה הוודאית היחידה של החורבה ההרוסה מ-1948: גובה הקירות, ערימות האבן, הקשת",
+       "caveat": "רזולוציה נמוכה (585 פיקסלים), סריקה מספר. לפי הכתובית המקורית החייל מחזיק ספר תורה מחולל, וזה לא נראה בבירור",
+       "pinned": false
+      },
+      {
+       "id": "S5-A05",
+       "label": "A5",
+       "src": "research/station-05/a-hurva-destroyed-1948/05_jewish-quarter-ruins-jordanian-era_jerusalem_early-1950s.jpg",
+       "title": "הרובע היהודי ההרוס בתקופה הירדנית",
+       "shows": "מבט רחב על הרובע עם בתים הרוסים וחסרי גג, מבנה גבוה הרוס משמאל, הר הזיתים ברקע",
+       "date": "early 1950s (published 1957)",
+       "place": "הרובע היהודי, העיר העתיקה, ירושלים",
+       "credit": "Glubb Pasha (John Bagot Glubb), 'A Soldier with the Arabs', 1957 – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter_(Glubb).jpg",
+       "use": "המראה של הרובע בין 1948 ל-1967: רובע נטוש, קירות בלי גגות",
+       "caveat": "לא זיהיתי בוודאות את החורבה בתמונה. המבנה הגבוה משמאל הוא כנראה בית כנסת אחר (אולי תפארת ישראל), לא החורבה",
+       "pinned": false
+      },
+      {
+       "id": "S5-A06",
+       "label": "A6",
+       "src": "research/station-05/a-hurva-destroyed-1948/06_hurva-ruins-through-arch_jewish-quarter_1967.jpg",
+       "title": "הריסות החורבה ב-1967",
+       "shows": "מבט דרך קשת על קירות החורבה השבורים, ערימות אבן, מעקה ברזל ואנשים בודדים בין ההריסות. שחור-לבן",
+       "date": "1967",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Unknown photographer – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Hurva_synagogue,_Jerusalem_1967.jpg",
+       "use": "מה שאליהו הצנחן רואה ביוני 1967: קירות גבוהים ושבורים בלי כיפה, אבנים בכל מקום",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S5-A07",
+       "label": "A7",
+       "src": "research/station-05/a-hurva-destroyed-1948/07_hurva-ruins-bimah-platform-minaret_jewish-quarter_1967-70.jpg",
+       "title": "בסיס הבימה בין ההריסות, צבע",
+       "shows": "בסיס הבימה המשושה בתוך ההריסות, ערימת אבנים מסודרת, שריד של עמוד גבוה, ומגדל המסגד סידנא עומר ברקע. צילום צבע",
+       "date": "1967-1970",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Roni Kenigsberg, PikiWiki Israel – CC BY 2.5",
+       "url": "https://commons.wikimedia.org/wiki/File:93024_jerusalem_-_the_ruined_synagogue_PikiWiki_Israel.jpg",
+       "use": "הצבע והמרקם של האבן, היחס בין החורבה למסגד סידנא עומר",
+       "caveat": "שקופית דהויה עם גוון ירקרק, צריך תיקון צבע. בקומונס יש גרסה מראה (71351) ולא ברור איזה כיוון נכון",
+       "pinned": false
+      },
+      {
+       "id": "S5-A08",
+       "label": "A8",
+       "src": "research/station-05/a-hurva-destroyed-1948/08_hurva-ruined-walls-with-visitors_jewish-quarter_1967-70.jpg",
+       "title": "קירות החורבה עם מבקרים",
+       "shows": "קיר החורבה עם קשת וחלון, שרידי מגדלים שבורים, מגדל סידנא עומר, ומבקרים בלבוש שנות ה-60 בחזית",
+       "date": "1967-1970",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Roni Kenigsberg, PikiWiki Israel – CC BY 2.5",
+       "url": "https://commons.wikimedia.org/wiki/File:93101_jerusalem_-_the_ruined_synagogue_PikiWiki_Israel.jpg",
+       "use": "הסצנה של 1967: גובה הקירות, אנשים ליד ההריסה, הלבוש של התקופה",
+       "caveat": "גוון ירקרק של שקופית ישנה. גם כאן יש גרסה מראה (71354), כך שהכיוון לא ודאי",
+       "pinned": false
+      },
+      {
+       "id": "S5-A09",
+       "label": "A9",
+       "src": "research/station-05/a-hurva-destroyed-1948/09_memorial-arch-over-ruins_jewish-quarter_late-1970s.jpg",
+       "title": "הקשת ההנצחתית מעל ההריסות",
+       "shows": "הקשת הבודדת מעל שרידי הקירות, מעקות לבנים ועציצים בחזית, שמיים כחולים",
+       "date": "after 1977 (the National Library dates it 1968)",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Moshe Marlin Levin, The National Library of Israel – CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997008872774505171.jpg",
+       "use": "מראה הקשת בשנותיה הראשונות, עם האבן הבהירה החדשה מול השרידים הישנים",
+       "caveat": "הספרייה הלאומית מתארכת ל-1968, אבל הקשת נבנתה ב-1977, ולכן התמונה צולמה ב-1977 או אחריה",
+       "pinned": false
+      },
+      {
+       "id": "S5-A10",
+       "label": "A10",
+       "src": "research/station-05/a-hurva-destroyed-1948/10_memorial-arch-and-ruin-walls_jewish-quarter_1977-2005.jpg",
+       "title": "הקשת והשרידים, מבט רחב",
+       "shows": "הקשת הגבוהה נמתחת מעל שרידי החורבה, קירות שבורים מימין, בתי הרובע המשוקם ברקע, מעקה צהוב",
+       "date": "before 2005 (scan of an older photo, uploaded 2014)",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Shai Halevi – CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:בית_הכנסת_לפני_השיחזור.jpg",
+       "use": "הפריים הטוב ביותר של הקשת עומדת לבד: קנה מידה, צבע אבן, אור שקיעה",
+       "caveat": "תאריך הצילום לא ידוע, אבל הוא בין 1977 ל-2005",
+       "pinned": false
+      },
+      {
+       "id": "S5-A11",
+       "label": "A11",
+       "src": "research/station-05/a-hurva-destroyed-1948/11_arch-and-ruin-detail-bw_jewish-quarter_c1990s.jpg",
+       "title": "פרט של הקשת והקיר ההרוס, שחור-לבן",
+       "shows": "הקשת עולה מקיר שבור, חלון של החורבה המקורית, שלט 'סכנה כאן בונים' של החברה לפיתוח הרובע, ומגדל המסגד",
+       "date": "c. 1980s-2000s (photo in a book; scan uploaded 2012)",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Oren Rosenfeld – CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Synagogue_before_restoration.jpg",
+       "use": "מרקם האבן של הקיר המקורי לעומת הקשת החדשה, וחלונות 1864 ששרדו",
+       "caveat": "זו סריקה של עמוד מספר, עם פס כתובית ולוגו בתחתית שצריך לחתוך. התאריך לא ידוע",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-hurva-rebuilt-2010",
+     "label": "החורבה הבנויה מחדש, 2010",
+     "cards": [
+      "assets/locations/08-rebuild/hurva-construction/",
+      "assets/locations/08-rebuild/hurva-2010/",
+      "assets/locations/09-final/hurva-today/"
+     ],
+     "topic": "החורבה המשוחזרת: הבנייה (2006-2010), החנוכה ב-15.3.2010 והמבנה היום",
+     "summary": "ב-2000 אישרה הממשלה לשחזר את בית הכנסת בסגנון המקורי מהמאה ה-19. הבנייה התחילה ב-2005, ויש מקורות שאומרים 2003 או 2006. האדריכל הוא נחום מלצר (משרד מלצר-איגרא-כהן), היזם הוא החברה לשיקום ופיתוח הרובע היהודי, והקבלן מנרב. בתחילת השחזור פורקה קשת ההנצחה של 1977. שילבו במבנה שרידים מהקירות המקוריים, ובפנים רואים אבן חשופה ישנה מאחורי ארון הקודש ובחלק התחתון של הקירות. בית הכנסת נחנך מחדש ב-15 במרץ 2010 (כ\"ט באדר תש\"ע). היום החזית בנויה מאבן ירושלמית בהירה, עם קשת גדולה בכל צד, ארבעה מגדלים, תוף חלונות עם מרפסת ברזל מסביב (פתוחה למבקרים) וכיפה לבנה בגובה של כ-24 מטר. בפנים יש ארון קודש גבוה בשתי קומות מעץ חום עם עיטורי זהב ועמודים לבנים, בימה מוגבהת עם עמודים, עזרות נשים בקומה העליונה, נברשות ברונזה, וציורי קיר כחולים עם מדליונים של ארבע ערים קדושות (חברון, קבר רחל, טבריה, מגדל דוד). המבנה עומד בכיכר החורבה, ליד מגדל סידנא עומר, הקרדו והדרך לכותל, ויש בכיכר מנורת זהב בביתן זכוכית.",
+     "notes": {},
+     "avoid": [
+      "לא להשתמש בתמונות פנים מלפני 1948 (קירות מצוירים בצבעים כהים, בימה עץ גבוהה) בתור המראה של 2010",
+      "לא להראות את קשת 1977 על המבנה המשוחזר. היא פורקה ב-2006",
+      "לא לבלבל עם בית הכנסת תפארת ישראל, שנמצא בשחזור (2014 ואילך) וצמוד לחורבה",
+      "לא לבלבל עם 'בית הכנסת הגדול' בתל אביב או עם בתי כנסת אחרים עם כיפה לבנה. בקטגוריה בקומונס יש גם תמונה שגויה של 'Tel Aviv's Great Synagogue'",
+      "תאורה כחולה בלילה ופרוכת לבנה (כמו בימים הנוראים) הן מצבים זמניים, לא המראה הרגיל",
+      "בשבת אין עגורנים או פיגומים, ואין צילום או טלפונים בתוך בית הכנסת. תמונות מהבנייה מתאימות רק לשנים 2006-2009",
+      "פנורמה אנכית (11) מעוותת את הפרופורציות. לא לבנות ממנה קומפוזיציה מדויקת"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Hurva Synagogue – Wikipedia (English), section 'Reconstruction' (architect Nahum Meltzer, rededication 15.3.2010)",
+       "url": "https://en.wikipedia.org/wiki/Hurva_Synagogue"
+      },
+      {
+       "n": 2,
+       "title": "בית הכנסת החורבה – ויקיפדיה העברית",
+       "url": "https://he.wikipedia.org/wiki/בית_הכנסת_החורבה"
+      },
+      {
+       "n": 3,
+       "title": "Hurva is again a house of prayer – The Jerusalem Post (March 2010)",
+       "url": "https://jpost.com/Israel/Article.aspx?id=170026"
+      },
+      {
+       "n": 4,
+       "title": "JTA report on the Hurva rededication, March 2010 (reconstruction began 2005)",
+       "url": "https://www.jta.org/?p=434474"
+      },
+      {
+       "n": 5,
+       "title": "Wikimedia Commons – Category:Hurva synagogue under construction / Interior of the Hurva Synagogue",
+       "url": "https://commons.wikimedia.org/wiki/Category:Hurva_synagogue_under_construction"
+      }
+     ],
+     "images": [
+      {
+       "id": "S8-A01",
+       "label": "A1",
+       "src": "research/station-08/a-hurva-rebuilt-2010/01_arch-in-scaffolding-start-of-rebuild_jewish-quarter_2006-01.jpg",
+       "title": "תחילת הבנייה: הקשת בתוך פיגומים",
+       "shows": "קשת ההנצחה של 1977 עטופה בפיגומי עץ, שלט הפרויקט, עגורן צהוב, רכבים בחזית",
+       "date": "2006-01-06",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Chesdovi – CC BY 2.5",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_construction.JPG",
+       "use": "המעבר בין הקשת הבודדת לבית הכנסת החדש: נקודת ההתחלה של השחזור",
+       "caveat": "בשחזור פירקו את הקשת של 1977. אסור להציג אותה במבנה של 2010",
+       "pinned": false
+      },
+      {
+       "id": "S8-A02",
+       "label": "A2",
+       "src": "research/station-08/a-hurva-rebuilt-2010/02_near-complete-white-dome-crane_jewish-quarter_2009-07.jpg",
+       "title": "כמעט גמור: הכיפה הלבנה עם עגורן",
+       "shows": "החזית החדשה עם הכיפה הלבנה, פיגומים אחרונים, שלט מנרב, עגורן, עץ זית בחזית",
+       "date": "2009-07/08",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Utalempe – CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_synagogue_July2009.jpg",
+       "use": "סוף הבנייה, כמה חודשים לפני החנוכה",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S8-A03",
+       "label": "A3",
+       "src": "research/station-08/a-hurva-rebuilt-2010/03_rebuilt-hurva-flags-dedication-week_jewish-quarter_2010-03-19.jpg",
+       "title": "שבוע החנוכה: דגלים על הבניין החדש",
+       "shows": "החזית המשוחזרת עם הקשת הגדולה, חלונות ויטראז', מרפסת התוף וכמה דגלי ישראל",
+       "date": "2010-03-19",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Ranbar – CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hahurva_Mertz_2010.jpg",
+       "use": "המראה של הבניין ארבעה ימים אחרי החנוכה (15.3.2010)",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S8-A04",
+       "label": "A4",
+       "src": "research/station-08/a-hurva-rebuilt-2010/04_rebuilt-hurva-front-facade_jewish-quarter_2018-07.jpg",
+       "title": "החזית המשוחזרת, מבט ישר",
+       "shows": "החזית הראשית: קשת גדולה, שלושה חלונות ויטראז', שני מגדלים, תוף עם מרפסת ברזל, כיפה לבנה, עץ זית",
+       "date": "2018-07-04",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Suicasmo – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Synagogue_20180704.jpg",
+       "use": "רפרנס ראשי לחזית היום: פרופורציות, אבן, חלונות, מרפסת הכיפה",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S8-A05",
+       "label": "A5",
+       "src": "research/station-08/a-hurva-rebuilt-2010/05_hurva-square-golden-menorah_jewish-quarter_2018-11.jpg",
+       "title": "כיכר החורבה עם המנורה",
+       "shows": "הצד המזרחי של החורבה עם חלון רוזטה, מגדל סידנא עומר משמאל, מבקרים, ומנורת הזהב בתוך ביתן זכוכית",
+       "date": "2018-11-07",
+       "place": "כיכר החורבה, הרובע היהודי",
+       "credit": "Beko – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Synagogue_07112018.jpg",
+       "use": "הכניסה של יואב ויונתן: הכיכר, אבני הריצוף, המבקרים, המנורה",
+       "caveat": "המנורה מופיעה בתמונות מ-2018 ו-2022. צריך לוודא שהיא עדיין עומדת שם היום",
+       "pinned": false
+      },
+      {
+       "id": "S8-A06",
+       "label": "A6",
+       "src": "research/station-08/a-hurva-rebuilt-2010/06_hurva-at-night-blue-lit_hurva-square_2022-10.jpg",
+       "title": "החורבה בלילה",
+       "shows": "החורבה מוארת בתאורה כחולה, מנורת הזהב, צעירים עם גיטרה בכיכר, מגדל המסגד מואר",
+       "date": "2022-10-29",
+       "place": "כיכר החורבה, הרובע היהודי",
+       "credit": "Middle East Minorities – CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hurva_Synagogue_at_night_Jerusalem_2022.jpg",
+       "use": "אווירת ערב שבת וכיכר חיה, אם הסצנה של היום מתרחשת בערב",
+       "caveat": "התאורה הכחולה לא קבועה, היא הוצבה לאירוע מסוים",
+       "pinned": false
+      },
+      {
+       "id": "S8-A07",
+       "label": "A7",
+       "src": "research/station-08/a-hurva-rebuilt-2010/07_jewish-quarter-street-with-hurva-dome_jerusalem_2019-04.jpg",
+       "title": "הרובע היהודי היום, עם הכיפה",
+       "shows": "רחוב ברובע עם עצי דקל ומטיילים, הכיפה הלבנה ומגדל סידנא עומר משמאל, עמודי הקרדו בפינה",
+       "date": "2019-04-21",
+       "place": "הרובע היהודי (ליד הקרדו), ירושלים",
+       "credit": "Bahnfrend – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter,_2019_(06).jpg",
+       "use": "ההליכה של יואב ויונתן אל בית הכנסת: הסביבה, האור, הקהל",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S8-A08",
+       "label": "A8",
+       "src": "research/station-08/a-hurva-rebuilt-2010/08_interior-ark-bimah-chandeliers_hurva_2017-08.jpg",
+       "title": "האולם: ארון הקודש, הבימה והנברשות",
+       "shows": "מבט מעזרת הנשים: ארון קודש גבוה בעץ חום עם עיטורי זהב ופרוכת שחורה, קיר אבן מקורי, נברשות ברונזה, בימה עם עמודים, לומדים",
+       "date": "2017-08-23",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Benjamín Núñez González – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Interior_de_la_sinagoga_Hurva,_Jerusalén,_Israel,_2017_01.jpg",
+       "use": "רפרנס ראשי לפנים של היום",
+       "caveat": "זה הפנים של 2010 ולא של 1864. בבניין של 1864 היו ציורי קיר אחרים וארון קודש מקורי מחרסון",
+       "pinned": false
+      },
+      {
+       "id": "S8-A09",
+       "label": "A9",
+       "src": "research/station-08/a-hurva-rebuilt-2010/09_interior-morning-prayer-tallitot_hurva_2011-11.jpg",
+       "title": "תפילת שחרית מול ארון הקודש",
+       "shows": "מבט מהמעבר המרכזי אל ארון הקודש עם פרוכת לבנה, מתפללים בטליתות, ספסלי עץ, מדליונים מצוירים של המקומות הקדושים",
+       "date": "2011-11-13",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Djampa – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Old_Jerusalem_Hurva_Synagogue_Morning_Prayer.jpg",
+       "use": "גובה העין של יונתן בכניסה: מה רואים כשנכנסים לאולם",
+       "caveat": "הפרוכת לבנה כמו בימים הנוראים. ביום רגיל ובשבת היא כהה",
+       "pinned": false
+      },
+      {
+       "id": "S8-A10",
+       "label": "A10",
+       "src": "research/station-08/a-hurva-rebuilt-2010/10_bimah-from-gallery_hurva_2010-10.jpg",
+       "title": "הבימה מלמעלה",
+       "shows": "הבימה המוגבהת עם עמודים לבנים, עיטורי זהב ומעקה ברזל, ומתפללים חרדים סביבה",
+       "date": "2010-10-10",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "Djampa – CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Old_Jerusalem_Hurva_Synagogue_Bimah.jpg",
+       "use": "מבנה הבימה ומיקומה באולם",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S8-A11",
+       "label": "A11",
+       "src": "research/station-08/a-hurva-rebuilt-2010/11_vertical-panorama-dome-galleries-ark_hurva_2012-01.jpg",
+       "title": "פנורמה אנכית: מהכיפה עד הרצפה",
+       "shows": "פנורמה אנכית: פנים הכיפה הלבן, מרפסת התוף עם חלונות ויטראז', קשתות עם מדליונים ציוריים, ארון הקודש, האולם והבימה",
+       "date": "2012-01-27",
+       "place": "בית הכנסת החורבה, הרובע היהודי",
+       "credit": "דבצפוני (Wikimedia user) – CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:פנורמה_אנכית_של_פנים_ביכ\"נ_החורבה_-_המשופץ.jpg",
+       "use": "הקשר בין הכיפה, העזרות והאולם, וגובה החלל לשוט עלייה (tilt-up)",
+       "caveat": "זו פנורמה מחוברת, ולכן יש בה עיוות עדשה. לא לקחת ממנה פרופורציות מדויקות",
+       "pinned": false
       }
      ]
     }
