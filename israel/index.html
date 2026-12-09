@@ -104,6 +104,15 @@ section{padding-top:48px}
 #seehear td[data-k="title"]{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:16px;letter-spacing:.02em;width:130px}
 #seehear td.en{direction:ltr;text-align:left}
 #seehear td.notes{position:relative;min-width:210px;width:18%;padding:0;font-size:14.5px;border-inline-start:1px solid var(--edge-soft)}
+#seehear .sh-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+#seehear .sh-tools button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid #000;border-radius:999px;background:#fff;cursor:pointer}
+#seehear .sh-tools button.pri{background:#1F6F6B;border-color:#1F6F6B;color:#fff}
+#seehear .sh-tools input{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--edge-soft);border-radius:8px;min-width:260px;direction:ltr}
+#seehear .sh-state{font-size:13.5px;color:var(--faint)}
+#seehear.editing td.ce{outline:1px dashed #9cc7c1;outline-offset:-4px;background:#f7fbfa;cursor:text}
+#seehear.editing td.ce:focus{outline:2px solid #1F6F6B;background:#fff}
+#seehear .sh-del{font-size:13px;border:0;background:none;cursor:pointer;color:#a33;padding:2px}
+#seehear .sh-add{font:inherit;font-size:14px;border:1px dashed #1F6F6B;color:#1F6F6B;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
 #seehear td.ch-empty{padding:16px 12px;color:var(--faint);font-size:15px}
 .note-in{position:absolute;inset:0;display:block;width:100%;height:100%;resize:none;overflow:hidden;font:inherit;line-height:1.65;color:inherit;background:transparent;border:0;border-radius:0;padding:12px}
 .note-in:hover{background:#fafafa}
@@ -124,6 +133,8 @@ section{padding-top:48px}
 .ch-n{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:20px}
 .ch-title{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:20px;letter-spacing:.02em}
 .ch-sub{font-size:15px}
+.vo-t{display:block;margin-top:6px;font-family:var(--f-mono);font-size:11px;color:var(--faint);white-space:nowrap}
+.sh-total{font-family:var(--f-mono);font-size:13px;color:var(--faint);margin:-8px 0 16px}
 .ch-meta{margin-inline-start:auto;font-family:var(--f-mono);font-size:12px;color:var(--faint);word-spacing:-.32em}
 .ch-tag{font-family:var(--f-mono);font-size:11px;line-height:1.5;border:1px solid var(--faint);border-radius:var(--r-xs);padding:0 7px;word-spacing:-.32em}
 .ch-tag.cut{background:var(--faint);color:#fff}
@@ -281,7 +292,7 @@ const PROJECT = {
   },
 
   seeHear: {
-    intro: 'פותחים פרק כדי לראות את השוטים שלו. כרגע הכול ריק: נמלא אחרי שהסינופסיס יינעל, החל מתחנה 2 (פיילוט).',
+    intro: 'פותחים פרק כדי לראות את השוטים שלו. פרקים 0 ו-1 בטיוטה: הקריינות בקול של סבא, והזמן מחושב ממנה (2 מילים לשנייה). ✏️ עריכה: לוחצים על כל תא ועורכים, והשמירה מתעדכנת לכולם.',
     timeLabel: 'שנה',
     titleLabel: 'שוט',
     columns: [
@@ -291,8 +302,22 @@ const PROJECT = {
       { k: 'notes', label: 'הערות', notes: true },
     ],
     chapters: [
-      { id: '0', title: 'המסגרת: החדר', sub: 'ירושלים · היום, לילה', scenes: [] },
-      { id: '1', title: 'ירושלים לאורך הדורות', sub: 'מהתנ״ך ועד המאה ה-19', scenes: [] },
+      { id: '0', title: 'המסגרת: החדר', sub: 'ירושלים · היום, לילה · טיוטה 1', scenes: [
+        { id: "0.1", time: "2026", title: "ירושלים בלילה", see: "שוט אוויר מלמעלה על ירושלים בחושך. כל האורות דולקים, העיר יפה ומוארת, והחומות מוארות באמצע.", vo_en: "—", vo_he: "—", notes: "בלי מוזיקה. רק אמביאנס של עיר בלילה מגובה: רוח, רחש תנועה רחוק. <b>קאט</b> ישר לחדר, בלי כניסה דרך החלון." },
+        { id: "0.2", time: "2026", title: "החדר", see: "חדר של ילד בן 9 היום, קצת מבולגן: מחשב על השולחן, פוסטרים, סקייטבורד בפינה, בגדים על הכיסא. על המדף סידור ותנ״ך לילדים, וכיפה סרוגה על השולחן (ממלכתי-דתי). סבא אליהו (85) סוגר את הווילון, ולפני שהוא נסגר רואים מהחלון את אורות ירושלים של היום. יונתן (9) במיטה, בפיג׳מה, ומסתכל על סבא.", vo_en: "—", vo_he: "—", notes: "הבית בקטמון: לשם יושבו המפונים מהרובע היהודי ב-1948. מהחלון שם רואים את אורות העיר, אבל כנראה לא את החומות." },
+        { id: "0.3", time: "2026", title: "השאלה", see: "יונתן שואל, וסבא נעצר עם היד על הווילון.", vo_en: "<b>Yonatan:</b> Saba, have we always lived in Jerusalem?", vo_he: "<b>יונתן:</b> סבא, תמיד גרנו בירושלים?", notes: "" },
+        { id: "0.4", time: "2026", title: "התשובה", see: "סבא מחייך ומתיישב על קצה המיטה. מכאן הקול שלו ממשיך מעל התמונות. פייד.", vo_en: "<b>Saba:</b> I'm glad you asked. But that question takes us back three thousand years.", vo_he: "<b>סבא:</b> טוב שאתה שואל. אבל השאלה הזאת לוקחת אותנו שלושת אלפים שנה אחורה.", notes: "3,000 שנה: מאז שדוד המלך עשה את ירושלים לבירה (כ-1000 לפנה״ס). את דוד לא מזכירים בקריינות, כדי לעמוד בזמן: הסרט קופץ ישר לבית שני." },
+      ] },
+      { id: '1', title: 'ירושלים לאורך הדורות', sub: 'בית שני ← החורבן והגלות · טיוטה 2', scenes: [
+        { id: "1.1", time: "בית שני", title: "ירושלים מלמעלה", see: "שוט אוויר רחב ומרשים על ירושלים בימי בית שני, לפי המודל של מוזיאון ישראל: בית המקדש לבן וזהב באמצע הר הבית, החומות, העיר העליונה עם ארמון הורדוס, והעמקים מסביב. אור בוקר. המצלמה מתקרבת לאט.", vo_en: "<b>Saba:</b> Look, Yonatan. This was Jerusalem when the Temple stood.", vo_he: "<b>סבא:</b> תסתכל, יונתן. ככה נראתה ירושלים כשבית המקדש עמד.", notes: "<b>רפרנס:</b> מודל ירושלים בסוף ימי בית שני במוזיאון ישראל (קנה מידה 1:50, לפי מחקר של פרופ׳ מיכאל אבי-יונה). קודם אוספים צילומים של המודל, ומהם בונים הדמיה שממנה לוקחים את הרפרנסים לכל השוטים בפרק." },
+        { id: "1.2", time: "בית שני", title: "עולי הרגל", see: "עולי רגל מגיעים לעיר ונכנסים בשער החומה: משפחות ברגל, חמורים עמוסים, כמה רוכבים על סוסים, ומישהו מוביל כבש. ילדים רצים ליד ההורים. רוב האנשים יהודים: ציציות בכנפות הבגדים.", vo_en: "<b>Saba:</b> Three times a year, everyone came up. On foot, on donkeys, singing.", vo_he: "<b>סבא:</b> שלוש פעמים בשנה כולם עלו לכאן. ברגל, על חמורים, ושרו בדרך.", notes: "שלושת הרגלים: פסח, שבועות וסוכות. רוב העם הגיע ברגל ועל חמורים. סוסים היו בעיקר אצל עשירים וחיילים, ולכן רק מעט רוכבים.<br>סאונד: צעדים על אבן, פעמונים של בהמות, רחש קהל." },
+        { id: "1.3", time: "בית שני", title: "השוק", see: "בתוך החומות: רחוב אבן במדרגות, חנויות משני הצדדים. דוכני לחם, כדים של שמן, ערמות תבלינים, יונים בכלובים. סוחרים קוראים, אנשים קונים ומתמקחים. רוב האנשים יהודים.", vo_en: "<b>Saba:</b> The markets were packed. Bread, oil, spices, and so much noise.", vo_he: "<b>סבא:</b> השווקים היו מלאים. לחם, שמן, תבלינים, והמון רעש.", notes: "רפרנס: \"דרך עולי הרגל\" שנחשפה בעיר דוד, רחוב מדרגות עם חנויות שעלה מבריכת השילוח אל הר הבית. היונים נמכרו לקורבנות." },
+        { id: "1.4", time: "בית שני", title: "המקווה", see: "מקווה חצוב בסלע למרגלות המדרגות הדרומיות של הר הבית. אבא ובן יורדים במדרגות לתוך המים, טובלים, ויוצאים בצד השני. מאחוריהם המדרגות הגדולות שעולות אל המקדש.", vo_en: "<b>Saba:</b> Before going up to the Temple, everyone dipped in the mikveh.", vo_he: "<b>סבא:</b> ולפני שעלו לבית המקדש, כולם טבלו במקווה.", notes: "מקוואות כאלה נחשפו ליד המדרגות הדרומיות. בחרתי במקווה ולא בהקרבת קורבן, כי לא צריך להראות שחיטה בסרט שילדים רואים. אם תעדיף קורבן: כוהן ליד המזבח ועשן עולה, מרחוק." },
+        { id: "1.5", time: "בית שני", title: "נכנסת שבת", see: "שקיעה. כוהן עומד בפינה הגבוהה של הר הבית ותוקע בחצוצרה, והעיר נרגעת. קאט לבית אבן קטן: אמא מדליקה נרות שמן מחרס, והמשפחה סביב שולחן עם לחם. ילד בגיל של יונתן מסתכל על האור. רגע שקט וחם.", vo_en: "<b>Saba:</b> On Friday, a trumpet blew from the Temple, and every home lit Shabbat lights. Like Ima.", vo_he: "<b>סבא:</b> ביום שישי תקעו בחצוצרה מבית המקדש, ובכל בית הדליקו נרות שבת. בדיוק כמו אמא.", notes: "כוהן תקע מפינת הר הבית בכניסת השבת וביציאתה (יוסף בן מתתיהו). שם נמצאה אבן עם הכתובת \"לבית התקיעה\". נרות שבת בימי בית שני היו נרות שמן.<br>רפרנס: סצנת השבת מ-One Table Across Time, בבימוי אחר. התקיעה היא אפקט קול, לא מוזיקה." },
+        { id: "1.6", time: "70 לספירה", title: "החורבן", see: "לילה. חיילים רומאים בתוך העיר, ובית המקדש עולה באש. בלי אלימות גרפית: אש, עשן, צלליות.", vo_en: "<b>Saba:</b> Then the Romans came, and burned the Temple.", vo_he: "<b>סבא:</b> ואז באו הרומאים ושרפו את בית המקדש.", notes: "" },
+        { id: "1.7", time: "70 לספירה", title: "הגלות", see: "יהודים יוצאים דרך שער החומה, חלקם בשלשלאות. ילד מסתכל אחורה על העשן שעולה מהעיר.", vo_en: "<b>Saba:</b> Many were taken far away. But we never forgot Jerusalem.", vo_he: "<b>סבא:</b> רבים נלקחו רחוק. אבל את ירושלים לא שכחנו אף פעם.", notes: "\"רבים נלקחו\" ולא \"כולם גורשו\": יהודים המשיכו לחיות בגליל. האיסור לגור בירושלים עצמה בא אחרי מרד בר כוכבא (135).<br>\"את ירושלים לא שכחנו\" הוא המשפט החוזר של סבא בכל הסרט." },
+        { id: "1.8", time: "2026", title: "בחדר", see: "חזרה לחדר. יונתן שואל. סבא מתרגש קצת מהשאלה, כי הוא עומד לספר על המשפחה שלו. יונתן לא מבין למה.", vo_en: "<b>Yonatan:</b> But Saba, if they left Jerusalem, how do we live here today?", vo_he: "<b>יונתן:</b> אבל סבא, אם הם עזבו את ירושלים, איך אנחנו גרים פה היום?", notes: "מכאן ממשיכים לפרק 2 (נתן)." },
+      ] },
       { id: '2', title: 'נתן: מהגולה עד החורבה', sub: 'שקלוב ← צפת ← ירושלים · 1808–1864 · פיילוט', scenes: [] },
       { id: '3', title: 'העליות והבריטים', sub: '1882–1945', scenes: [] },
       { id: '4', title: 'המרד: עתלית', sub: 'אוקטובר 1945', scenes: [] },
@@ -513,30 +538,135 @@ const PROJECT = {
   }
   function savedNotes() { return getJ(NKEY, {}); }
   function noteOf(s, n) { return s.id in n ? n[s.id] : (s.notes || ''); }
+  /* זמן קריינות: מחושב מהטקסט, 2 מילים לשנייה. שם הדובר (Yonatan:) ושורות ריקות לא נספרים */
+  var WPS = 2;
+  function voWords(html) {
+    var t = String(html || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/[—–]/g, ' ').trim();
+    t = t.replace(/^[^\s:]{1,20}:\s*/, '');
+    return t ? t.split(/\s+/).filter(function (w) { return /[\w\u0590-\u05FF]/.test(w); }).length : 0;
+  }
+  function fmtSec(x) { x = Math.round(x * 2) / 2; if (x < 60) return x + ' שנ׳'; var m = Math.floor(x / 60), r = Math.round(x - m * 60); return m + ':' + (r < 10 ? '0' : '') + r + ' דק׳'; }
+  function voSecs(list, k) { return list.reduce(function (a, s) { return a + voWords(s[k]) / WPS; }, 0); }
+  function voBadge(list) { var en = voSecs(list, 'vo_en'), he = voSecs(list, 'vo_he'); return (en || he) ? 'EN ' + fmtSec(en) + ' · HE ' + fmtSec(he) : ''; }
   function shRows(ch, notes) {
     var span = 4 + SH.columns.length, rows = '';
-    if (!ch.scenes.length) return '<tr><td class="ch-empty" colspan="' + span + '">עוד אין שוטים בפרק הזה.</td></tr>';
+    var addRow = editing ? '<tr class="addrow"><td colspan="' + span + '"><button type="button" class="sh-add" data-ch="' + esc(ch.id) + '">＋ הוסף שוט</button></td></tr>' : '';
+    if (!ch.scenes.length) return (editing ? '' : '<tr><td class="ch-empty" colspan="' + span + '">עוד אין שוטים בפרק הזה.</td></tr>') + addRow;
     ch.scenes.forEach(function (s, i) {
-      rows += '<tr data-id="' + esc(s.id) + '"><td class="dn"><button type="button" class="ck" aria-pressed="false" aria-label="סמן כמוכן"></button></td>' +
-        '<td class="n">' + esc(s.id) + '</td><td data-k="time">' + (s.time || '') + '</td><td data-k="title">' + (s.title || '') + '</td>' +
+      var ce = editing ? ' class="ce" contenteditable="true"' : '';
+      rows += '<tr data-id="' + esc(s.id) + '" data-idx="' + i + '"><td class="dn">' + (editing ? '<button type="button" class="sh-del" title="מחק שוט" aria-label="מחק שוט">✕</button>' : '<button type="button" class="ck" aria-pressed="false" aria-label="סמן כמוכן"></button>') + '</td>' +
+        '<td class="n' + (editing ? ' ce" contenteditable="true"' : '"') + ' data-k="id">' + esc(s.id) + '</td><td data-k="time"' + ce + '>' + (s.time || '') + '</td><td data-k="title"' + ce + '>' + (s.title || '') + '</td>'.replace('</td>', editing || !voBadge([s]) ? '</td>' : '<span class="vo-t" title="זמן קריינות לפי 2 מילים לשנייה">' + voBadge([s]) + '</span></td>') +
         SH.columns.map(function (c) {
           if (c.notes) return '<td data-k="' + c.k + '" class="notes"><textarea class="note-in" rows="1" dir="auto" placeholder="כתוב הערה" aria-label="הערה לשוט ' + esc(s.id) + '">' + esc(noteOf(s, notes)) + '</textarea><span class="note-state" aria-live="polite"></span></td>';
+          if (editing) return '<td data-k="' + c.k + '"' + (c.en ? ' dir="ltr" class="en ce"' : ' class="ce"') + ' contenteditable="true">' + (s[c.k] || '') + '</td>';
           return '<td data-k="' + c.k + '"' + (c.en ? ' dir="ltr" class="en"' : '') + '>' + (s[c.k] || '') + '</td>';
         }).join('') + '</tr>';
       if (s.gap && i < ch.scenes.length - 1) rows += '<tr class="gap" aria-hidden="true"><td colspan="' + span + '"><span>' + esc(s.gap) + '</span></td></tr>';
     });
-    return rows;
+    return rows + addRow;
+  }
+  /* ---------- עריכה משותפת: נשמר לקובץ israel/seehear.json בגיטהאב ונקרא משם בכל מקום ---------- */
+  var GH = { api: 'https://api.github.com/repos/avihai24n-oss/in-every-generation/contents/israel/seehear.json', branch: 'main' };
+  var TOK = 'ieg-github-token', editing = false, remoteSha = null, openChs = {}, shBound = false;
+  function b64dec(s) { var b = atob(s.replace(/\n/g, '')), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new TextDecoder().decode(u); }
+  function b64enc(s) { var u = new TextEncoder().encode(s), b = ''; for (var i = 0; i < u.length; i++) b += String.fromCharCode(u[i]); return btoa(b); }
+  function ghHead() { var h = { Accept: 'application/vnd.github+json' }, k = localStorage.getItem(TOK); if (k) h.Authorization = 'Bearer ' + k; return h; }
+  function applyShared(d) {
+    if (!d || !Array.isArray(d.chapters)) return;
+    d.chapters.forEach(function (rc) {
+      var ch = SH.chapters.filter(function (c) { return c.id === rc.id; })[0];
+      if (!ch) { SH.chapters.push(rc); return; }
+      if (rc.title) ch.title = rc.title; if (rc.sub != null) ch.sub = rc.sub; ch.scenes = rc.scenes || [];
+    });
+    SHOTS = SH.chapters.reduce(function (a, c) { return a.concat(c.scenes); }, []);
+  }
+  function shState(msg) { var el = shEl && $('.sh-state', shEl); if (el) el.textContent = msg; }
+  function loadShared(quiet) {
+    return fetch(GH.api + '?ref=' + GH.branch, { headers: ghHead(), cache: 'no-store' }).then(function (r) {
+      if (r.status === 404) { remoteSha = null; return null; }
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (j) {
+      if (!j) return;
+      remoteSha = j.sha;
+      if (editing) return;
+      applyShared(JSON.parse(b64dec(j.content)));
+      renderSeeHear(); stats();
+    }).catch(function (e) { if (!quiet) shState('לא הצלחתי לטעון את הגרסה המשותפת (' + e.message + '). מוצגת הגרסה השמורה בדף.'); });
+  }
+  function collectShared() {
+    SH.chapters.forEach(function (ch) {
+      var box = $('.ch[data-ch="' + ch.id + '"]', shEl); if (!box) return;
+      ch.scenes = $$('tbody tr[data-idx]', box).map(function (tr) {
+        var idx = +tr.dataset.idx, s = idx >= 0 && ch.scenes[idx] ? Object.assign({}, ch.scenes[idx]) : {};
+        $$('td[data-k]', tr).forEach(function (td) {
+          var k = td.dataset.k; if (td.classList.contains('notes')) return;
+          s[k] = k === 'id' ? td.textContent.trim() : td.innerHTML.replace(/<br\s*\/?>$/i, '').replace(/&nbsp;/g, ' ').trim();
+        });
+        return s;
+      });
+    });
+    SHOTS = SH.chapters.reduce(function (a, c) { return a.concat(c.scenes); }, []);
+    return { updated: new Date().toISOString(), chapters: SH.chapters.map(function (c) { return { id: c.id, title: c.title, sub: c.sub, scenes: c.scenes }; }) };
+  }
+  function saveShared() {
+    var data = collectShared(), key = localStorage.getItem(TOK);
+    setJ('seehear-backup', data);
+    if (!key) { askToken(); shState('כדי לשמור לכולם צריך טוקן של גיטהאב (פעם אחת בכל דפדפן). העריכה נשמרה בינתיים בדפדפן הזה.'); return; }
+    shState('שומר…');
+    var body = { message: 'Edit see/hear table from the dashboard', content: b64enc(JSON.stringify(data, null, 1)), branch: GH.branch };
+    if (remoteSha) body.sha = remoteSha;
+    fetch(GH.api, { method: 'PUT', headers: Object.assign(ghHead(), { 'Content-Type': 'application/json' }), body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { return { r: r, j: j }; }); })
+      .then(function (x) {
+        if (x.r.ok) { remoteSha = x.j.content.sha; editing = false; renderSeeHear(); stats(); shState('נשמר ✓ כל מי שיפתח את הדשבורד, מקומי או באוויר, יראה את הגרסה הזאת.'); return; }
+        if (x.r.status === 409 || x.r.status === 422) { shState('מישהו שמר גרסה אחרת בינתיים. העריכה שלך שמורה בדפדפן; רענן את הדף ונסה שוב.'); return; }
+        if (x.r.status === 401 || x.r.status === 403 || x.r.status === 404) { localStorage.removeItem(TOK); askToken(); shState('הטוקן לא עובד (' + x.r.status + '). הדבק טוקן חדש ולחץ שוב על שמירה.'); return; }
+        shState('השמירה נכשלה: ' + (x.j.message || x.r.status));
+      }).catch(function (e) { shState('השמירה נכשלה: ' + e.message + '. העריכה שמורה בדפדפן הזה.'); });
+  }
+  function askToken() { var w = $('.sh-tok', shEl); if (w) { w.hidden = false; $('input', w).focus(); } }
+  function shTools() {
+    return '<div class="sh-tools">' + (editing
+      ? '<button type="button" class="pri" data-sh="save">💾 שמירה</button><button type="button" data-sh="cancel">ביטול</button>'
+      : '<button type="button" data-sh="edit">✏️ עריכה</button>') +
+      '<span class="sh-tok" hidden><input type="password" placeholder="GitHub token (github_pat_…)" aria-label="טוקן גיטהאב"><button type="button" data-sh="tok">שמור טוקן</button></span>' +
+      '<span class="sh-state" aria-live="polite"></span></div>';
   }
   function renderSeeHear() {
     var notes = savedNotes();
+    if (shEl) $$('.ch', shEl).forEach(function (d) { openChs[d.dataset.ch] = d.open; });
     var chapters = SH.chapters.map(function (ch) {
-      return '<details class="ch' + (ch.status ? ' dim' : '') + '" data-ch="' + esc(ch.id) + '"><summary class="ch-head"><span class="ch-chev" aria-hidden="true">‹</span><span class="ch-n">' + esc(ch.id) + '</span><span class="ch-title">' + esc(ch.title) + '</span>' +
+      return '<details class="ch' + (ch.status ? ' dim' : '') + '" data-ch="' + esc(ch.id) + '"' + (openChs[ch.id] || (editing && ch.scenes.length) ? ' open' : '') + '><summary class="ch-head"><span class="ch-chev" aria-hidden="true">‹</span><span class="ch-n">' + esc(ch.id) + '</span><span class="ch-title">' + esc(ch.title) + '</span>' +
         (ch.sub ? '<span class="ch-sub">' + esc(ch.sub).replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }) + '</span>' : '') + (ch.status ? '<span class="ch-tag ' + esc(ch.status) + '">' + (ch.status === 'cut' ? 'ירד' : 'אופציונלי') + '</span>' : '') + '<span class="ch-meta"></span></summary>' +
         '<div class="tw"><table><thead><tr><th class="dn">מוכן</th><th>#</th><th>' + esc(SH.timeLabel) + '</th><th>' + esc(SH.titleLabel) + '</th>' +
         SH.columns.map(function (c) { return '<th>' + esc(c.label) + '</th>'; }).join('') + '</tr></thead><tbody>' + shRows(ch, notes) + '</tbody></table></div></details>';
     }).join('');
-    $('#p-seehear').innerHTML = '<section id="seehear">' + shead('רואים שומעים', (SH.chapters.length === 1 ? 'פרק אחד' : SH.chapters.length + ' פרקים') + ' · ' + SHOTS.length + ' שוטים') + '<p class="sintro">' + SH.intro + '</p>' + chapters + '</section>';
-    shEl = $('#seehear');
+    $('#p-seehear').innerHTML = '<section id="seehear">' + shead('רואים שומעים', (SH.chapters.length === 1 ? 'פרק אחד' : SH.chapters.length + ' פרקים') + ' · ' + SHOTS.length + ' שוטים') + '<p class="sintro">' + SH.intro + '</p>' + (voBadge(SHOTS) ? '<p class="sh-total">זמן קריינות בכל הסרט (2 מילים לשנייה): ' + voBadge(SHOTS) + '</p>' : '') + shTools() + chapters + '</section>';
+    shEl = $('#seehear'); shEl.classList.toggle('editing', editing);
+    $('.sh-tools', shEl).addEventListener('click', function (e) {
+      var b = e.target.closest('[data-sh]'); if (!b) return;
+      var a = b.dataset.sh;
+      if (a === 'edit') { editing = true; renderSeeHear(); shState('לוחצים על תא ועורכים. בסוף לוחצים שמירה.'); loadShared(true); }
+      else if (a === 'cancel') { editing = false; renderSeeHear(); loadShared(true); }
+      else if (a === 'save') saveShared();
+      else if (a === 'tok') { var v = $('.sh-tok input', shEl).value.trim(); if (v) { localStorage.setItem(TOK, v); $('.sh-tok', shEl).hidden = true; saveShared(); } }
+    });
+    if (editing) {
+      shEl.addEventListener('paste', function (e) {
+        if (!e.target.closest('td.ce')) return;
+        e.preventDefault(); document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text/plain'));
+      });
+      shEl.addEventListener('click', function (e) {
+        var d = e.target.closest('.sh-del');
+        if (d) { var tr = d.closest('tr'); tr.parentNode.removeChild(tr); return; }
+        var ad = e.target.closest('.sh-add'); if (!ad) return;
+        collectShared();
+        var ch = SH.chapters.filter(function (c) { return c.id === ad.dataset.ch; })[0];
+        ch.scenes.push({ id: ch.id + '.' + (ch.scenes.length + 1), time: '', title: '', see: '', vo_en: '', vo_he: '', notes: '' });
+        renderSeeHear();
+      });
+    }
     $$('.ch', shEl).forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) clampSetup(); }); });
     $$('.ck', shEl).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -559,8 +689,7 @@ const PROJECT = {
       ta.addEventListener('blur', function () { if (timer) save(); });
     });
     paintDone();
-    var t; function rz() { clearTimeout(t); t = setTimeout(clampSetup, 120); }
-    window.addEventListener('resize', rz);
+    if (!shBound) { shBound = true; var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(clampSetup, 120); }); }
   }
   function growNote(ta) {
     var td = ta.parentNode; td.style.height = '';
@@ -572,12 +701,12 @@ const PROJECT = {
       var shots = SH.chapters[i].scenes;
       var ready = shots.filter(function (s) { return d[s.id]; }).length;
       var noted = shots.filter(function (s) { return noteOf(s, n).trim(); }).length;
-      $('.ch-meta', box).textContent = shots.length ? shots.length + ' שוטים · מוכנים ' + ready + (noted ? ' · הערות ' + noted : '') : 'ריק';
+      $('.ch-meta', box).textContent = shots.length ? shots.length + ' שוטים · מוכנים ' + ready + (noted ? ' · הערות ' + noted : '') + (voBadge(shots) ? ' · ' + voBadge(shots) : '') : 'ריק';
     });
   }
   function cellKey(td) { return td.closest('tr').dataset.id + '.' + td.dataset.k; }
   function clampSetup() {
-    if (!shEl || shEl.closest('[hidden]')) return;
+    if (!shEl || shEl.closest('[hidden]') || editing) return;
     $$('.ch[open] .note-in', shEl).forEach(growNote);
     SH.columns.forEach(function (col) {
       if (col.notes) return;
@@ -605,7 +734,7 @@ const PROJECT = {
   function paintDone() {
     var d = doneScenes(), rows = $$('tbody tr[data-id]', shEl);
     paintChapters();
-    rows.forEach(function (tr) { var on = !!d[tr.dataset.id]; tr.classList.toggle('done', on); $('.ck', tr).setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    rows.forEach(function (tr) { var on = !!d[tr.dataset.id]; tr.classList.toggle('done', on); var ck = $('.ck', tr); if (ck) ck.setAttribute('aria-pressed', on ? 'true' : 'false'); });
   }
   /* ---------- תיקונים ---------- */
   var FKEY = 'fixes-done', RKEY = 'fixes-round';
@@ -763,7 +892,7 @@ const PROJECT = {
   });
 
   /* ---------- הפעלה ---------- */
-  renderHome(); renderSeeHear(); renderFixes(); renderElements(); stats();
+  renderHome(); renderSeeHear(); renderFixes(); renderElements(); stats(); loadShared(true);
   var hash = location.hash.slice(1).split('/');
   show(hash[0] || 'home', hash[1], true);
   window.addEventListener('hashchange', function () { var h = location.hash.slice(1).split('/'); show(h[0] || 'home', h[1], true); });
