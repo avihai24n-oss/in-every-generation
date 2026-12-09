@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מחקר ורפרנסים · The Story of Israel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--faint:#6b6b6b;--edge:#d9d9d9;--edge-soft:#e8e8e8;--plate:#f2f2f2;--ok:#2F8A47;--warn:#9a5a00;--use:#1F6F6B;
+  --f-head:Oswald,"Noto Sans Hebrew","Arial Narrow",sans-serif;--f-body:"Heebo",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--f-body);line-height:1.55}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--edge);display:flex;align-items:center;gap:14px;padding:12px 32px;flex-wrap:wrap}
+.bar h1{font-family:var(--f-head);font-weight:600;font-size:22px;margin:0;letter-spacing:.02em}
+.bar .sp{flex:1}
+.bar a,.bar button{font:inherit;font-size:14px;border:1px solid var(--edge);background:#fff;border-radius:7px;padding:6px 12px;color:inherit;text-decoration:none;cursor:pointer}
+.bar button.main{background:#000;color:#fff;border-color:#000}
+.count{font-size:14px;color:var(--faint)}
+.count b{color:var(--ok)}
+.state{font-size:12.5px;color:var(--warn)}
+main{padding:8px 32px 80px;max-width:1500px;margin:0 auto}
+.lead{color:var(--faint);max-width:900px;margin:18px 0 6px}
+h2.st{font-family:var(--f-head);font-weight:600;font-size:28px;margin:34px 0 4px}
+section.part{border-top:1px solid var(--edge);padding-top:18px;margin-top:22px}
+.ph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ph h3{font-size:21px;margin:0}
+.ph .pid{background:#000;color:#fff;font-size:12px;padding:1px 8px;border-radius:4px}
+.ph .n{font-size:13px;color:var(--faint)}
+.ph button{font:inherit;font-size:13px;border:1px solid var(--edge);background:#fff;border-radius:6px;padding:2px 10px;cursor:pointer}
+details{margin:8px 0 0;max-width:980px;font-size:14.5px}
+details summary{cursor:pointer;color:var(--faint);font-size:13.5px}
+details ul{margin:4px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:14px}
+.card{border:1px solid var(--edge);border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.card.on{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok) inset}
+.card .img{display:block;aspect-ratio:4/3;background:var(--plate)}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:10px 12px 12px;font-size:13.5px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .t{display:flex;gap:6px;align-items:baseline}
+.card .t b{font-size:14.5px}
+.lbl{font-size:11.5px;background:#eee;border-radius:4px;padding:0 6px;font-weight:500}
+.meta{color:var(--faint);font-size:12px}
+.meta a{color:inherit}
+.use{color:var(--use)}
+.cav{color:var(--warn)}
+.pick{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;cursor:pointer;user-select:none}
+.pick input{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:10px 18px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="bar">
+  <h1>מחקר ורפרנסים</h1>
+  <span class="count" id="count"></span>
+  <span class="state" id="state"></span>
+  <span class="sp"></span>
+  <button type="button" id="reset" title="מבטל את מה שסימנת בדפדפן הזה וחוזר לבחירה שכולם רואים">חזרה לבחירה המשותפת</button>
+  <button type="button" class="main" id="copy" title="מעתיק את רשימת הבחירה. שולחים לקלוד, והוא שומר אותה לכולם">העתק בחירה לשמירה</button>
+  <a href="index.html#elements">← לדשבורד</a>
+</div>
+<main>
+  <p class="lead">מסמנים ✓ על כל תמונה שצריכה להיכנס לרפרנסים. התמונות המסומנות מופיעות בדשבורד, בטאב הלוקיישנים, בכפתור "ראה רפרנסים" בתוך הכרטיס של הלוקיישן. הסימון נשמר מיד בדפדפן הזה. כדי שגם עידו יראה: "העתק בחירה לשמירה", ושולחים לקלוד.</p>
+  <div id="root"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="research/data.js"></script>
+<script src="research/refs.js"></script>
+<script>
+(function () {
+  var KEY = 'story-of-israel:refs';
+  var R = window.RESEARCH || { stations: [] }, SHARED = window.RESEARCH_REFS || [];
+  var STATION_TITLES = { 2: 'תחנה 2 · נתן: מהגולה עד החורבה', 5: 'תחנה 5 · ההכרזה והרובע', 7: 'תחנה 7 · ששת הימים', 8: 'תחנה 8 · בונים מחדש' };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function load() { try { var v = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(v)) return v; } catch (e) {} return null; }
+  var local = load(), sel = new Set(local || SHARED);
+  function save() { localStorage.setItem(KEY, JSON.stringify(Array.from(sel))); local = Array.from(sel); status(); }
+  function same(a, b) { if (a.length !== b.length) return false; var s = new Set(b); return a.every(function (x) { return s.has(x); }); }
+  function status() {
+    var all = 0; R.stations.forEach(function (s) { s.parts.forEach(function (p) { all += p.images.length; }); });
+    document.getElementById('count').innerHTML = 'נבחרו <b>' + sel.size + '</b> מתוך ' + all;
+    document.getElementById('state').textContent = local && !same(local, SHARED) ? 'יש שינויים שנשמרו רק בדפדפן הזה' : '';
+  }
+  function toast(t) { var el = document.getElementById('toast'); el.textContent = t; el.classList.add('show'); setTimeout(function () { el.classList.remove('show'); }, 2200); }
+
+  document.getElementById('root').innerHTML = R.stations.map(function (s) {
+    return '<h2 class="st">' + esc(STATION_TITLES[s.n] || ('תחנה ' + s.n)) + '</h2>' + s.parts.map(function (p) {
+      var notes = Object.keys(p.notes || {}).map(function (k) { return '<p><b>' + ({ men_he: 'גברים', women_he: 'נשים', boys_he: 'נערים', children_he: 'ילדים' }[k] || k) + ':</b> ' + esc(p.notes[k]) + '</p>'; }).join('');
+      return '<section class="part"><div class="ph"><span class="pid">' + esc(p.id) + '</span><h3>' + esc(p.label) + '</h3><span class="n">' + p.images.length + ' תמונות</span>' +
+        '<button type="button" data-all="' + esc(s.n + p.id) + '">סמן הכול</button><button type="button" data-none="' + esc(s.n + p.id) + '">נקה</button></div>' +
+        '<details><summary>מה המחקר מצא, ומה להימנע</summary><p>' + esc(p.summary) + '</p>' + notes +
+        (p.avoid.length ? '<p><b>להימנע:</b></p><ul>' + p.avoid.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>' : '') + '</details>' +
+        '<div class="grid" data-part="' + esc(s.n + p.id) + '">' + p.images.map(function (im) {
+          return '<article class="card" data-id="' + esc(im.id) + '"><a class="img" href="' + esc(im.src) + '" target="_blank"><img loading="lazy" src="' + esc(im.src) + '" alt=""></a>' +
+            '<div class="body"><div class="t"><span class="lbl">' + esc(im.label) + '</span><b>' + esc(im.title) + '</b></div><div>' + esc(im.shows) + '</div>' +
+            '<div class="meta">' + esc(im.place) + ' · ' + esc(im.date) + ' · <a href="' + esc(im.url) + '" target="_blank">' + esc(im.credit) + '</a></div>' +
+            (im.use ? '<div class="use">🎬 ' + esc(im.use) + '</div>' : '') + (im.caveat ? '<div class="cav">⚠️ ' + esc(im.caveat) + '</div>' : '') +
+            '<label class="pick"><input type="checkbox"> לרפרנסים</label></div></article>';
+        }).join('') + '</div></section>';
+    }).join('');
+  }).join('');
+
+  function paint() {
+    document.querySelectorAll('.card').forEach(function (c) {
+      var on = sel.has(c.dataset.id); c.classList.toggle('on', on); c.querySelector('input').checked = on;
+    });
+    status();
+  }
+  document.addEventListener('change', function (e) {
+    var c = e.target.closest('.card'); if (!c) return;
+    if (e.target.checked) sel.add(c.dataset.id); else sel.delete(c.dataset.id);
+    save(); paint();
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-all],[data-none]'); if (!b) return;
+    var key = b.dataset.all || b.dataset.none, on = !!b.dataset.all;
+    document.querySelectorAll('.grid[data-part="' + key + '"] .card').forEach(function (c) { if (on) sel.add(c.dataset.id); else sel.delete(c.dataset.id); });
+    save(); paint();
+  });
+  document.getElementById('reset').addEventListener('click', function () {
+    localStorage.removeItem(KEY); local = null; sel = new Set(SHARED); paint(); toast('חזרת לבחירה המשותפת');
+  });
+  document.getElementById('copy').addEventListener('click', function () {
+    var txt = 'רפרנסים שנבחרו (' + sel.size + '): ' + JSON.stringify(Array.from(sel).sort());
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { toast('הועתק. עכשיו שולחים לקלוד'); }, function () { prompt('להעתיק ולשלוח לקלוד:', txt); });
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

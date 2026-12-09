@@ -228,6 +228,23 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 .crow .role{font-size:12.5px}
 .crow .tell{font-size:13px;line-height:1.5}
 .crow .path{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr;text-align:right}
+.card{position:relative}
+.refbtn-card{position:absolute;top:10px;left:10px;z-index:2;font-family:var(--f-body);font-size:12.5px;font-weight:500;background:rgba(0,0,0,.82);color:#fff;border:0;border-radius:var(--r-s);padding:5px 11px;cursor:pointer}
+.refbtn-card:hover{background:#000}
+.refmodal{position:fixed;inset:0;z-index:9000;background:rgba(8,9,12,.55);display:flex;align-items:center;justify-content:center;padding:24px}
+.refmodal[hidden]{display:none}
+.refbox{background:#fff;border-radius:var(--r);width:min(1100px,100%);max-height:88vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.refhead{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--edge-soft)}
+.refhead h3{margin:0;font-size:19px}
+.refclose{background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink)}
+.refbody{overflow:auto;padding:16px 20px 20px}
+.refbody .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.refbody figure{margin:0;background:#fff;border:1px solid var(--edge-soft);border-radius:var(--r-s);overflow:hidden}
+.refbody figure a{display:block;aspect-ratio:4/3;background:var(--plate)}.refbody figure img{width:100%;height:100%;object-fit:cover;display:block}
+.refbody figcaption{padding:8px 10px 10px;font-size:12.5px;line-height:1.5}.refbody figcaption b{font-size:13.5px}
+.refbody .rmeta{color:var(--faint);font-size:11.5px}.refbody .rcav{color:#9a5a00;font-size:12px}
+.refbody .rempty{color:var(--faint);margin:0}
+.refbody .rlink{display:inline-block;margin-top:14px;font-size:13px;color:var(--ink)}
 .crow{padding:16px 0 20px}.cgroup{font-size:19px;margin-bottom:10px}
 </style>
 </head>
@@ -332,16 +349,42 @@ const PROJECT = {
       { id: 'props', title: 'חפצים', wide: false, intro: 'חפצים שחייבים להיראות אותו דבר בכל התקופות.', cards: [
         { name: 'הסידור המשפחתי', flag: 'לבדיקה', pending: true, images: [], role: 'תחנות 2, 5, 7 והחדר האחרון', text: 'כריכת עור כהה ואבזם נחושת. בעמוד הראשון כל דור כותב את שמו. מקשר בין נתן לאליהו, ובסוף יונתן כותב בו את שמו.', path: 'assets/props/siddur/' },
       ]},
-      { id: 'locations', title: 'לוקיישנים', wide: true, intro: 'המקומות שבהם הסרט מתרחש.', cards: [
-        { name: 'החדר של יונתן', flag: 'לבנות', pending: true, images: [], text: 'ירושלים, היום, לילה. המסגרת של כל הסרט.', path: 'assets/locations/room/' },
-        { name: 'שקלוב', flag: 'לבנות', pending: true, images: [], text: '1808. עיירת מסחר על הדנייפר, בית מבוסס.', path: 'assets/locations/shklov/' },
-        { name: 'צפת', flag: 'לבנות', pending: true, images: [], text: '1810–1837. קהילה ענייה לצד הספרדים, ואחר כך ההריסות של רעידת האדמה.', path: 'assets/locations/safed/' },
-        { name: 'החורבה', flag: 'לבנות', pending: true, images: [], text: 'ארבעה מצבים: חדשה (1864), חרבה (1948–1967), נבנית מחדש, ושלמה (2010 והיום).', path: 'assets/locations/hurva/' },
-        { name: 'הרובע היהודי', flag: 'לבנות', pending: true, images: [], text: '1948: המצור והפינוי. 1967: הצנחנים חוזרים.', path: 'assets/locations/jewish-quarter/' },
-        { name: 'יפו והמושבות', flag: 'לבנות', pending: true, images: [], text: '1882–1909: אוניות מול יפו, מושבות, ותל אביב בדיונות.', path: 'assets/locations/jaffa/' },
-        { name: 'עתלית', flag: 'לבנות', pending: true, images: [], text: 'אוקטובר 1945: מחנה המעצר, לילה.', path: 'assets/locations/atlit/' },
-        { name: 'האונייה ממרוקו', flag: 'לבנות', pending: true, images: [], text: '1961: עולים על הסיפון ובנמל.', path: 'assets/locations/ship/' },
-        { name: 'הכותל', flag: 'לבנות', pending: true, images: [], text: '1967: השופר נשמע.', path: 'assets/locations/kotel/' },
+      { id: 'locations', title: 'לוקיישנים', wide: true, byScene: true, unit: 'לוקיישנים', intro: 'מחולק לפי סצנות. כל סצנה מחזיקה כמה לוקיישנים, ונוסיף עוד כשהתסריט יתפתח.', cards: [
+        { group: '0 · החדר (מסגרת)', name: 'החדר של יונתן', flag: 'לבנות', pending: true, images: [], text: 'ירושלים, היום, לילה. סבא ליד המיטה. חוזרים אליו בין התחנות.', path: 'assets/locations/00-frame/bedroom/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים בבית ראשון ושני', flag: 'לבנות', pending: true, images: [], text: 'פתיח ויזואלי: העיר והמקדש.', path: 'assets/locations/01-jerusalem-ages/temple-periods/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'החורבן והפיזור', flag: 'לבנות', pending: true, images: [], text: 'העיר נחרבת והעם מתפזר.', path: 'assets/locations/01-jerusalem-ages/destruction/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים תחת שליטים מתחלפים', flag: 'לבנות', pending: true, images: [], text: 'שליטים ודגלים מתחלפים עד המאה ה-19. יהודים ממשיכים לחיות בארץ.', path: 'assets/locations/01-jerusalem-ages/rulers/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'שקלוב: הבית', flag: 'לבנות', pending: true, images: [], text: '1808. בית מבוסס של משפחה ליטאית, חדר לימוד וספרים.', path: 'assets/locations/02-natan/shklov-home/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'שקלוב: העיירה', flag: 'לבנות', pending: true, images: [], text: '1808. עיירת מסחר על הדנייפר: השוק, הרחוב, בית הכנסת מעץ.', path: 'assets/locations/02-natan/shklov-town/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'הדרך ביבשה', flag: 'לבנות', pending: true, images: [], text: '1808–1809. עגלות, דרכי בוץ, פונדק, נמל אודסה או קושטא.', path: 'assets/locations/02-natan/overland/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'הים וההגעה', flag: 'לבנות', pending: true, images: [], text: 'ספינת מפרש, נמל עכו או חיפה, והדרך בגליל וטבריה עד לפני צפת.', path: 'assets/locations/02-natan/sea-arrival/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'צפת', flag: 'לבנות', pending: true, images: [], text: '1810–1837. קהילה ענייה לצד הספרדים: סמטאות, בית המדרש, הבית של נתן ושיינדל.', path: 'assets/locations/02-natan/safed/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'צפת אחרי רעידת האדמה', flag: 'לבנות', pending: true, images: [], text: '1837. ההריסות והניצולים יוצאים לירושלים.', path: 'assets/locations/02-natan/safed-earthquake/' },
+        { group: '2 · נתן: מהגולה עד החורבה', name: 'החורבה, 1864', flag: 'לבנות', pending: true, images: [], text: 'בית הכנסת שנבנה מחדש, ביום שנתן בן 73 נכנס אליו.', path: 'assets/locations/02-natan/hurva-1864/' },
+        { group: '3 · העליות והבריטים', name: 'יפו: אוניות וסירות', flag: 'לבנות', pending: true, images: [], text: '1882–1909. אוניות מול יפו וסירות שמביאות עולים לחוף.', path: 'assets/locations/03-aliyot/jaffa/' },
+        { group: '3 · העליות והבריטים', name: 'המושבות', flag: 'לבנות', pending: true, images: [], text: 'מושבות קמות.', path: 'assets/locations/03-aliyot/moshavot/' },
+        { group: '3 · העליות והבריטים', name: 'תל אביב בדיונות', flag: 'לבנות', pending: true, images: [], text: '1909. המגרשים הראשונים.', path: 'assets/locations/03-aliyot/tel-aviv-1909/' },
+        { group: '3 · העליות והבריטים', name: 'המחתרות', flag: 'לבנות', pending: true, images: [], text: 'השומר (1909) וההגנה (1920).', path: 'assets/locations/03-aliyot/underground/' },
+        { group: '3 · העליות והבריטים', name: 'הבריטים נכנסים', flag: 'לבנות', pending: true, images: [], text: '1917. ירושלים, השלטון מתחלף.', path: 'assets/locations/03-aliyot/british-1917/' },
+        { group: '3 · העליות והבריטים', name: 'הכותל תחת הבריטים', flag: 'לבנות', pending: true, images: [], text: 'איסור לתקוע בשופר, חיפושים והגבלות.', path: 'assets/locations/03-aliyot/kotel-british/' },
+        { group: '3 · העליות והבריטים', name: 'אוניות מעפילים', flag: 'לבנות', pending: true, images: [], text: 'הבריטים עוצרים את האוניות וכולאים את העולים.', path: 'assets/locations/03-aliyot/illegal-ships/' },
+        { group: '4 · המרד: עתלית', name: 'מחנה עתלית בלילה', flag: 'לבנות', pending: true, images: [], text: 'אוקטובר 1945. הפלמ"ח פורץ ומשחרר 208 עצורים.', path: 'assets/locations/04-atlit/camp-night/' },
+        { group: '4 · המרד: עתלית', name: 'קיבוץ יגור בבוקר', flag: 'לבנות', pending: true, images: [], text: 'כאלף תושבים ממלאים את הקיבוץ, והבריטים מוותרים.', path: 'assets/locations/04-atlit/yagur/' },
+        { group: '5 · ההכרזה והרובע', name: 'הבריטים עוזבים', flag: 'לבנות', pending: true, images: [], text: 'הדגל הבריטי יורד.', path: 'assets/locations/05-independence/british-leave/' },
+        { group: '5 · ההכרזה והרובע', name: 'ההכרזה', flag: 'לבנות', pending: true, images: [], text: '1948. בן-גוריון מכריז, שמחה ברחובות.', path: 'assets/locations/05-independence/declaration/' },
+        { group: '5 · ההכרזה והרובע', name: 'הרובע היהודי במצור ובנפילה', flag: 'לבנות', pending: true, images: [], text: '1948. הרובע נופל והחורבה נחרבת.', path: 'assets/locations/05-independence/jewish-quarter-1948/' },
+        { group: '5 · ההכרזה והרובע', name: 'הפינוי מהרובע', flag: 'לבנות', pending: true, images: [], text: 'המשפחה יוצאת, והילד אליהו בן 7 מביט אחורה אל החורבה החרבה.', path: 'assets/locations/05-independence/evacuation/' },
+        { group: '6 · גלי העלייה', name: 'העולים מכל העולם', flag: 'לבנות', pending: true, images: [], text: 'ניצולים, יהודי תימן במטוסים, עיראק וצפון אפריקה.', path: 'assets/locations/06-waves/arrivals/' },
+        { group: '6 · גלי העלייה', name: 'המעברות', flag: 'לבנות', pending: true, images: [], text: 'מהאוהלים צומחות ערים.', path: 'assets/locations/06-waves/maabarot/' },
+        { group: '6 · גלי העלייה', name: 'האונייה ממרוקו', flag: 'לבנות', pending: true, images: [], text: '1961. על הסיפון ובנמל, אליהו עוזר לזוהרה.', path: 'assets/locations/06-waves/ship/' },
+        { group: '6 · גלי העלייה', name: 'החתונה בירושלים', flag: 'לבנות', pending: true, images: [], text: '1964.', path: 'assets/locations/06-waves/wedding/' },
+        { group: '7 · ששת הימים', name: 'העורף מחכה', flag: 'לבנות', pending: true, images: [], text: 'שוחות, וזוהרה מחכה בבית.', path: 'assets/locations/07-six-day/home-front/' },
+        { group: '7 · ששת הימים', name: 'הכותל, 1967', flag: 'לבנות', pending: true, images: [], text: 'הצנחנים מגיעים והשופר נשמע.', path: 'assets/locations/07-six-day/kotel/' },
+        { group: '7 · ששת הימים', name: 'הרובע והחורבה ההרוסה', flag: 'לבנות', pending: true, images: [], text: 'אליהו בן 26 עומד מול בית הכנסת שגדל בו.', path: 'assets/locations/07-six-day/hurva-ruin/' },
+        { group: '8 · בונים מחדש', name: 'החורבה נבנית', flag: 'לבנות', pending: true, images: [], text: '1967–2010. שלב אחרי שלב.', path: 'assets/locations/08-rebuild/hurva-construction/' },
+        { group: '8 · בונים מחדש', name: 'מה נבנה בארץ', flag: 'לבנות', pending: true, images: [], text: 'חמישה או שישה רגעים לבחירה: הנגב הירוק, השלום עם מצרים, העולים מאתיופיה, הייטק, הערים.', path: 'assets/locations/08-rebuild/montage/' },
+        { group: '8 · בונים מחדש', name: 'החורבה, 2010', flag: 'לבנות', pending: true, images: [], text: 'בית הכנסת עומד שוב.', path: 'assets/locations/08-rebuild/hurva-2010/' },
+        { group: '9 · התמונה האחרונה', name: 'החורבה היום, יום שישי', flag: 'לבנות', pending: true, images: [], text: 'יואב ויונתן נכנסים לבית הכנסת יד ביד.', path: 'assets/locations/09-final/hurva-today/' },
       ]},
       { id: 'references', title: 'רפרנסים', wide: true, intro: 'חומרי ההשראה והמחקר שעליהם נשענים.', cards: [
         { name: 'מחקר: תלמידי הגר״א', images: [], text: 'איפה חיו, למה עזבו, איך עלו ומה עשו בצפת ובירושלים. הבסיס לתחנה 2.', path: 'docs/shoah-101-israel/מחקר-תלמידי-הגרא.md' },
@@ -365,6 +408,8 @@ const PROJECT = {
   <footer id="foot"></footer>
 </main>
 
+<script src="research/data.js"></script>
+<script src="research/refs.js"></script>
 <script>
 (function () {
   var P = PROJECT;
@@ -633,22 +678,58 @@ const PROJECT = {
     }).join('') + '<button type="button" class="carousel-nav carousel-prev" aria-label="התמונה הקודמת">›</button><button type="button" class="carousel-nav carousel-next" aria-label="התמונה הבאה">‹</button>' +
       '<div class="carousel-dots">' + imgs.map(function (_, i) { return '<button type="button" class="dot' + (i ? '' : ' active') + '" aria-label="תמונה ' + (i + 1) + '"></button>'; }).join('') + '</div></div>';
   }
+  var REF_BASE = '', REF_KEY = 'story-of-israel:refs';
+  function refIds() { try { var v = JSON.parse(localStorage.getItem(REF_KEY)); if (Array.isArray(v)) return v; } catch (e) {} return window.RESEARCH_REFS || []; }
+  function cardRefs(path) {
+    var ids = new Set(refIds()), parts = [], has = false;
+    ((window.RESEARCH || {}).stations || []).forEach(function (st) { st.parts.forEach(function (p) {
+      if ((p.cards || []).indexOf(path) >= 0) { has = true; var ims = p.images.filter(function (im) { return ids.has(im.id); }); if (ims.length) parts.push({ p: p, ims: ims }); }
+    }); });
+    return { has: has, parts: parts, n: parts.reduce(function (a, x) { return a + x.ims.length; }, 0) };
+  }
+  function refButton(c) {
+    var r = cardRefs(c.path); if (!r.has) return '';
+    return '<button type="button" class="refbtn-card" data-card="' + esc(c.path) + '" data-name="' + esc(c.name) + '">ראה רפרנסים (' + r.n + ')</button>';
+  }
+  var refModal = document.createElement('div'); refModal.className = 'refmodal'; refModal.hidden = true;
+  refModal.innerHTML = '<div class="refbox" role="dialog" aria-modal="true"><div class="refhead"><h3></h3><button type="button" class="refclose" aria-label="סגור">×</button></div><div class="refbody"></div></div>';
+  document.body.appendChild(refModal);
+  function closeRefs() { refModal.hidden = true; document.body.style.overflow = ''; }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.refbtn-card');
+    if (b) {
+      e.preventDefault();
+      var r = cardRefs(b.dataset.card);
+      refModal.querySelector('h3').textContent = 'רפרנסים · ' + b.dataset.name;
+      refModal.querySelector('.refbody').innerHTML = (r.n ? r.parts.map(function (x) {
+        return '<div class="rgrid">' + x.ims.map(function (im) {
+          var src = REF_BASE + im.src;
+          return '<figure><a href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(im.title) + '"></a><figcaption><b>' + esc(im.title) + '</b><div>' + esc(im.shows) + '</div>' +
+            '<div class="rmeta">' + esc(im.place) + ' · ' + esc(im.date) + '</div>' + (im.caveat ? '<div class="rcav">⚠️ ' + esc(im.caveat) + '</div>' : '') + '</figcaption></figure>';
+        }).join('') + '</div>';
+      }).join('') : '<p class="rempty">עוד לא נבחרו רפרנסים ללוקיישן הזה.</p>') + '<a class="rlink" href="' + REF_BASE + 'research.html">לבחירת רפרנסים מהמחקר ←</a>';
+      refModal.hidden = false; document.body.style.overflow = 'hidden';
+      return;
+    }
+    if (!refModal.hidden && (e.target === refModal || e.target.closest('.refclose'))) closeRefs();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !refModal.hidden && document.querySelector('.llb') && document.querySelector('.llb').hidden !== false) closeRefs(); });
   function groupRows(s, card) {
     var grid = function (cs) { return '<div class="grid' + (s.wide ? ' wide' : '') + '">' + cs.map(card).join('') + '</div>'; };
     if (!s.cards.some(function (c) { return c.group; })) return grid(s.cards);
     var rows = [];
     s.cards.forEach(function (c) { var last = rows[rows.length - 1]; if (last && last.g === c.group) last.cs.push(c); else rows.push({ g: c.group, cs: [c] }); });
     var multi = rows.filter(function (r) { return r.cs.length > 1; }), single = rows.filter(function (r) { return r.cs.length === 1; });
-    if (single.length > 1) rows = multi.concat([{ g: 'דמויות עם גיל אחד', n: single.length + ' דמויות', cs: single.map(function (r) { return r.cs[0]; }) }]);
+    if (!s.byScene && single.length > 1) rows = multi.concat([{ g: 'דמויות עם גיל אחד', n: single.length + ' דמויות', cs: single.map(function (r) { return r.cs[0]; }) }]);
     return rows.map(function (r) {
-      return '<div class="crow"><h3 class="cgroup">' + esc(r.g) + (r.n ? ' <span>' + r.n + '</span>' : r.cs.length > 1 ? ' <span>' + r.cs.length + ' גילים</span>' : '') + '</h3>' + grid(r.cs) + '</div>';
+      return '<div class="crow"><h3 class="cgroup">' + esc(r.g) + (r.n ? ' <span>' + r.n + '</span>' : (s.byScene || r.cs.length > 1) ? ' <span>' + r.cs.length + ' ' + (r.cs.length === 1 && s.byScene ? 'לוקיישן' : s.unit || 'גילים') + '</span>' : '') + '</h3>' + grid(r.cs) + '</div>';
     }).join('');
   }
   function renderElements() {
     $('#p-elements').innerHTML = P.elements.sections.map(function (s) {
       return '<section id="' + esc(s.id) + '">' + shead(s.title, s.cards.length + ' פריטים') + (s.intro ? '<p class="sintro">' + s.intro + '</p>' : '') +
         groupRows(s, function (c) {
-          return '<article class="card">' + cardFrame(c, s.wide) + '<div class="plate"><div class="namerow"><h3>' + esc(c.name) + '</h3>' +
+          return '<article class="card">' + cardFrame(c, s.wide) + (s.byScene ? refButton(c) : '') + '<div class="plate"><div class="namerow"><h3>' + esc(c.name) + '</h3>' +
             (c.flag ? '<span class="flag' + (c.pending ? ' pending' : '') + '">' + esc(c.flag) + '</span>' : '') + '</div>' +
             (c.role ? '<p class="role">' + esc(c.role) + '</p>' : '') + (c.text ? '<p class="tell">' + c.text + '</p>' : '') +
             (c.path ? '<p class="path">' + esc(c.path) + '</p>' : '') + '</div></article>';
