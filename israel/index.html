@@ -247,6 +247,8 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
   :root{--bar-h:88px}
 }
 @media (max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px}.grid.wide{grid-template-columns:1fr}.top{padding-top:40px}}
+@media (max-width:760px){ /* רואים שומעים: כל שורה הופכת לכרטיס */ #seehear .tw{overflow-x:visible} #seehear table{min-width:0} #seehear table,#seehear tbody{display:block} #seehear thead{display:none} #seehear tbody tr[data-id]{display:grid;grid-template-columns:auto 1fr auto;column-gap:12px;padding:14px 14px 6px;border-bottom:1px solid var(--edge)} #seehear tbody tr[data-id]:last-child{border-bottom:0} #seehear tbody tr[data-id] td{display:block;width:auto;min-width:0;padding:0;border:0} #seehear tbody tr[data-id] td.dn{grid-column:1;grid-row:1;width:auto} #seehear tbody tr[data-id] td.n{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:auto;font-size:21px} #seehear tbody tr[data-id] td[data-k="time"]{grid-column:3;grid-row:1;align-self:center;width:auto;font-size:13px} #seehear tbody tr[data-id] td[data-k="title"]{grid-column:1/-1;width:auto;margin-top:6px;font-size:18px} #seehear tbody tr[data-id] td[data-k="see"], #seehear tbody tr[data-id] td[data-k="vo_en"], #seehear tbody tr[data-id] td[data-k="vo_he"]{grid-column:1/-1;margin-top:12px;padding-top:10px;border-top:1px solid var(--edge-soft)} #seehear tbody tr[data-id] td[data-k]::before{display:block;direction:rtl;text-align:right;font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:13px;letter-spacing:.03em;color:var(--faint);margin-bottom:4px} #seehear tbody tr[data-id] td[data-k="see"]::before{content:"מה רואים"} #seehear tbody tr[data-id] td[data-k="vo_en"]::before{content:"קריינות (English)"} #seehear tbody tr[data-id] td[data-k="vo_he"]::before{content:"קריינות (עברית)"} /* ההערה: התווית יושבת מעל התא (במרווח של margin-top), כך שהתא עצמו הוא רק ה-textarea ו-growNote ממשיך לעבוד כמו שהוא */ #seehear tbody tr[data-id] td.notes{grid-column:1/-1;position:relative;margin:40px 0 8px;min-height:48px;border-inline-start:0} #seehear tbody tr[data-id] td.notes::before{content:"הערות";position:absolute;top:-24px;right:0;margin:0} #seehear tbody tr[data-id] td.notes .note-in{border:1px solid var(--edge-soft);border-radius:var(--r-s);padding:10px;font-size:16px} #seehear tbody tr[data-id] td.notes .note-state{bottom:4px} /* כפתורי מגע בגודל 40 */ #seehear tbody tr[data-id] .ck{width:40px;height:40px;font-size:20px} #seehear tbody tr[data-id] td.n .row-edit, #seehear tbody tr[data-id] td.n .cm-btn{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;margin:0;font-size:16px;padding:0 10px} #seehear tbody tr[data-id] .row-tools{flex-direction:row;margin:0} #seehear tbody tr[data-id] .row-tools button{min-height:40px;font-size:14px} #seehear tbody tr[data-id] .more{min-height:40px;padding:6px 12px;font-size:13px} #seehear tbody tr[data-id] .vo-t{font-size:13px} #seehear tbody tr.gap,#seehear tbody tr.addrow,#seehear tbody tr:not([data-id]){display:block} #seehear tbody tr.gap td,#seehear tbody tr.addrow td,#seehear td.ch-empty{display:block} #seehear tbody tr.gap td{height:auto;padding:4px 0} #seehear .ch-meta{font-size:13px} #seehear .sh-tools button{min-height:40px} #seehear .sh-add{min-height:40px} #seehear .sh-del{min-width:40px;min-height:40px;font-size:16px} /* מצב עריכה: ריווח פנימי כדי שהמסגרת המקווקוות לא תשב על הטקסט */ #seehear.editing tbody tr[data-id] td.ce,#seehear tbody tr.rowedit td.ce{padding:8px} #seehear tbody tr.rowedit{box-shadow:inset 0 0 0 2px #1F6F6B} /* מקום לכפתורים הצפים של collab.js (cb-dock) בתחתית, שלא יסתירו את השוט האחרון */ #p-seehear{padding-bottom:150px} /* פרק פתוח: הכותרת עוטפת יפה */ #seehear .ch-head{padding:14px 12px} #seehear .ch-meta{margin-inline-start:0;flex-basis:100%} }
+@media (max-width:760px){.prog{word-spacing:normal}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}}
 .crow{padding:22px 0 26px;border-bottom:1px solid var(--edge-soft)}.crow:last-child{border-bottom:0}
 .cgroup{font-size:22px;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}.cgroup span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--faint);word-spacing:-.32em}
 .crow .grid{grid-template-columns:repeat(auto-fill,minmax(165px,180px));gap:14px}
@@ -275,6 +277,71 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 .refbody .rempty{color:var(--faint);margin:0}
 .refbody .rlink{display:inline-block;margin-top:14px;font-size:13px;color:var(--ink)}
 .crow{padding:16px 0 20px}.cgroup{font-size:19px;margin-bottom:10px}
+/* ---------- טלפון: סרגל עליון, בית והסרגל הצף ---------- */
+@media (max-width:760px){
+  /* רק שורת הטאבים נשארת דביקה; שורת השם נגללת החוצה */
+  .bar{top:-36px}
+  :root{--bar-h:52px}
+  /* הטאבים נגללים עד קצה המסך, עם דהייה שמרמזת שיש עוד */
+  .tabs{margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 32px);mask-image:linear-gradient(to left,transparent 0,#000 32px)}
+  .tabs::after{content:"";flex:0 0 12px}
+  .tab{flex:none;font-size:14px;padding:0 10px;min-width:44px;justify-content:center}
+  .tabs .tab:first-child{padding-inline-start:0}
+  /* בית */
+  .top{padding-bottom:22px}
+  .top h1{font-size:clamp(36px,11vw,48px)}
+  .tiles{gap:12px;margin:24px 0 40px}
+  .tile{padding:16px 16px 14px}
+  .tile-top{margin-bottom:4px}
+  .tile-ic{height:40px}
+  .tile h2{font-size:23px}
+  .tile .i{font-size:12px}
+  .tile .stat{font-size:13px}
+  /* הסרגל הצף: שורה אחת, לא נוגע בקצה, ולא מסתיר את הפוטר */
+  body .cb-dock{left:12px;right:auto;max-width:calc(100vw - 24px);bottom:calc(12px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:6px}
+  body .cb-dock .cb-b{font-size:13px;padding:0 11px;min-height:40px;white-space:nowrap}
+  body .cb-dock .cb-mode{display:none}
+  footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  html body{padding-bottom:0} /* collab.js מוסיף ריפוד לגוף; כאן הפוטר כבר מפנה מקום לסרגל, אז לא מכפילים */
+}
+@media (hover:none){.tile:hover{transform:none;box-shadow:none;border-color:var(--line)}}
+@media (max-width:560px){
+  .grid,.grid.wide,.crow .grid{grid-template-columns:1fr;gap:16px}
+  .frame,.crow .frame{aspect-ratio:16/9}
+  .frame.tall,.crow .frame.tall{aspect-ratio:4/5}
+  .frame img{object-position:center}
+  .frame:has(.noimg){aspect-ratio:auto;height:56px}
+  .carousel-viewport{touch-action:pan-y}
+  .carousel-nav{width:40px;height:40px}
+  .carousel-dots{bottom:2px;gap:0}
+  .carousel-dots .dot,.carousel-dots .dot.active{width:24px;height:24px;background:none;position:relative}
+  .carousel-dots .dot::after{content:"";position:absolute;inset:8px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(0,0,0,.3)}
+  .carousel-dots .dot.active::after{background:#000}
+  .refbtn-card{font-size:13.5px;padding:8px 12px}
+  .crow .plate{padding:12px 14px 14px;gap:6px}
+  .crow .plate h3{font-size:19px}
+  .crow .role{font-size:14px}
+  .crow .tell{font-size:14.5px;line-height:1.55}
+  .tell-more{font-size:13.5px;padding:6px 0}
+  .scriptlink{font-size:14px}.scriptlink a{display:inline-block;padding:6px 0}
+  .card .namerow .cm-btn{font-size:14px;padding:8px 12px}
+  .refmodal{padding:0;align-items:stretch;z-index:9300}
+  .refbox{width:100%;max-height:none;height:100%;height:100dvh;border-radius:0}
+  .refhead{padding:4px 16px 4px 4px}
+  .refhead h3{font-size:17px;line-height:1.3}
+  .refclose{width:48px;height:48px;font-size:32px;flex:none}
+  .refbody{padding:12px 14px calc(28px + env(safe-area-inset-bottom));overscroll-behavior:contain}
+  .refbody .rgrid{grid-template-columns:1fr}
+  .refbody figure a{aspect-ratio:auto}.refbody figure img{height:auto}
+  .refbody figcaption{font-size:14px}.refbody figcaption b{font-size:15px}
+  .refbody .rmeta{font-size:12.5px}.refbody .rcav{font-size:13px}
+  .refbody .rleg{font-size:16px}
+  .llb img{max-width:100vw;max-height:calc(100dvh - 150px)}
+  .llb .llb-close{top:calc(4px + env(safe-area-inset-top));left:4px;width:48px;height:48px;font-size:34px}
+  .llb-nav{top:auto;bottom:calc(14px + env(safe-area-inset-bottom));transform:none;width:52px;height:52px;background:rgba(255,255,255,.2)}
+  .llb-prev{right:20px}.llb-next{left:20px}
+  .llb-count{bottom:calc(30px + env(safe-area-inset-bottom));font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -494,7 +561,7 @@ const PROJECT = {
     document.body.classList.toggle('wide', id === 'seehear');
     if (!keepHash) history.replaceState(null, '', '#' + id + (anchor ? '/' + anchor : ''));
     if (id === 'seehear') clampSetup();
-    if (id === 'synopsis') { var f = $('#syn-frame'); if (!f.src) { f.onload = function () { try { var d = f.contentDocument; d.body.style.overflow = 'hidden'; var fit = function () { f.style.height = d.documentElement.scrollHeight + 'px'; }; fit(); setTimeout(fit, 400); setTimeout(fit, 1500); } catch (e) {} }; f.src = P.scriptFile.path; } }
+    if (id === 'synopsis') { var f = $('#syn-frame'); if (!f.src) { /* ההתאמה מתחילה כבר כשהמסמך נקרא (DOMContentLoaded), ולא מחכה לטעינת הלוגואים והפונטים */ var tries = 0, poll = setInterval(function () { var d; try { d = f.contentDocument; } catch (e) { clearInterval(poll); return; } if (f._fit || ++tries > 100) { clearInterval(poll); return; } if (d && d.body && d.readyState !== 'loading' && d.URL.indexOf(P.scriptFile.path) >= 0) f.onload(); }, 100); f.onload = function () { if (f._fit) return f._fit(); try { var d = f.contentDocument; d.documentElement.classList.add('embed'); d.body.style.overflow = 'hidden'; var fit = function () { if ($('#p-synopsis').hidden) return; f.style.height = Math.ceil(d.body.getBoundingClientRect().height) + 'px'; }; f._fit = fit; fit(); if (d.fonts) d.fonts.ready.then(fit); if (window.ResizeObserver) new ResizeObserver(fit).observe(d.body); window.addEventListener('resize', fit); setTimeout(fit, 400); setTimeout(fit, 1500); } catch (e) {} }; f.src = P.scriptFile.path; } else if (f._fit) f._fit(); }
     var el = anchor && document.getElementById(anchor);
     if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
     var active = $('.tab[aria-selected="true"]');
@@ -849,6 +916,15 @@ const PROJECT = {
   }
 
   /* ---------- דמויות, לוקיישנים ורפרנסים ---------- */
+  function onSwipe(el, fn) {
+    var x0 = null, y0 = 0;
+    el.addEventListener('touchstart', function (e) { if (e.touches.length !== 1) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    el.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) fn(dx > 0 ? 1 : -1);
+    }, { passive: true });
+  }
   function cardFrame(c, wide) {
     var cls = 'frame' + (wide ? ' w' : ''), imgs = c.images || [];
     if (imgs.length < 2) return picture(imgs[0], c.name, cls);
@@ -926,6 +1002,13 @@ const PROJECT = {
       $('.carousel-prev', car).addEventListener('click', function (e) { e.preventDefault(); go(idx - 1); });
       $('.carousel-next', car).addEventListener('click', function (e) { e.preventDefault(); go(idx + 1); });
       dots.forEach(function (d, j) { d.addEventListener('click', function (e) { e.preventDefault(); go(j); }); });
+      onSwipe(car, function (d) { go(idx + d); });
+    });
+    /* בטלפון: כרטיס שהתמונה הראשית שלו לאורך (9:16) מקבל מסגרת גבוהה יותר (frame.tall, ב-CSS של 560) */
+    $$('#p-elements .frame').forEach(function (f) {
+      var im = $('img', f); if (!im) return;
+      var mark = function () { if (im.naturalHeight > im.naturalWidth * 1.15) f.classList.add('tall'); };
+      if (im.complete && im.naturalWidth) mark(); else im.addEventListener('load', mark, { once: true });
     });
     $$('.card .tell').forEach(function (t) {
       if (t.textContent.trim().length < 90) return;
@@ -942,6 +1025,7 @@ const PROJECT = {
     '<button type="button" class="llb-nav llb-prev" aria-label="התמונה הקודמת"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>' +
     '<button type="button" class="llb-nav llb-next" aria-label="התמונה הבאה"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><div class="llb-count"></div>';
   document.body.appendChild(box);
+  onSwipe(box, function (d) { if (lbList.length > 1) lbShow(lbIdx + d); });
   var lbList = [], lbIdx = 0;
   function lbShow(i) {
     lbIdx = (i + lbList.length) % lbList.length;
