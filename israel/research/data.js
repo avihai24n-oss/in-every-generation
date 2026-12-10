@@ -2,6 +2,702 @@
 window.RESEARCH = {
  "stations": [
   {
+   "n": 1,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-israel-museum-model",
+     "label": "המודל של ירושלים במוזיאון ישראל",
+     "cards": [
+      "assets/locations/01-jerusalem-ages/temple-periods/"
+     ],
+     "topic": "תחנה 1 · A: מודל ירושלים בימי בית שני, מוזיאון ישראל",
+     "summary": "זה דגם גדול של ירושלים בשנת 66 לספירה, לפני המרד הגדול והחורבן. קנה המידה 1:50. הדגם נבנה ב-1966 במלון הולילנד לפי מחקר של פרופ' מיכאל אבי-יונה, ועבר למוזיאון ישראל ב-2006. הוא נותן לנו את המבנה של כל העיר: הר הבית, החומות, העיר העליונה והעיר התחתונה, ולכן הוא הבסיס לשוט האווירי בפתיחה.",
+     "notes": {},
+     "avoid": [
+      "מבקרים, מעקות ושבילים של המוזיאון",
+      "בניינים, עגורנים ועמודי תאורה מודרניים ברקע",
+      "קיר האבן המודרני שמקיף את הדגם",
+      "העצים הקטנים של הדגם, שאינם בקנה מידה אמיתי",
+      "החומר האחיד של הדגם: בעיר אמיתית יש בלאי, לכלוך, אנשים, עשן וצמחייה",
+      "עיוות של צילומי פנורמה בקצוות"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Musée de Jérusalem - Israël (7556058066).jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AMus%C3%A9e_de_J%C3%A9rusalem_-_Isra%C3%ABl_%287556058066%29.jpg"
+      },
+      {
+       "n": 2,
+       "title": "Holyland Model of Jerusalem 20180705-1.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Model_of_Jerusalem_20180705-1.jpg"
+      },
+      {
+       "n": 3,
+       "title": "Holyland Jerusalem model panorama from southwest.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Jerusalem_model_panorama_from_southwest.jpg"
+      },
+      {
+       "n": 4,
+       "title": "Holyland Jerusalem model panorama from west.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Jerusalem_model_panorama_from_west.jpg"
+      },
+      {
+       "n": 5,
+       "title": "Jerusalem zur Zeitenwende-18-Modell-2010-gje.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_zur_Zeitenwende-18-Modell-2010-gje.jpg"
+      },
+      {
+       "n": 6,
+       "title": "Jerusalem zur Zeitenwende-14-Modell-Tempel-2010-gje.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_zur_Zeitenwende-14-Modell-Tempel-2010-gje.jpg"
+      },
+      {
+       "n": 7,
+       "title": "Second Temple in model Jerusalem at Israel Museum.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_Temple_in_model_Jerusalem_at_Israel_Museum.jpg"
+      },
+      {
+       "n": 8,
+       "title": "Second temple.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_temple.jpg"
+      },
+      {
+       "n": 9,
+       "title": "הסטיו המלכותי, The Royal Stoa.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3A%D7%94%D7%A1%D7%98%D7%99%D7%95_%D7%94%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%99%2C_The_Royal_Stoa.jpg"
+      },
+      {
+       "n": 10,
+       "title": "Model of Jerusalem in the Late Second Temple Period 33.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AModel_of_Jerusalem_in_the_Late_Second_Temple_Period_33.jpg"
+      },
+      {
+       "n": 11,
+       "title": "Jerusalem Modell BW 14.JPG",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_Modell_BW_14.JPG"
+      },
+      {
+       "n": 12,
+       "title": "Jerusalem Modell BW 10.JPG",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_Modell_BW_10.JPG"
+      },
+      {
+       "n": 13,
+       "title": "Second Temple Model004.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_Temple_Model004.jpg"
+      },
+      {
+       "n": 14,
+       "title": "Model of Jerusalem in the Late Second Temple Period 06.jpg",
+       "url": "https://commons.wikimedia.org/wiki/File%3AModel_of_Jerusalem_in_the_Late_Second_Temple_Period_06.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S1-A01",
+       "label": "A1",
+       "src": "research/station-01/a-israel-museum-model/01_east-overview-temple-mount-front_holyland-model.jpg",
+       "title": "המודל ממזרח: הר הבית בחזית",
+       "shows": "מבט רחב מעל הר הבית: המקדש במרכז, הסטיו המלכותי משמאל והאנטוניה מימין. מאחור העיר העליונה עם הגגות האדומים, ובאופק שכונת בית זיתא.",
+       "date": "2012",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Xavier Gillet, CC BY-SA 2.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AMus%C3%A9e_de_J%C3%A9rusalem_-_Isra%C3%ABl_%287556058066%29.jpg",
+       "use": "שוט הפתיחה האווירי. הקומפוזיציה הכי ברורה של העיר כולה.",
+       "caveat": "ברקע קיר אבן מודרני, מעקה, עצים ובניינים של ירושלים של היום.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A02",
+       "label": "A2",
+       "src": "research/station-01/a-israel-museum-model/02_south-overview-lower-city_holyland-model.jpg",
+       "title": "המודל מדרום: העיר התחתונה ועיר דוד בחזית",
+       "shows": "כל העיר מדרום ביום בהיר: העיר התחתונה הצפופה, עיר דוד וברכת השילוח בחזית, והר הבית מימין מאחור.",
+       "date": "2018",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Suicasmo, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Model_of_Jerusalem_20180705-1.jpg",
+       "use": "מבט כללי על צפיפות הבתים ועל המדרון אל הר הבית. טוב לתנועת מצלמה מדרום לצפון.",
+       "caveat": "ברקע עגורנים, בניינים מודרניים ומבנה הכניסה עם מפת הפסיפס.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A03",
+       "label": "A3",
+       "src": "research/station-01/a-israel-museum-model/03_southwest-panorama-upper-city_holyland-model.jpg",
+       "title": "פנורמה מדרום מערב: העיר העליונה",
+       "shows": "פנורמה רחבה של המודל מדרום מערב. במרכז העיר העליונה עם בתי העשירים והגגות האדומים, ומאחור הר הבית.",
+       "date": "2009",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Daniel Case, CC BY-SA 3.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Jerusalem_model_panorama_from_southwest.jpg",
+       "use": "להבין את היחס בין העיר העליונה, הגיא והר הבית. טוב לשוט רוחבי ארוך.",
+       "caveat": "פנורמה מעוותת בקצוות. רואים מבקרים, מעקות ושבילים מודרניים.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A04",
+       "label": "A4",
+       "src": "research/station-01/a-israel-museum-model/04_west-panorama-first-wall_holyland-model.jpg",
+       "title": "פנורמה ממערב: החומה הראשונה ומגדליה",
+       "shows": "פנורמה רחבה מצד מערב: קו החומה עם המגדלים בחזית, ומעבר לה בתים פזורים עם גגות אדומים.",
+       "date": "2009",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Daniel Case, CC BY-SA 3.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AHolyland_Jerusalem_model_panorama_from_west.jpg",
+       "use": "קו החומה המערבית כפי שהוא נראה מבחוץ, מגובה נמוך יחסית.",
+       "caveat": "עיוות פנורמי חזק. מעקות, מבקרים, עגורנים והיכל הספר ברקע.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A05",
+       "label": "A5",
+       "src": "research/station-01/a-israel-museum-model/05_south-tip-city-of-david-siloam_holyland-model.jpg",
+       "title": "הקצה הדרומי: עיר דוד וברכת השילוח",
+       "shows": "קרוב על הקצה הדרומי של העיר: החומה עם המגדלים, ברכת השילוח, הבתים הצפופים של העיר התחתונה ומבנים גדולים בעיר דוד.",
+       "date": "2010",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Gerd Eichmann, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_zur_Zeitenwende-18-Modell-2010-gje.jpg",
+       "use": "חומות ושערים בדרום, וצפיפות הבתים הפשוטים. טוב לשוט שיורד אל העיר.",
+       "caveat": "שמיים סוערים וקבוצת מבקרים משמאל למעלה.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A06",
+       "label": "A6",
+       "src": "research/station-01/a-israel-museum-model/06_temple-court-of-women-nicanor_holyland-model.jpg",
+       "title": "המקדש מקרוב: עזרת נשים ושער ניקנור",
+       "shows": "המקדש עם החזית המוזהבת, העזרה, המדרגות העגולות ושער ניקנור. בחזית עזרת נשים עם האכסדרות, ומסביב חיל ההר.",
+       "date": "2010",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Gerd Eichmann, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_zur_Zeitenwende-14-Modell-Tempel-2010-gje.jpg",
+       "use": "הפרטים של מתחם המקדש: קירות, שערים, עמודים ורצפה. הרפרנס העיקרי למקדש עצמו.",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-A07",
+       "label": "A7",
+       "src": "research/station-01/a-israel-museum-model/07_temple-facade-closeup_holyland-model.jpg",
+       "title": "חזית ההיכל מקרוב",
+       "shows": "חזית ההיכל מקרוב: עמודים עם כותרות מוזהבות, שער גבוה ופתוח, וקוצים מוזהבים על הגג.",
+       "date": "2009",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Daniel Case, CC BY-SA 3.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_Temple_in_model_Jerusalem_at_Israel_Museum.jpg",
+       "use": "החומרים והצבעים של ההיכל: שיש לבן, עמודים ורודים וזהב.",
+       "caveat": "ברקע עצים, עמוד תאורה וקיר אבן מודרני. התמונה מעט רכה.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A08",
+       "label": "A8",
+       "src": "research/station-01/a-israel-museum-model/08_temple-low-angle-eye-level_holyland-model.jpg",
+       "title": "ההיכל מזווית נמוכה, מעל החומה",
+       "shows": "ההיכל מזווית נמוכה יחסית, מעבר לחומת עזרת נשים. רואים את גובה ההיכל מעל הקירות.",
+       "date": "2009",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Xsteadfastx, CC BY 3.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_temple.jpg",
+       "use": "תחושת גובה ונוכחות של המקדש מקרוב, בזווית קרובה לגובה העיניים.",
+       "caveat": "ברקע עמוד תאורה, עצים מודרניים וקיר האבן של האתר.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A09",
+       "label": "A9",
+       "src": "research/station-01/a-israel-museum-model/09_royal-stoa-eye-level_holyland-model.jpg",
+       "title": "הסטיו המלכותי בגובה העיניים",
+       "shows": "הסטיו המלכותי בצד הדרומי של הר הבית, עם גג רעפים, שורות עמודים וחזית עם גמלון, מעל קיר ההר.",
+       "date": "2016",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Evyatar Nevo, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3A%D7%94%D7%A1%D7%98%D7%99%D7%95_%D7%94%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%99%2C_The_Royal_Stoa.jpg",
+       "use": "הזווית הכי קרובה לגובה רחוב. טובה לשוט שעולה אל הר הבית מדרום.",
+       "caveat": "ברקע מעקות, קיר אבן ועמוד תאורה מודרניים.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A10",
+       "label": "A10",
+       "src": "research/station-01/a-israel-museum-model/10_southern-wall-hulda-gates_holyland-model.jpg",
+       "title": "הקיר הדרומי של הר הבית ושערי חולדה",
+       "shows": "הקיר הדרומי של הר הבית עם שערי חולדה והמדרגות, הסטיו המלכותי מעליו וחומת העופל בחזית.",
+       "date": "2008",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Daniel Ventura, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AModel_of_Jerusalem_in_the_Late_Second_Temple_Period_33.jpg",
+       "use": "קנה המידה של קירות הר הבית מול העיר. טוב לשוט אווירי שמתקרב מדרום.",
+       "caveat": "ברקע עצים ובניינים מודרניים.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A11",
+       "label": "A11",
+       "src": "research/station-01/a-israel-museum-model/11_antonia-fortress_holyland-model.jpg",
+       "title": "מצודת אנטוניה",
+       "shows": "מצודת אנטוניה בפינה הצפונית מערבית של הר הבית, עם ארבעה מגדלים ושער בין שניים מהם.",
+       "date": "2008",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Berthold Werner, נחלת הכלל, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_Modell_BW_14.JPG",
+       "use": "צורת המצודה ומגדליה. הצד הצפוני של הר הבית.",
+       "caveat": "קבוצת מבקרים גדולה ומעקה בפינה השמאלית העליונה.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A12",
+       "label": "A12",
+       "src": "research/station-01/a-israel-museum-model/12_herod-palace-three-towers_holyland-model.jpg",
+       "title": "ארמון הורדוס ושלושת המגדלים",
+       "shows": "שלושת המגדלים של הורדוס, פצאל, היפיקוס ומרים, מעל החומה המערבית, עם הארמון והגגות האדומים בחזית.",
+       "date": "2008",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Berthold Werner, נחלת הכלל, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AJerusalem_Modell_BW_10.JPG",
+       "use": "הצד המערבי של העיר. המגדלים הם סימן היכר לשוט מערבי.",
+       "caveat": "ברקע אדם, מבנה בטון מודרני ועמוד אדום. עומק שדה רדוד.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A13",
+       "label": "A13",
+       "src": "research/station-01/a-israel-museum-model/13_simple-houses-and-courtyards_holyland-model.jpg",
+       "title": "בתים פשוטים וחצרות",
+       "shows": "בתי אבן פשוטים עם חצרות וגגות רעפים אדומים, ליד קטע חומה עם מגדלים.",
+       "date": "2007",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Talmoryair, נחלת הכלל, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3ASecond_Temple_Model004.jpg",
+       "use": "מראה הבתים הרגילים, החצרות והשבילים בגובה נמוך.",
+       "caveat": "לא ברור לגמרי באיזה רובע מדובר. כנראה האזור הצפוני של העיר.",
+       "pinned": false
+      },
+      {
+       "id": "S1-A14",
+       "label": "A14",
+       "src": "research/station-01/a-israel-museum-model/14_pool-of-bethesda_holyland-model.jpg",
+       "title": "בריכת בית חסדא",
+       "shows": "בריכת בית חסדא בצפון העיר: שתי בריכות מוקפות אכסדרות עם גגות רעפים אדומים.",
+       "date": "2008",
+       "place": "מוזיאון ישראל, ירושלים",
+       "credit": "Daniel Ventura, CC BY-SA 4.0, via Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File%3AModel_of_Jerusalem_in_the_Late_Second_Temple_Period_06.jpg",
+       "use": "פרט מבנה מים בצפון העיר. יכול להופיע בשוט שעובר מעל בית זיתא.",
+       "caveat": "קרוב מאוד. העצים והשבילים הם בקנה מידה של מודל.",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "key": "b-shabbat-film-city",
+     "label": "מסרט השבת: ירושלים בימי בית שני",
+     "cards": [
+      "assets/locations/01-jerusalem-ages/temple-periods/"
+     ],
+     "topic": "תחנה 1 · B: ירושלים בימי בית שני, פריימים מסרט השבת",
+     "summary": "פריימים מסצנה 4 בסרט השבת: ירושלים בין ערביים בימי בית שני. כבר עשינו את זה פעם, ולכן זה רפרנס טוב לאבן, לאור ולגגות. כאן יוצרים משהו קצת שונה, לא מעתיקים.",
+     "notes": {},
+     "avoid": [
+      "להעתיק את השוטים אחד לאחד: עושים משהו קצת שונה",
+      "את השחקנים מסרט השבת: הם לא הדמויות שלנו"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "סרט השבת, סצנה 4: ירושלים בין ערביים",
+       "url": ""
+      }
+     ],
+     "images": [
+      {
+       "id": "S1-B01",
+       "label": "B1",
+       "src": "research/station-01/b-shabbat-film-city/01_second-temple-city-rooftops-and-wall_aerial.jpg",
+       "title": "ירושלים מלמעלה: גגות וחומה",
+       "shows": "רחפן נמוך מעל גגות שטוחים עם כדי חרס וסוכך בד. עשן עולה מהבתים, והחומה על רכס הגבעה מאחור. אור שקיעה.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot3-city-aerial",
+       "url": "",
+       "use": "שוט האוויר של פרק 1, והחומר והאור של העיר",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-B02",
+       "label": "B2",
+       "src": "research/station-01/b-shabbat-film-city/02_second-temple-city-wide-dusk_aerial.jpg",
+       "title": "ירושלים מלמעלה: העיר עד החומה",
+       "shows": "מבט רחב: מאות בתי אבן נמוכים על המדרון עד החומה. עשן דק ושמיים כתומים.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot3-city-aerial",
+       "url": "",
+       "use": "גודל העיר וצפיפות הבתים",
+       "caveat": "אין כאן את בית המקדש. עליו נשען המודל של מוזיאון ישראל",
+       "pinned": false
+      },
+      {
+       "id": "S1-B03",
+       "label": "B3",
+       "src": "research/station-01/b-shabbat-film-city/03_stone-alley-crenellated-roofs_dusk.jpg",
+       "title": "סמטה בעיר: אבן ומעקות גג",
+       "shows": "סמטה צרה מרוצפת בין קירות אבן גזית, פתחי דלתות נמוכים, כדים וסלים. יונים על מעקות הגג.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot1-alley-shofar",
+       "url": "",
+       "use": "רחובות העיר בגובה העיניים",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-B04",
+       "label": "B4",
+       "src": "research/station-01/b-shabbat-film-city/04_stone-alley-doves-sunset.jpg",
+       "title": "סמטה בעיר: השמש שוקעת",
+       "shows": "אותה סמטה, היונים עפות והשמש שוקעת בקצה הרחוב.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot1-alley-shofar",
+       "url": "",
+       "use": "האור החם של בין ערביים",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-B05",
+       "label": "B5",
+       "src": "research/station-01/b-shabbat-film-city/05_market-courtyard-spices-carts.jpg",
+       "title": "השוק: תבלינים ועגלות",
+       "shows": "חצר שוק עם סוככי בד, שקי תבואה על עגלות עץ וסלי תבלינים צבעוניים. אנשים בכתונות פשתן.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot2-market-pepper",
+       "url": "",
+       "use": "השוק ועולי הרגל: בגדים, עגלות ושקים",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-B06",
+       "label": "B6",
+       "src": "research/station-01/b-shabbat-film-city/06_man-walking-home-alley.jpg",
+       "title": "הולך הביתה בסמטה",
+       "shows": "גבר בכתונת וטלית פשוטה הולך בסמטה צרה אל השמש.",
+       "date": "בית שני, המאה ה-1",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene4-shot2-market-pepper",
+       "url": "",
+       "use": "לבוש של גבר בימי בית שני",
+       "caveat": "",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "C",
+     "key": "c-autovids-6mv",
+     "label": "מפרויקטים של 6MV ב-autovids",
+     "cards": [
+      "assets/locations/01-jerusalem-ages/temple-periods/"
+     ],
+     "topic": "תחנה 1 · C: תמונות מפרויקטים של 6MV במערכת autovids",
+     "summary": "כל התמונות באות משני פרויקטים של 6MV במערכת autovids, שנוצרו ב-3.12.2026. רובן מהפרויקט על בית המקדש השני במאה ה-1: הר הבית, הרחובות שלמרגלותיו, העזרות, ההיכל והמזבח. אין במערכת תמונות של בית ראשון, של החורבן או של תקופות מאוחרות יותר.",
+     "notes": {},
+     "avoid": [
+      "ההיכל מצויר צר וגבוה, בלי החזית הרחבה שהייתה לו.",
+      "שיניים של מבצר על חומות ומגדלים, מראה של מבצר צלבני ולא הרודיאני.",
+      "מדרגות במזבח. למזבח היה כבש משופע בלבד.",
+      "מבנים מודרניים וצריח באופק של המבט האווירי.",
+      "בפרויקט 'Jerusalem in the 1st Century CE' התמונות נבנו על רפרנסים של מצדה, כולל מרפסת עם נוף לים המלח. לא להשתמש בהן כירושלים בלי בדיקה."
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE",
+       "url": ""
+      },
+      {
+       "n": 2,
+       "title": "Jerusalem in the 1st Century CE: A Herodian City, Pilgrimage and Destruction",
+       "url": ""
+      }
+     ],
+     "images": [
+      {
+       "id": "S1-C01",
+       "label": "C1",
+       "src": "research/station-01/c-autovids-6mv/01_temple-mount-aerial-overview.jpg",
+       "title": "בית שני: הר הבית מלמעלה",
+       "shows": "מבט אווירי על מתחם הר הבית ההרודיאני. רואים את ההיכל המוזהב, הסטיו המלכותי, החומות והעיר מסביב.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "שוט פתיחה רחב של ירושלים ובית המקדש.",
+       "caveat": "ההיכל צר מדי ובלי ה'כתפיים' הרחבות של החזית. במגדלים יש שיניים של מבצר צלבני. באופק יש מבנים שנראים מודרניים וצריח.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C02",
+       "label": "C2",
+       "src": "research/station-01/c-autovids-6mv/02_street-below-temple-wall-robinsons-arch.jpg",
+       "title": "בית שני: הרחוב שלמרגלות חומת הר הבית",
+       "shows": "רחוב מרוצף לאורך החומה המערבית, עם המדרגות של קשת רובינסון וגשר. חנויות כלי חרס ואנשים בלבוש התקופה.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "שוט ברמת הרחוב של עולי רגל ושוק ליד החומה.",
+       "caveat": "גשר הקשת כאן חוצה את הרחוב בזווית לא מדויקת. על ראש החומה יש שיניים של מבצר.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C03",
+       "label": "C3",
+       "src": "research/station-01/c-autovids-6mv/03_southern-steps-pilgrims-ritual-bath.jpg",
+       "title": "בית שני: מדרגות הכניסה הדרומיות",
+       "shows": "עולי רגל יורדים במדרגות רחבות אל שער בחומה. בחזית יש מקווה טהרה פתוח.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "עלייה לרגל, טהרה לפני הכניסה להר הבית.",
+       "caveat": "המקוואות האמיתיים היו חצובים ומקורים יותר, לא בור פתוח על המדרגות.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C04",
+       "label": "C4",
+       "src": "research/station-01/c-autovids-6mv/04_court-of-gentiles-colonnade.jpg",
+       "title": "בית שני: עזרת הגויים והסטווים",
+       "shows": "רחבה גדולה מוקפת עמודים לבנים תחת גג עץ. אדם מוביל כבש לקורבן.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "להראות את גודל המתחם ואת חיי היום יום בו.",
+       "caveat": "הרצפה הצבעונית בדוגמאות מפוארת מדי ואינה מוכחת.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C05",
+       "label": "C5",
+       "src": "research/station-01/c-autovids-6mv/05_soreg-warning-inscription.jpg",
+       "title": "בית שני: כתובת האזהרה של הסורג",
+       "shows": "תקריב של אבן עם כתובת ביוונית שאוסרת על נכרים להיכנס פנימה. אדם נשען עליה.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "פרט היסטורי מוחשי. הכתובת המקורית נמצאה ונשמרת במוזיאון באיסטנבול.",
+       "caveat": "הסורג היה מעקה נמוך, והכתובת הייתה על לוח קטן. כאן זו אבן גדולה. כדאי לבדוק את האותיות מול המקור.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C06",
+       "label": "C6",
+       "src": "research/station-01/c-autovids-6mv/06_womens-court-donation-chests.jpg",
+       "title": "בית שני: עזרת הנשים ותיבות התרומה",
+       "shows": "משפחה שמה תרומה בתיבות עץ בעזרה. ברקע שער מוזהב ועמודים.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "רגע אנושי ומשפחתי בתוך המקדש.",
+       "caveat": "תיבות התרומה (שופרות) תוארו כצרות בראש ורחבות בבסיס, לא כארגזי עץ. העציצים והצמחייה לא סבירים בעזרה.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C07",
+       "label": "C7",
+       "src": "research/station-01/c-autovids-6mv/07_sanctuary-and-altar-priests.jpg",
+       "title": "בית שני: ההיכל והמזבח",
+       "shows": "כוהנים בלבן מביאים עצים ומים ליד המזבח. כהן גדול בבגד כחול עולה אליו, וההיכל המוזהב מאחור.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: The Second Temple, Jerusalem, 1st century CE, before the destruction in 70 CE · נוצר 3.12.2026",
+       "url": "",
+       "use": "השוט המרכזי של עבודת הכוהנים במקדש.",
+       "caveat": "למזבח היה כבש בלבד, בלי מדרגות, וכאן יש מדרגות. ההיכל צר מדי. מגדלים עם שיניים נראים כמו מבצר מאוחר יותר.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C08",
+       "label": "C8",
+       "src": "research/station-01/c-autovids-6mv/08_ritual-bath-mikveh-interior.jpg",
+       "title": "בית שני: מקווה טהרה בבית",
+       "shows": "אדם יורד במדרגות אל מקווה טהרה מטויח בחדר אבן, ליד כדי חרס.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: Jerusalem in the 1st Century CE: A Herodian City, Pilgrimage and Destruction · נוצר 3.12.2026",
+       "url": "",
+       "use": "טהרה לפני העלייה למקדש, פנים בית יהודי.",
+       "caveat": "הפרויקט נבנה על תמונות רפרנס של מצדה ולא של ירושלים. מקוואות דומים נמצאו גם בירושלים.",
+       "pinned": false
+      },
+      {
+       "id": "S1-C09",
+       "label": "C9",
+       "src": "research/station-01/c-autovids-6mv/09_herodian-mansion-room-interior.jpg",
+       "title": "בית שני: חדר מפואר בבית הרודיאני",
+       "shows": "חדר עם עמודים, ציורי קיר וכיסא תחת חופה, פתוח לחצר.",
+       "date": "בית שני, המאה ה-1 לספירה",
+       "place": "ירושלים",
+       "credit": "autovids · פרויקט 6MV: Jerusalem in the 1st Century CE: A Herodian City, Pilgrimage and Destruction · נוצר 3.12.2026",
+       "url": "",
+       "use": "פנים של בית עשיר בעיר העליונה, כמו בבתים שנחשפו ברובע היהודי.",
+       "caveat": "זה בעצם שחזור של ארמון הורדוס במצדה, לא בית בירושלים. כיסא החופה נראה כמו כס מלכות.",
+       "pinned": false
+      }
+     ]
+    },
+    {
+     "id": "D",
+     "key": "d-shabbat-film-destruction",
+     "label": "מסרט השבת: החורבן",
+     "cards": [
+      "assets/locations/01-jerusalem-ages/destruction/"
+     ],
+     "topic": "תחנה 1 · D: החורבן, פריימים מסרט השבת",
+     "summary": "פריימים מסצנה 6 בסרט השבת: בית המקדש נשרף, משפחות מסתכלות מהגגות ומהחומה, ואחר כך יוצאות לגלות. רפרנס לאש, לאור הלילה ולקנה המידה של המקדש מול העיר.",
+     "notes": {},
+     "avoid": [
+      "להעתיק את השוטים אחד לאחד: עושים משהו קצת שונה",
+      "את השחקנים מסרט השבת: הם לא הדמויות שלנו"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "סרט השבת, סצנה 6: ירושלים החורבן",
+       "url": ""
+      }
+     ],
+     "images": [
+      {
+       "id": "S1-D01",
+       "label": "D1",
+       "src": "research/station-01/d-shabbat-film-destruction/01_temple-burning-crowd-silhouettes.jpg",
+       "title": "בית המקדש בוער: הקהל מסתכל",
+       "shows": "בית המקדש באמצע ההר בוער, עם עשן ואש על הסטווים. בחזית צלליות של אנשים, ובסמטה למטה אנשים עם לפידים.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-destruction-v1",
+       "url": "",
+       "use": "השוט של החורבן: קנה המידה של המקדש מול האנשים",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D02",
+       "label": "D2",
+       "src": "research/station-01/d-shabbat-film-destruction/02_temple-collapsing-fire.jpg",
+       "title": "בית המקדש קורס",
+       "shows": "אותו מבט, רגע אחר כך: חלק מהבניין קורס לתוך האש.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-destruction-v1",
+       "url": "",
+       "use": "רגע הקריסה",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D03",
+       "label": "D3",
+       "src": "research/station-01/d-shabbat-film-destruction/03_family-on-city-wall-night.jpg",
+       "title": "משפחה על החומה בלילה",
+       "shows": "משפחה עם ילדים עומדת מאחורי מעקה החומה, אישה מחזיקה נר שמן. לילה כחול.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-destruction-v1",
+       "url": "",
+       "use": "משפחה שמסתכלת על החורבן",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D04",
+       "label": "D4",
+       "src": "research/station-01/d-shabbat-film-destruction/04_families-roof-city-burning.jpg",
+       "title": "משפחות על הגג, העיר בוערת",
+       "shows": "שתי משפחות מחובקות על גג. מאחוריהן העיר והאש על הר הבית.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-families-v2",
+       "url": "",
+       "use": "העיר כולה בלילה, והאש ברקע",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D05",
+       "label": "D5",
+       "src": "research/station-01/d-shabbat-film-destruction/05_alley-running-temple-wall-fire.jpg",
+       "title": "בורחים בסמטה, החומה בוערת",
+       "shows": "אנשים רצים בסמטה מרוצפת. בקצה חומת הר הבית ואש מעליה.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-father-run-v4",
+       "url": "",
+       "use": "הבהלה ברחובות",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D06",
+       "label": "D6",
+       "src": "research/station-01/d-shabbat-film-destruction/06_temple-wall-burning-low-angle.jpg",
+       "title": "חומת הר הבית בוערת, מלמטה",
+       "shows": "מבט נמוך מהסמטה אל החומה הגבוהה של הר הבית, והאש והעשן מעליה.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-father-run-v4",
+       "url": "",
+       "use": "הגובה של הר הבית מעל העיר",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D07",
+       "label": "D7",
+       "src": "research/station-01/d-shabbat-film-destruction/07_exodus-families-city-burning-behind.jpg",
+       "title": "יוצאים לגלות, העיר בוערת מאחור",
+       "shows": "משפחות הולכות בשטח סלעי עם צרורות. מאחוריהן, באופק, ירושלים בוערת.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-exodus-split-v2",
+       "url": "",
+       "use": "הפיזור: יוצאים מהעיר",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S1-D08",
+       "label": "D8",
+       "src": "research/station-01/d-shabbat-film-destruction/08_exodus-roads-aerial-night.jpg",
+       "title": "הדרכים מתפצלות: מלמעלה",
+       "shows": "מבט מלמעלה בלילה: שורות של אנשים עם נרות על דרכים שמתפצלות לכיוונים שונים.",
+       "date": "70 לספירה",
+       "place": "ירושלים",
+       "credit": "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" (6MV, 2026) · scene6-exodus-split-v2",
+       "url": "",
+       "use": "הפיזור לכל הכיוונים",
+       "caveat": "",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "n": 2,
    "parts": [
     {
@@ -230,7 +926,7 @@ window.RESEARCH = {
       "assets/locations/02-natan/shklov-home/"
      ],
      "topic": "תחנה 2 – B: הבית והלבוש של משפחה ליטאית אמידה (תלמידי הגר\"א), שקלוב 1808",
-     "summary": "המקור הקרוב ביותר לשקלוב 1808 הוא עדות הראייה והתחריט של רוברט ג'ונסטון מדוברובנה ואורשה על הדנייפר (1814): גברים בקפוטות משי שחורות עם אבנט משי רחב, כיפת קטיפה ומעליה כובע פרווה גדול, זקן ושיער לא גזוזים. נשים במטפחת לבנה מגולגלת, ומתחתיה כיסוי פנינים (בינדה) על המצח והאוזניים, שמלת משי, שרוולים עם מלמלה ושכמיית פרווה. YIVO מאשר שהשטריימל אופייני בעיקר ליהודי פולין, שהקליאפּאָווע (כובע פרווה עם דשי אוזניים) נפוץ בליטא, ושהבינדה היא הגרסה הליטאית של הסטרנטיכל. הבית: תנור אריחים, רצפת עץ, שולחן מכוסה, פמוטי פליז, ספרים רבים בכריכות עור (שקלוב הייתה מרכז הדפוס העברי), כלי כסף ומראות. אין דימוי תקופתי של פנים בית יהודי ליטאי.",
+     "summary": "המקור הקרוב ביותר לשקלוב 1808 הוא עדות הראייה והתחריט של רוברט ג'ונסטון מדוברובנה ואורשה על הדנייפר (1814). הוא מתאר רק את לבוש הנשים. ללבוש הגברים (קפוטה ארוכה מכופתרת, אבנט רחב, כיפה עגולה ונמוכה, כובע פרווה גבוה) ראו את חלק I, לפי דיוקנאות מהתקופה. נשים במטפחת לבנה מגולגלת, ומתחתיה כיסוי פנינים (בינדה) על המצח והאוזניים, שמלת משי, שרוולים עם מלמלה ושכמיית פרווה. YIVO מאשר שהשטריימל אופייני בעיקר ליהודי פולין, שהקליאפּאָווע (כובע פרווה עם דשי אוזניים) נפוץ בליטא, ושהבינדה היא הגרסה הליטאית של הסטרנטיכל. הבית: תנור אריחים, רצפת עץ, שולחן מכוסה, פמוטי פליז, ספרים רבים בכריכות עור (שקלוב הייתה מרכז הדפוס העברי), כלי כסף ומראות. אין דימוי תקופתי של פנים בית יהודי ליטאי.",
      "notes": {
       "men_he": "שמואל (כ-45): קפוטה ארוכה עד הקרסול ממשי שחור או כהה מבריק, צמודה במותן, עם בטנת משי צבעונית ושתי שורות כפתורים או קרסים. אבנט משי רחב עם ציציות. כיפת קטיפה קטנה, ובחוץ כובע פרווה גדול ועגול (לא שטריימל חסידי). בחורף ובדרך: כובע פרווה עם דשי אוזניים. זקן מלא לא גזוז ופאות ארוכות ורפויות (לא מסולסלות בקפידה). חולצה לבנה, ווסט, מכנסיים עד הברך וגרביים (כהות בחול, לבנות בשבת). נעלי עור נמוכות או נעלי בית. טלית קטן מצמר לבן מתחת. מטפחת צוואר אפשרית. בדרך: שובה, מעיל פרווה מצופה משי או בד, ומגפיים גבוהים (רק לדרך).",
       "women_he": "האם: שיער מכוסה תמיד. מצנפת צמודה (קופקע), ובחזית רצועה עם שיער מלאכותי. כיסוי חגיגי: בינדה, כיסוי פנינים קשיח שיורד על המצח והאוזניים, עם עגילים ארוכים. מעליה מטפחת לבנה גדולה מגולגלת עם קצוות תלויים. שמלה וחצאית משי, שרוולים רחבים עם מלמלה, סינר, ברוסטטוך רקום, הרבה מחרוזות פנינים, וגלימת משי עם שרוולים תלויים. בדרך: שכמיית פרווה ושאל לבן גדול על הראש עד הקרקע (אופייני לליטא). צבעים: חום ושחור ביום-יום, ירוק, בורדו ואדום במשי חגיגי.",
@@ -458,12 +1154,21 @@ window.RESEARCH = {
        "url": "https://jewishaction.com/books/two_hundred_years_in_eretz_yisrael_the_seminal_aliyah_of_the_talmidei_hagra/"
       }
      ],
+     "legs": [
+      "המפה: כל הדרך משקלוב לצפת",
+      "יוצאים משקלוב: דרכי הבוץ של בלארוס",
+      "חוצים את הדנייפר",
+      "הערבה של דרום אוקראינה, עד הים השחור",
+      "אודסה (אם יצאו משם)",
+      "הבוספורוס, בכניסה לקושטא",
+      "קושטא: מכאן מפליגים"
+     ],
      "images": [
       {
        "id": "S2-C01",
        "label": "C1",
        "src": "research/station-02/c-overland-journey/01_jewish-wagoner-furman_poland_c1817.jpg",
-       "title": "עגלון יהודי (Furman żydowski / Chartier juif)",
+       "title": "שקלוב: עגלון יהודי, כמו זה שהסיע אותם",
        "shows": "עגלון יהודי מבוגר עם זקן, כובע פרווה, מעיל כחול ארוך עם בטנת פרווה, חזייה אדומה, מגפיים, שוט ומקטרת. מאחוריו עגלה עמוסה ומכוסה וסוסים בשדה פתוח.",
        "date": "c.1817 (הדפס צבוע, על פי רישום של נורבלן מסוף המאה ה-18)",
        "place": "פולין-ליטא",
@@ -471,13 +1176,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Norblin_-_Chartier_juif.jpg",
        "use": "דמות העגלון היהודי (בעל עגלה) שמוביל את המשפחה; לבוש, שוט, עגלה עמוסה ומכוסה ברקע",
        "caveat": "מפולין ולא מבלארוס. העגלה ברקע קטנה ולא מפורטת",
-       "pinned": false
+       "pinned": false,
+       "leg": "יוצאים משקלוב: דרכי הבוץ של בלארוס"
       },
       {
        "id": "S2-C02",
        "label": "C2",
        "src": "research/station-02/c-overland-journey/02_kibitka-troika-covered-sledge_russia_c1820.jpg",
-       "title": "קיביטקה רתומה לשלושה סוסים",
+       "title": "יוצאים משקלוב: קיביטקה על דרך בוץ",
        "shows": "קיביטקה מכוסה בגגון קשתי ובעורות, רתומה לטרויקה עם קשת (דוגה), ועגלון מזוקן בכובע פרווה. בפנים נוסע, ומאחור ארגז מטען. כפר עם בתי עץ וכנסייה ברקע, בוץ ושלג.",
        "date": "c.1819–1820",
        "place": "רוסיה (צפון)",
@@ -485,13 +1191,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Kibitka_with_a_passenger_inside_drawn_by_three_horses_with_a_driver_holding_the_reins._c.1820_Print_(BM_1877,0210.41).jpg",
        "use": "עגלת מסע מכוסה, רתמת טרויקה, דרך בוצית; מבנה הגגון והמטען",
        "caveat": "זו גרסת חורף על מחלקים (מזחלת). בקיץ אותו גגון יושב על עגלה עם ארבעה גלגלים. העגלון רוסי ולא יהודי",
-       "pinned": false
+       "pinned": false,
+       "leg": "יוצאים משקלוב: דרכי הבוץ של בלארוס"
       },
       {
        "id": "S2-C03",
        "label": "C3",
        "src": "research/station-02/c-overland-journey/03_river-ferry-carriage-horses-night_oka-russia_1800.jpg",
-       "title": "חציית נהר במעבורת (נהר האוקה)",
+       "title": "הדנייפר: חוצים במעבורת",
        "shows": "מעבורת ארוכה ושטוחה שמשיטים אותה במוטות. עליה כרכרה וסוסים. בגדה מדורה עם קדירה, נוסעים מתחממים, ירח מלא.",
        "date": "1800 (פורסם 1810)",
        "place": "נהר האוקה, רוסיה",
@@ -499,13 +1206,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Passage_of_the_Oka,_shewing_the_manner_of_crossing_the_Rivers_in_Russia_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "סצנת חציית הדנייפר או נהר אחר במעבורת: עגלה וסוסים על רפסודה ומדורת לילה בגדה",
        "caveat": "האוקה ולא הדנייפר. הכרכרה בתמונה של נוסע אנגלי, ואצלנו צריך עגלה יהודית פשוטה",
-       "pinned": false
+       "pinned": false,
+       "leg": "חוצים את הדנייפר"
       },
       {
        "id": "S2-C04",
        "label": "C4",
        "src": "research/station-02/c-overland-journey/04_log-house-town-street_russian-empire_1800.jpg",
-       "title": "מראה כללי של עיירה באימפריה הרוסית",
+       "title": "עיירת עץ בדרך דרומה",
        "shows": "בתי עץ נמוכים עם גגות קרשים לאורך רחוב עפר רחב וריק, וכנסייה עם כיפת בצל באמצע.",
        "date": "1800 (פורסם 1810)",
        "place": "רוסיה",
@@ -513,13 +1221,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:General_appearance_of_the_Towns_throughout_the_Russian_Empire_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "עיירות בדרך בקטע הצפוני (בלארוס): רחוב עפר, בתי עץ, מרחב ריק",
        "caveat": "תמונה סכמטית של עיירה רוסית. בעיירות בתחום המושב היו גם שוק, בית כנסת ופונדק. באוקראינה הבתים היו לרוב בתי טיט מסוידים לבן עם גגות קש",
-       "pinned": false
+       "pinned": false,
+       "leg": "יוצאים משקלוב: דרכי הבוץ של בלארוס"
       },
       {
        "id": "S2-C05",
        "label": "C5",
        "src": "research/station-02/c-overland-journey/05_steppe-carriage-mounted-escort_kuban_1800.jpg",
-       "title": "מסע בערבה",
+       "title": "הערבה של דרום אוקראינה",
        "shows": "ערבה שטוחה ופתוחה עד האופק. כרכרה רתומה לשישה סוסים עם רוכבים, קוזאקים חמושים ברמחים מלווים אותה, ובאופק תחנת דואר.",
        "date": "1800 (פורסם 1810)",
        "place": "ערבות הקובאן, דרום רוסיה",
@@ -527,13 +1236,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Mode_of_Travelling_across_the_deserts_of_Kuban_Tartary_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "נוף הערבה: שטוחה, בלי עצים, אופק נמוך; תחושת המרחק",
        "caveat": "לרפרנס נוף בלבד. הכרכרה האנגלית והליווי הצבאי לא מתאימים למשפחה יהודית. הקובאן נמצא מזרחית למסלול שלנו",
-       "pinned": false
+       "pinned": false,
+       "leg": "הערבה של דרום אוקראינה, עד הים השחור"
       },
       {
        "id": "S2-C06",
        "label": "C6",
        "src": "research/station-02/c-overland-journey/06_odessa-town-grid-and-harbour_odessa_c1820.jpg",
-       "title": "מראה העיר אודסה",
+       "title": "אודסה: העיר והנמל",
        "shows": "אודסה ממבט על מהערבה: רחובות ישרים ברשת, שדרות עצים, בתים נמוכים, כנסיות, טחנות רוח משמאל, וספינות מפרש בנמל מימין למטה. רוכבים ועגלה בקדמת התמונה.",
        "date": "c.1820 (Castelnau, Essai sur l'histoire... de la Nouvelle Russie, מהדורה שנייה 1827)",
        "place": "אודסה",
@@ -541,7 +1251,8 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:CASTELNAU(1827)_p3.042_ODESSA.jpg",
        "use": "ההגעה לאודסה: עיר חדשה בתוכנית רשת על רמה מעל הים, עם נמל ספינות מפרש",
        "caveat": "מצייר מצב של כ-1820, כשהעיר כבר גדולה פי שלושה מ-1808. ב-1808 היו פחות בניינים ויותר שטח ריק",
-       "pinned": false
+       "pinned": false,
+       "leg": "אודסה (אם יצאו משם)"
       },
       {
        "id": "S2-C07",
@@ -555,13 +1266,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Litho_-_Odessa_-_Ansicht_-_um_1837.jpg",
        "use": "הנמל מלמטה: מזחי עץ, סירות, הצוק והעלייה לספינה",
        "caveat": "1837: בתמונה ספינת קיטור עם עשן (באמצע ימין), וחלק מהבניינים על הצוק עוד לא היו קיימים ב-1808. לא להעתיק אותם",
-       "pinned": false
+       "pinned": false,
+       "leg": "אודסה (אם יצאו משם)"
       },
       {
        "id": "S2-C08",
        "label": "C8",
        "src": "research/station-02/c-overland-journey/08_ships-entering-bosporus-from-black-sea_bosporus_c1790s.jpg",
-       "title": "פתח הים השחור אל הבוספורוס",
+       "title": "הבוספורוס: מהים השחור לכיוון קושטא",
        "shows": "ספינות מפרש גדולות וספינות לטיניות נכנסות מהים השחור למצר. גבעות ירוקות, מבצר וכפרים משני הצדדים.",
        "date": "צויר c.1785–1800, פורסם 1819",
        "place": "הכניסה הצפונית לבוספורוס",
@@ -569,13 +1281,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Vue_de_l'embouchure_de_la_Mer_Noire_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "הספינה מאודסה מגיעה לבוספורוס: סוגי הספינות, המפרשים והנוף",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "הבוספורוס, בכניסה לקושטא"
       },
       {
        "id": "S2-C09",
        "label": "C9",
        "src": "research/station-02/c-overland-journey/09_bosporus-black-sea-mouth-castle_bosporus_1800.jpg",
-       "title": "פתח הים השחור מקצה הבוספורוס",
+       "title": "הבוספורוס: המבצר בפתח הים השחור",
        "shows": "מבט מגבעה על פתח המצר והים הפתוח: מבצר גנואזי הרוס על הגבעה, חומה, כפר על החוף ומגדלור.",
        "date": "1800 (פורסם 1810/1824)",
        "place": "הבוספורוס, הקצה הצפון-מזרחי",
@@ -583,13 +1296,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Opening_to_the_Black_Sea,_from_the_north_eastern_extremity_of_the_Thracian_Bosporus,_with_the_site_of_the_Te_-_Clarke_Edward_Daniel_-_1810.jpg",
        "use": "שוט נוף של המעבר מהים השחור לבוספורוס",
        "caveat": "תחריט שחור-לבן קטן יחסית; משלים לתמונה 08",
-       "pinned": false
+       "pinned": false,
+       "leg": "הבוספורוס, בכניסה לקושטא"
       },
       {
        "id": "S2-C10",
        "label": "C10",
        "src": "research/station-02/c-overland-journey/10_golden-horn-harbour-seraglio-point_constantinople_c1790s.jpg",
-       "title": "נמל קושטא וכף הסראי, ממבט מפרה",
+       "title": "קושטא: קרן הזהב, מחפשים ספינה",
        "shows": "קרן הזהב מלאה ספינות מפרש. ממול כף הסראי עם הברושים, מסגדים וכיפות. מימין מגדל גלטה, ובקדמת התמונה בתי עץ של פרה.",
        "date": "צויר c.1785–1800, פורסם 1819",
        "place": "קושטא (איסטנבול)",
@@ -597,13 +1311,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Vue_d'une_partie_de_la_ville_de_Constantinople,_avec_la_pointe_du_Sérail,_prise_du_Faubourg_de_Péra;_Résidence_des_mi_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "שוט פתיחה של קושטא כנקודת מעבר: הנמל והעיר",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "קושטא: מכאן מפליגים"
       },
       {
        "id": "S2-C11",
        "label": "C11",
        "src": "research/station-02/c-overland-journey/11_tophane-quay-caiques-ships_constantinople_c1790s.jpg",
-       "title": "רציף טופהאנה בכניסה לנמל קושטא",
+       "title": "קושטא: רציף טופהאנה והסירות",
        "shows": "רציף עם מבני צבא ומסגד, עשרות סירות קאיק עם חותרים בתלבושות עות'מאניות, וספינה תלת-תורנית עוגנת.",
        "date": "צויר c.1785–1800, פורסם 1819",
        "place": "טופהאנה, קושטא",
@@ -611,13 +1326,14 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:Vue_de_la_place_et_des_casernes_de_Top-Hané,_à_l'entré_du_port_de_Constantinople_-_Melling_Antoine_Ignace_-_1819.jpg",
        "use": "הירידה מהספינה או העלייה אליה בקושטא: סירות קאיק, רציף, המולה",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "קושטא: מכאן מפליגים"
       },
       {
        "id": "S2-C12",
        "label": "C12",
        "src": "research/station-02/c-overland-journey/12_route-map-shklov-to-safed_blender.jpg",
-       "title": "מפת הדרך של תלמידי הגר\"א, 1808–1809",
+       "title": "המפה: משקלוב לצפת",
        "shows": "מפה שבנינו ב-Blender: שקלוב ← בעגלות עד קושטא ← בספינת מפרש לעכו ← ברגל ועל חמורים לטבריה ולצפת. גבולות בקירוב לשנת 1800.",
        "date": "2026 (שחזור)",
        "place": "שקלוב ← צפת",
@@ -625,7 +1341,8 @@ window.RESEARCH = {
        "url": "",
        "use": "מפה למעבר בסרט, וסדר התחנות בדרך",
        "caveat": "המסלול משוער: אין מקור שמאשר את נמל היציאה",
-       "pinned": true
+       "pinned": true,
+       "leg": "המפה: כל הדרך משקלוב לצפת"
       }
      ]
     },
@@ -698,12 +1415,17 @@ window.RESEARCH = {
        "url": "https://www.loc.gov/pictures/item/2002717485/"
       }
      ],
+     "legs": [
+      "מפליגים מקושטא לעכו",
+      "עכו ומפרץ חיפה: מגיעים לארץ",
+      "טבריה, ומשם לצפת"
+     ],
      "images": [
       {
        "id": "S2-D01",
        "label": "D1",
        "src": "research/station-02/d-sea-and-arrival/01_greek-sacoleva-merchant-ship_mediterranean_c1814-1817.jpg",
-       "title": "סקולבה – ספינת סוחר יוונית",
+       "title": "בים: סקולבה, ספינת סוחר יוונית",
        "shows": "ספינה יוונית דו-תרנית עם מפרשים מרובעים ולטיניים, סיפון פתוח עם אנשים, ברקע חוף עם צריח ומבצר",
        "date": "c.1814–1817",
        "place": "מזרח הים התיכון (כללי)",
@@ -711,13 +1433,14 @@ window.RESEARCH = {
        "url": "https://archive.org/details/verzamelingvanal00baug",
        "use": "סוג הספינה שעליה הפליגו – חוץ, מפרשים, גודל, מבנה סיפון",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "מפליגים מקושטא לעכו"
       },
       {
        "id": "S2-D02",
        "label": "D2",
        "src": "research/station-02/d-sea-and-arrival/02_greek-merchant-corvette-at-anchor_aegean_c1814-1817.jpg",
-       "title": "קורבט סוחר יווני בעגינה",
+       "title": "בים לעכו: ספינת סוחר יוונית בעגינה",
        "shows": "ספינת סוחר יוונית תלת-תרנית גדולה יותר, עוגנת, עם דגל",
        "date": "c.1814–1817",
        "place": "הים האגאי (כללי)",
@@ -725,13 +1448,14 @@ window.RESEARCH = {
        "url": "https://archive.org/details/verzamelingvanal00baug",
        "use": "אופציה לספינה גדולה יותר; עגינה מול חוף",
        "caveat": "הדגל המצויר הוא דגל סוחר יווני-עות'מאני של התקופה – לא להחליף בדגל טורקי מודרני",
-       "pinned": false
+       "pinned": false,
+       "leg": "מפליגים מקושטא לעכו"
       },
       {
        "id": "S2-D03",
        "label": "D3",
        "src": "research/station-02/d-sea-and-arrival/03_acre-skyline-from-sea-local-boat_acre_1799-1800.jpg",
-       "title": "עכו מהים, 1799",
+       "title": "עכו מהים, כמו שראו אותה מהספינה",
        "shows": "קו הרקיע של עכו עם כיפת מסגד אל-ג'זאר והצריח, מפרץ סוער, סירה מקומית במפרש לטיני",
        "date": "1799–1800 (הדפס 1823)",
        "place": "עכו",
@@ -739,13 +1463,14 @@ window.RESEARCH = {
        "url": "https://archive.org/details/39002055099304.med.yale.edu",
        "use": "המבט הראשון על עכו מהספינה; ים גלי; סירת חוף מקומית",
        "caveat": "הספינה הגדולה היא ספינת מלחמה בריטית (HMS Tigre, מצור 1799) – לא להעתיק אותה ואת הדגל הבריטי; האוהלים על החוף הם של המצור",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D04",
        "label": "D4",
        "src": "research/station-02/d-sea-and-arrival/04_acre-view-ships-at-anchor-carmel_acre_1817-1818.jpg",
-       "title": "עכו ומפרץ חיפה, 1817–1818",
+       "title": "מפרץ חיפה ועכו: הספינות עוגנות",
        "shows": "מסגד אל-ג'זאר, חומות, מגדל ים, ספינות מפרש עוגנות, הכרמל מעבר למפרץ, פרשים ודקלים",
        "date": "1817–1818 (פורסם 1819)",
        "place": "עכו",
@@ -753,13 +1478,14 @@ window.RESEARCH = {
        "url": "https://archive.org/details/gri_33125008675338",
        "use": "הרפרנס המדויק ביותר לעכו קרוב ל-1808: קו רקיע, ספינות בעגינה, הכרמל",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D05",
        "label": "D5",
        "src": "research/station-02/d-sea-and-arrival/05_acre-sea-ramparts-and-bay_acre_1818.jpg",
-       "title": "חומות עכו מול המפרץ, 1818",
+       "title": "עכו: החומות מול המפרץ",
        "shows": "חומות ומגדלים של עכו, המפרץ, אוהלים וגמלים על החוף, הרי הגליל ברקע",
        "date": "1818",
        "place": "עכו",
@@ -767,13 +1493,14 @@ window.RESEARCH = {
        "url": "https://archive.org/details/gri_33125008675338",
        "use": "חומות האבן, המרקם, החוף והרי הגליל מאחור",
        "caveat": "",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D06",
        "label": "D6",
        "src": "research/station-02/d-sea-and-arrival/06_acre-from-the-bay-loaded-boats_acre_1839.jpg",
-       "title": "עכו מהמפרץ – סירות עמוסות",
+       "title": "עכו: סירות עמוסות יורדות לחוף",
        "shows": "סירות משא קטנות עמוסות מטען וחבילות בחזית, עכו עם מסגד אל-ג'זאר ברקע, ספינה גדולה עוגנת",
        "date": "1839 (ליתוגרפיה 1843)",
        "place": "עכו",
@@ -781,13 +1508,14 @@ window.RESEARCH = {
        "url": "https://www.loc.gov/pictures/item/2002717511/",
        "use": "רגע ההעברה מהספינה לחוף בסירות קטנות; צבעוניות",
        "caveat": "30 שנה אחרי 1808, אחרי הפצצות 1832 ו-1840 (חלק מהחומות שונה). הסירות והמסגד מתאימים",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D07",
        "label": "D7",
        "src": "research/station-02/d-sea-and-arrival/07_acre-walls-next-the-sea_acre_c1836.jpg",
-       "title": "חומות עכו לצד הים",
+       "title": "עכו: חומות הים",
        "shows": "חומת הים של עכו, גלים נשברים על סלעים, מגדלים, אנשים בלבוש מקומי",
        "date": "c.1836",
        "place": "עכו",
@@ -795,13 +1523,14 @@ window.RESEARCH = {
        "url": "http://eng.travelogues.gr/item.php?view=39416",
        "use": "חומת הים מקרוב; ים לא שקט בכניסה לעכו",
        "caveat": "רזולוציה נמוכה (800px); חריטה שחור-לבן",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D08",
        "label": "D8",
        "src": "research/station-02/d-sea-and-arrival/08_acre-jazzar-mosque-rooftops-carmel_acre_c1836.jpg",
-       "title": "מסגד אל-ג'זאר וגגות עכו",
+       "title": "עכו: מסגד אל-ג׳זאר מעל הגגות",
        "shows": "מבט מלמעלה על מסגד אל-ג'זאר, כיפות, חאנים, צריחים, המפרץ והכרמל",
        "date": "c.1836",
        "place": "עכו",
@@ -809,13 +1538,14 @@ window.RESEARCH = {
        "url": "http://eng.travelogues.gr/item.php?view=39379",
        "use": "מרקם העיר עכו מבפנים – אם יש שוט בתוך העיר",
        "caveat": "רזולוציה נמוכה (800px)",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D09",
        "label": "D9",
        "src": "research/station-02/d-sea-and-arrival/09_landing-place-small-boats-levant-harbour_rhodes_c1836.jpg",
-       "title": "מקום עגינה לסירות קטנות – רודוס",
+       "title": "רודוס בדרך: מעגן לסירות קטנות",
        "shows": "נמל לבנטיני קטן: סירות חתירה עם נוסעים מגיעות לרציף אבן, סבלים, לבוש עות'מאני",
        "date": "c.1836",
        "place": "רודוס (אנלוגיה)",
@@ -823,13 +1553,14 @@ window.RESEARCH = {
        "url": "http://eng.travelogues.gr/item.php?view=39444",
        "use": "איך נראית הורדת נוסעים בסירות לרציף בנמל עות'מאני; גם תחנת ביניים אפשרית במסלול",
        "caveat": "זו רודוס, לא עכו – רק לאופי הנחיתה, לא לאדריכלות",
-       "pinned": false
+       "pinned": false,
+       "leg": "מפליגים מקושטא לעכו"
       },
       {
        "id": "S2-D10",
        "label": "D10",
        "src": "research/station-02/d-sea-and-arrival/10_approach-to-haifa-under-carmel_haifa_c1836.jpg",
-       "title": "הדרך לחיפה, מפרץ עכו",
+       "title": "חיפה: הדרך מתחת לכרמל",
        "shows": "חוף חולי עם פרשים, מצודת הבורג' על מדרון הכרמל, חיפה הקטנה המוקפת חומה בצד ימין",
        "date": "c.1836",
        "place": "חיפה",
@@ -837,13 +1568,14 @@ window.RESEARCH = {
        "url": "http://eng.travelogues.gr/item.php?view=39447",
        "use": "אם הנחיתה בחיפה (לפי מקור 3): גודל העיירה, הכרמל, החוף",
        "caveat": "רזולוציה נמוכה (800px)",
-       "pinned": false
+       "pinned": false,
+       "leg": "עכו ומפרץ חיפה: מגיעים לארץ"
       },
       {
        "id": "S2-D11",
        "label": "D11",
        "src": "research/station-02/d-sea-and-arrival/11_tiberias-and-sea-of-galilee-from-the-hills_tiberias_1839.jpg",
-       "title": "טבריה והכנרת מההרים",
+       "title": "מגיעים לטבריה: העיר והכנרת",
        "shows": "מבט מהגבעות אל טבריה המוקפת חומה, הכנרת, החרמון המושלג, נוסעים יושבים על סלע",
        "date": "1839 (ליתוגרפיה 1842)",
        "place": "טבריה",
@@ -851,13 +1583,14 @@ window.RESEARCH = {
        "url": "https://www.loc.gov/pictures/item/2002717486/",
        "use": "רגע ההגעה לטבריה מהדרך היורדת מההרים; נוף הגליל",
        "caveat": "1839 – אחרי רעידת האדמה של 1837; החומות ב-1808 היו שלמות יותר",
-       "pinned": false
+       "pinned": false,
+       "leg": "טבריה, ומשם לצפת"
       },
       {
        "id": "S2-D12",
        "label": "D12",
        "src": "research/station-02/d-sea-and-arrival/12_tiberias-from-the-walls-safed-in-distance_tiberias_1839.jpg",
-       "title": "טבריה מהחומות, צפת במרחק",
+       "title": "מטבריה רואים את צפת",
        "shows": "טבריה על שפת הכנרת, צריח וכיפה, המצודה על הגבעה, ההרים בצפון שבהם צפת רחוקה",
        "date": "1839 (ליתוגרפיה 1842)",
        "place": "טבריה",
@@ -865,7 +1598,8 @@ window.RESEARCH = {
        "url": "https://www.loc.gov/pictures/item/2002717485/",
        "use": "השהות בטבריה והמבט צפונה אל הר צפת – רק מרחוק",
        "caveat": "1839, אחרי רעידת האדמה של 1837; צפת עצמה כמעט לא נראית",
-       "pinned": false
+       "pinned": false,
+       "leg": "טבריה, ומשם לצפת"
       }
      ]
     },
@@ -1605,6 +2339,197 @@ window.RESEARCH = {
        "use": "פנים רכות ועייפות לנתן הזקן, לרגעים שקטים",
        "caveat": "כובע המגבעת מאוחר מ-1864",
        "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "I",
+     "key": "i-litvak-men-dress-1790-1830",
+     "label": "לבוש גברים ונערים בליטא, 1790–1830",
+     "cards": [
+      "assets/characters/shmuel/",
+      "assets/characters/natan-17/",
+      "assets/characters/natan-46/",
+      "assets/characters/natan-73/"
+     ],
+     "topic": "תחנה 2 · I: לבוש של גברים ונערים יהודים בליטא, 1790–1830",
+     "summary": "הדיוקנאות מהתקופה חוזרים על אותה תמונה: בבית כיפה שחורה עגולה ונמוכה שמכסה את כל קודקוד הראש, ובחוץ כובע פרווה גבוה בצורת גליל, בלי שוליים רחבים. מתחת ללבוש העליון יש קפוטה (ז'ופן) ארוכה עד הקרסול, מכופתרת צפוף מקדימה, בלי דשים, עם אבנט בד רחב שמלופף כמה פעמים סביב המותניים. בקור לובשים מעליה מעיל ארוך מבטן פרווה עם צווארון פרווה רחב. החולצה לבנה מפשתן, בלי צווארון קשיח ובלי עניבה, ולפעמים קשורה בצעיף צוואר רך. לנער בן 17 לא מצאנו דימוי מהתקופה. הילדים אצל נורבלן (1817, בתיקייה B) לבושים כמו המבוגרים בקטן, ולכן ההבדלים בין נער לאב הם בעיקר זקן, טלית ואיכות הבד. הראיות לכיפה, לכובע הפרווה, לקפוטה ולאבנט חזקות. הן לא באות משקלוב עצמה, אלא מפולין, מפוזנא ומהאימפריה הרוסית, ואין בגד מקורי ששרד מליטא של אותה תקופה.",
+     "notes": {
+      "men_he": "שמואל, בן 50, תלמיד חכם אמיד, שקלוב 1808. בבית: כיפה שחורה מקטיפה או ממשי, עגולה ונמוכה, שמכסה את כל הקודקוד (תמונות 04, 07 ו-10). זקן מלא ולא גזוז, אפור בחלקו, ושיער הצדעיים ארוך ונופל על האוזניים בלי סלסול. חולצה לבנה מפשתן, פתוחה בצוואר או קשורה בשרוך. מעליה ז'ופן ארוך עד הקרסול, כהה (שחור, חום כהה או כחול כהה), מכופתר צפוף בכפתורים קטנים מהצוואר עד המותניים, עם צווארון נמוך עומד או בלי צווארון בכלל, ובלי דשים (תמונות 03 ו-06). אבנט רחב מבד, משי בשבת וצמר ביום חול, מלופף כמה פעמים וקשור בצד. בחוץ: כובע פרווה גבוה וגלילי מפרווה כהה (תמונות 01, 02 ו-03), ובחורף מעיל ארוך מבטן פרווה עם צווארון פרווה רחב (תמונות 01, 02 ו-04). ביום חול הבד צמר ופשוט יותר. בשבת: קפוטה ממשי שחור מבריק, אבנט משי, והפרווה הטובה ביותר. נעליים נמוכות מעור עם גרביים לבנים, ובחוץ מגפיים.",
+      "boys_he": "נתן, בן 17, שקלוב 1808. אותו לבוש כמו של אביו, בפחות פאר: כיפה שחורה עגולה ונמוכה, ז'ופן כהה ארוך מצמר עם אבנט, וחולצת פשתן לבנה. בחוץ כובע פרווה נמוך ופשוט יותר משל אביו, או כובע בד עם שוליים מפרווה. זקן ראשון, דליל וקצר, ושיער צדעיים ארוך כמו של המבוגרים. אם הוא רווק, הוא מתפלל בלי טלית, כמנהג אשכנז. אם הוא כבר נשוי (נפוץ בגיל הזה בבתים אמידים), הוא מתלבש כמעט כמו גבר בוגר. אין הבדל בצורת הבגד בין 'בחור ישיבה' למבוגר. ההבדל הוא באיכות הבד ובאורך הזקן. הביטחון בהנחיה הזו נמוך יותר מבהנחיה לשמואל, כי אין דימוי של נער מליטא מהתקופה. הבסיס הוא הילדים של נורבלן (תיקייה B, תמונה 02) והילד בלוח 09."
+     },
+     "avoid": [
+      "שטריימל רחב ושטוח וספודיק (לבוש חסידי ופולני, לא ליטאי)",
+      "כובע לבד שחור עם שוליים רחבים (מאוחר יותר במאה ה-19)",
+      "חולצה עם צווארון מכופתר ועניבה, או חליפה מערבית",
+      "פאות מסולסלות ארוכות בסגנון חסידי של היום",
+      "כיפה קטנה ושטוחה או כיפה סרוגה",
+      "גארטל דק משרוך שחור (חסידי ומודרני). האבנט אז היה רחב ומבד",
+      "קפוטה עם פסים בסגנון ירושלים",
+      "דיוקנאות הגאון מווילנא ודיוקן 'רבי חיים מוולוז'ין' כמקור ישיר (מאוחרים ודמיוניים)"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Jewish Encyclopedia (1906), ערך Costume: מקור הלבוש הפולני, הגזרות הרוסיות 1804 ו-1845 עד 1851, מס על הירמולקה (1848)",
+       "url": "https://jewishencyclopedia.com/articles/4699-costume"
+      },
+      {
+       "n": 2,
+       "title": "Robert Johnston, Travels through part of the Russian Empire (1815): תיאור יהודי אורשה ודוברובנה",
+       "url": "https://archive.org/details/travelsthroughpa00johnrich"
+      },
+      {
+       "n": 3,
+       "title": "Wikimedia Commons, קטגוריות Jewish fur headgear ו-Kolpiks",
+       "url": "https://commons.wikimedia.org/wiki/Category:Kolpiks"
+      },
+      {
+       "n": 4,
+       "title": "תיקייה B בתחנה 2 (נורבלן 1817, ג'ונסטון 1814, YIVO על הקליאפּאָווע הליטאי)",
+       "url": ""
+      }
+     ],
+     "images": [
+      {
+       "id": "S2-I01",
+       "label": "I1",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/01_rabbi-tall-fur-hat-fur-collar-coat_russian-empire_c1840.jpg",
+       "title": "דיוקן רב, צייר רוסי, בערך 1840",
+       "shows": "כובע פרווה חום גבוה בצורת גליל, זקן לבן מלא, ושיער צדעיים ארוך ונופל. מעיל כהה עם צווארון פרווה רחב ובהיר.",
+       "date": "בערך 1840",
+       "place": "האימפריה הרוסית (לא ידוע במדויק)",
+       "credit": "צייר לא ידוע, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Portrait_eines_Rabbi,_russischer_Maler_um_1840.jpg",
+       "use": "כובע הפרווה של שמואל בחוץ, וצווארון הפרווה של מעיל החורף",
+       "caveat": "צויר כ-30 שנה אחרי 1808, והמקום המדויק לא ידוע",
+       "pinned": true
+      },
+      {
+       "id": "S2-I02",
+       "label": "I2",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/02_rabbi-hirschel-levin-fur-hat-fur-lined-coat_berlin_c1790s.jpg",
+       "title": "הרב צבי הירש לוין, תחריט מתקופת חייו",
+       "shows": "כובע פרווה גלילי, זקן מלא, ומעיל משי מפוספס מבטן פרווה עם צווארון פרווה.",
+       "date": "שנות ה-90 של המאה ה-18 (הוא נפטר ב-1800)",
+       "place": "ברלין (הרב נולד בפולין)",
+       "credit": "תחריט מאת אברמסון, CC BY 3.0, Wikimedia Commons (אוסף שוודרון)",
+       "url": "https://commons.wikimedia.org/wiki/File:Hirschel_Levin_-_Schwadron_cropped.jpg",
+       "use": "הדיוקן הקרוב ביותר לשנת 1808 של רב אשכנזי ממוצא פולני: כובע ומעיל לשמואל",
+       "caveat": "ברלין ולא ליטא. רב ראשי עירוני, לבוש רשמי",
+       "pinned": true
+      },
+      {
+       "id": "S2-I03",
+       "label": "I3",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/03_rabbi-saul-loewenstamm-fur-hat-buttoned-zupan-sash_amsterdam_c1760-90.jpg",
+       "title": "הרב שאול לוונשטאם",
+       "shows": "כובע פרווה, ז'ופן מכופתר בהרבה כפתורים קטנים, אבנט מלופף, וטלית על הכתפיים. מחזיק ספר.",
+       "date": "בין 1755 ל-1790",
+       "place": "אמסטרדם (הרב נולד בפולין)",
+       "credit": "J. Craco, תחריט, CC0, Rijksmuseum דרך Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Portret_van_Saul_ben_Aryeh_Loeb_Loewenstamm,_RP-P-1906-3076.jpg",
+       "use": "הכפתור הצפוף של הז'ופן והאבנט אצל שמואל. רואים כאן בבירור איך נראית חזית הבגד",
+       "caveat": "מוקדם בדור אחד ממועד הסרט, ומאמסטרדם",
+       "pinned": false
+      },
+      {
+       "id": "S2-I04",
+       "label": "I4",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/04_rabbi-akiva-eger-black-skullcap-fur-collar_posen_c1830.jpg",
+       "title": "רבי עקיבא איגר, הדפס צבעוני",
+       "shows": "כיפה שחורה עגולה ונמוכה שמכסה את כל הקודקוד, שיער אפור בצדדים, זקן לבן, ומעיל שחור עם צווארון פרווה חום רחב.",
+       "date": "בערך 1830 (בחייו)",
+       "place": "פוזנא",
+       "credit": "LGLou, CC BY-SA 4.0, המוזיאון היהודי של שווייץ JMS 1144-2, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Akiva_Eger.jpg",
+       "use": "צורת הכיפה של שמואל בבית, ומעיל החורף. איגר היה גדול בתורה לא חסידי, בן התקופה של הגר\"א ותלמידיו",
+       "caveat": "פוזנא, לא ליטא. הדפס פשוט",
+       "pinned": true
+      },
+      {
+       "id": "S2-I05",
+       "label": "I5",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/05_akiva-eger-and-judges-street-dress-fur-hats_posen_c1836.jpg",
+       "title": "רבי עקיבא איגר ושני הדיינים ברחוב",
+       "shows": "שלושה תלמידי חכמים ברחוב: מעילים ארוכים וכהים עד הקרסול, כובעי פרווה, מקלות הליכה ונעליים נמוכות.",
+       "date": "בערך 1836 (איגר בן 74). ציור של יוליוס קנור, בהעתק מודפס מאוחר",
+       "place": "פוזנא",
+       "credit": "Julius Knorr, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:AkibaEgerPosen.jpg",
+       "use": "הצללית של שמואל ברחוב: אורך המעיל, הכובע והמקל",
+       "caveat": "העתק מודפס דהוי, ופרטים קטנים לא ברורים",
+       "pinned": false
+      },
+      {
+       "id": "S2-I06",
+       "label": "I6",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/06_norblin-polish-jew-fur-hat-zupan-sash-cloak_poland_c1780-1800.jpg",
+       "title": "נורבלן: יהודי פולני",
+       "shows": "גבר מבוגר בכובע פרווה גבוה, ז'ופן מכופתר, אבנט רחב מלופף כמה פעמים, ומעיל עליון רחב עם צווארון פרווה. מקל ביד.",
+       "date": "בערך 1780 עד 1800",
+       "place": "פולין",
+       "credit": "Jean-Pierre Norblin, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Jan_Piotr_Norblin._Żyd_polski.jpg",
+       "use": "כל השכבות של הלבוש בחוץ, מרישום של עד ראייה בן התקופה",
+       "caveat": "פולין ולא ליטא. רישום מהיר, בלי צבעים",
+       "pinned": true
+      },
+      {
+       "id": "S2-I07",
+       "label": "I7",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/07_norblin-jew-head-skullcap-long-side-hair_poland_c1780-1800.jpg",
+       "title": "נורבלן: ראש של יהודי",
+       "shows": "כיפה כהה שמכסה את הקודקוד עד מעל האוזניים, ושיער צדעיים ארוך ומתולתל שנופל לצד הפנים ומתחבר לזקן.",
+       "date": "בערך 1780 עד 1800",
+       "place": "פולין",
+       "credit": "Jean-Pierre Norblin, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Jan_Piotr_Norblin._Żyd._Studium_głowy.jpg",
+       "use": "הכיפה והפאות של שמואל ונתן: פאות שהן שיער ארוך ולא סלסול מעוצב",
+       "caveat": "רישום. החומר והצבע של הכיפה לא נראים",
+       "pinned": true
+      },
+      {
+       "id": "S2-I08",
+       "label": "I8",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/08_jewish-man-long-coat-wide-sash-neckcloth_poland_early19c.jpg",
+       "title": "יהודי פולני עם נשים, איור לאנציקלופדיה",
+       "shows": "גבר בקפוטה כהה ארוכה עד הקרסול, אבנט בהיר ורחב, צעיף צוואר משובץ קשור, כובע פרווה, ונעליים נמוכות עם גרביים.",
+       "date": "תחילת המאה ה-19 (העתק באנציקלופדיה ברוקהאוז-אפרון, 1906 עד 1913)",
+       "place": "פולין (כנראה ורשה)",
+       "credit": "לא ידוע, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e12_037-2.jpg",
+       "use": "איך האבנט הרחב יושב על הקפוטה, וצעיף הצוואר במקום צווארון",
+       "caveat": "מקור התמונה המקורית לא מצוין. כנראה הולנדרסקי, 1846",
+       "pinned": false
+      },
+      {
+       "id": "S2-I09",
+       "label": "I9",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/09_costume-plate-poland-russia-early19c-reconstruction_1906.jpg",
+       "title": "לוח תלבושות: פולין ורוסיה, תחילת המאה ה-19",
+       "shows": "משמאל גבר פולני בקפוטה ואבנט, באמצע ילד בכובע קטן ומעיל ארוך עם אבנט (27), ומימין גבר מרוסיה בכיפה, מעיל ארוך כפול כפתורים ואבנט, עם כובע ביד (28).",
+       "date": "שחזור משנת 1906, על פי מקורות מתחילת המאה ה-19",
+       "place": "פולין ורוסיה",
+       "credit": "Jewish Encyclopedia, 1906, כרך 4, לוח מול עמוד 298, נחלת הכלל",
+       "url": "https://jewishencyclopedia.com/articles/4699-costume",
+       "use": "הילד (27) כהשוואה לנתן, והמעיל עם האבנט אצל 'רוסיה' (28)",
+       "caveat": "שחזור של מאייר ולא עדות ראייה. רזולוציה נמוכה",
+       "pinned": false
+      },
+      {
+       "id": "S2-I10",
+       "label": "I10",
+       "src": "research/station-02/i-litvak-men-dress-1790-1830/10_later-comparison-shmuel-strashun-skullcap-silk-kapote_vilna_c1860s.jpg",
+       "title": "להשוואה מאוחרת: רבי שמואל שטראשון (הרש\"ש), וילנה",
+       "shows": "תלמיד חכם וילנאי בכיפה שחורה עגולה, זקן לבן, קפוטה שחורה מבריקה (משי) עם צעיף צוואר שחור, ליד שולחן עם ספר ונוצה.",
+       "date": "שנות ה-60 של המאה ה-19 (צילום)",
+       "place": "וילנה",
+       "credit": "צלם לא ידוע, פרסם צבי הרכבי, נחלת הכלל, Wikimedia Commons",
+       "url": "https://commons.wikimedia.org/wiki/File:RABBY_SMUEL_SHTRASHON.jpg",
+       "use": "הכיפה והקפוטה של תלמיד חכם ליטאי. שטראשון נולד ב-1794 וגדל בעולם של שמואל",
+       "caveat": "מאוחר ב-50 שנה. אחרי גזרת הלבוש של 1851, ולכן הקפוטה קצרה וצרה יותר מאשר ב-1808",
+       "pinned": false
       }
      ]
     }

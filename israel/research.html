@@ -72,7 +72,7 @@ details ul{margin:4px 0 8px}
 (function () {
   var KEY = 'story-of-israel:refs';
   var R = window.RESEARCH || { stations: [] }, SHARED = window.RESEARCH_REFS || [];
-  var STATION_TITLES = { 2: 'תחנה 2 · נתן: מהגולה עד החורבה', 5: 'תחנה 5 · ההכרזה והרובע', 7: 'תחנה 7 · ששת הימים', 8: 'תחנה 8 · בונים מחדש', 9: 'היום · סבא אליהו' };
+  var STATION_TITLES = { 1: 'תחנה 1 · ירושלים לאורך הדורות', 2: 'תחנה 2 · נתן: מהגולה עד החורבה', 5: 'תחנה 5 · ההכרזה והרובע', 7: 'תחנה 7 · ששת הימים', 8: 'תחנה 8 · בונים מחדש', 9: 'היום · סבא אליהו' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function load() { try { var v = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(v)) return v; } catch (e) {} return null; }
   var local = load(), sel = new Set(local || SHARED);

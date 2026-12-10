@@ -207,6 +207,8 @@ a.ts:hover{color:#000}
 .flag.pending{color:var(--faint);border:1px dashed var(--faint)}
 .role{margin:0;font-size:14.5px;font-weight:600}
 .tell{margin:0;font-size:15px}
+.scriptlink{margin:8px 0 0;font-size:13px}.scriptlink a{color:#1F6F6B;text-decoration:none;border-bottom:1px solid rgba(31,111,107,.35)}.scriptlink a:hover{border-bottom-color:#1F6F6B}
+tr.shot-hl td{animation:shothl 2.4s ease}@keyframes shothl{0%,50%{background:#FFF4D6}100%{background:transparent}}
 .tell.clamp{-webkit-line-clamp:2}
 .tell-more{align-self:flex-start;padding:0;border:0;background:none;font-size:12px;text-decoration:underline;cursor:pointer}
 .path{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--edge-soft);font-family:var(--f-mono);font-size:11px;color:var(--faint);word-break:break-all;direction:ltr;text-align:left}
@@ -222,7 +224,14 @@ a.ts:hover{color:#000}
 .carousel-dots .dot.active{background:#000}
 .llb{position:fixed;inset:0;z-index:9999;background:rgba(8,9,12,.92);display:flex;align-items:center;justify-content:center;cursor:zoom-out}
 .llb img{max-width:96vw;max-height:94vh;object-fit:contain}
-.llb button{position:absolute;top:12px;left:14px;background:none;border:0;color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.llb .llb-close{position:absolute;top:12px;left:14px;background:none;border:0;color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.llb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.llb-nav:hover{background:rgba(255,255,255,.3)}
+.llb-nav svg{width:26px;height:26px}
+.llb-prev{right:18px}
+.llb-next{left:18px}
+.llb-count{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,.75);font-size:14px;direction:ltr}
+.llb.single .llb-nav,.llb.single .llb-count{display:none}
 
 /* ל-Plex Mono יש רווח רחב שנועד לאנגלית, ובעברית הוא נפתח יותר מדי. */
 .eyebrow,.count,.prog,.tile .stat,.round span,.tag,.flag,.noimg{word-spacing:-.32em}
@@ -262,6 +271,7 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 .refbody figure a{display:block;aspect-ratio:4/3;background:var(--plate)}.refbody figure img{width:100%;height:100%;object-fit:cover;display:block}
 .refbody figcaption{padding:8px 10px 10px;font-size:12.5px;line-height:1.5}.refbody figcaption b{font-size:13.5px}
 .refbody .rmeta{color:var(--faint);font-size:11.5px}.refbody .rcav{color:#9a5a00;font-size:12px}
+.refbody .rleg{margin:22px 0 10px;font-size:15px;font-weight:700;padding-bottom:6px;border-bottom:1px solid var(--edge-soft)}.refbody .rleg:first-child{margin-top:2px}
 .refbody .rempty{color:var(--faint);margin:0}
 .refbody .rlink{display:inline-block;margin-top:14px;font-size:13px;color:var(--ink)}
 .crow{padding:16px 0 20px}.cgroup{font-size:19px;margin-bottom:10px}
@@ -368,14 +378,15 @@ const PROJECT = {
       { id: 'cast', title: 'דמויות', wide: false, intro: 'הדמויות שצריך לבנות לסטוריבורד. כל גיל שמופיע על המסך הוא כרטיס נפרד, כי כל אחד צריך תמונה נעולה משלו.', cards: [
         { group: 'סבא אליהו', name: 'אליהו · 7', flag: 'לבנות', pending: false, images: ['assets/characters/eliyahu-7/eliyahu-7-sheet.jpg', 'assets/characters/eliyahu-7/eliyahu-7-closeup-4k.jpg'], role: 'תחנה 5 · הרובע, 1948', text: 'ילד שמביט אחורה אל החורבה החרבה כשהמשפחה עוזבת את הרובע. כאן המשפחה חוזרת לסיפור.', path: 'assets/characters/eliyahu-7/' },
         { group: 'סבא אליהו', name: 'אליהו · 20–26', flag: 'לבנות', pending: false, images: ['assets/characters/eliyahu-20/eliyahu-26-128-closeup-4k.jpg', 'assets/characters/eliyahu-20/eliyahu-26-145-anchor-battledress-belt-4k-b.jpg'], role: 'תחנות 6–7 · 1961–1967', text: 'חייל צנחן. עוזר לזוהרה באונייה, מתחתן איתה, ונלחם בששת הימים. עומד מול החורבה ההרוסה.', path: 'assets/characters/eliyahu-20/' },
-        { group: 'סבא אליהו', name: 'סבא אליהו · 85', flag: 'נעול', pending: false, images: ['assets/characters/eliyahu-85/eliyahu-85-sheet.jpg', 'assets/characters/eliyahu-85/eliyahu-85-closeup.jpg'], role: 'המספר. המסגרת, היום', text: 'יושב ליד המיטה של הנכד ומספר. בסוף מתגלה שהוא הילד מהרובע, הצנחן ב-1967 והחתן של זוהרה.', path: 'assets/characters/eliyahu-85/' },
-        { group: 'יונתן', name: 'יונתן · 9', flag: 'נעול', pending: false, images: ['assets/characters/yonatan-9/yonatan-sheet.jpg', 'assets/characters/yonatan-9/yonatan-portrait.jpg'], role: 'הנכד. המסגרת והסיום', text: 'שואל את השאלות שמניעות את הסיפור. בסוף מבין שכל האנשים בסיפור הם המשפחה שלו.', path: 'assets/characters/yonatan-9/' },
+        { group: 'סבא אליהו', name: 'סבא אליהו · 85', flag: 'נעול', pending: false, images: ['assets/characters/eliyahu-85/eliyahu-85-sheet.jpg', 'assets/characters/eliyahu-85/eliyahu-85-closeup.jpg'], role: 'המספר. המסגרת, היום', text: 'יושב ליד המיטה של הנכד ומספר. בסוף מתגלה שהוא הילד מהרובע, הצנחן ב-1967 והחתן של זוהרה. בתסריט: סוגר את הווילון בחדר של יונתן, נעצר כשיונתן שואל, ומתיישב על קצה המיטה. מכאן הקול שלו ממשיך מעל התמונות.', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/characters/eliyahu-85/' },
+        { group: 'יונתן', name: 'יונתן · 9', flag: 'נעול', pending: false, images: ['assets/characters/yonatan-9/yonatan-sheet.jpg', 'assets/characters/yonatan-9/yonatan-portrait.jpg'], role: 'הנכד. המסגרת והסיום', text: 'שואל את השאלות שמניעות את הסיפור. בסוף מבין שכל האנשים בסיפור הם המשפחה שלו. בתסריט: במיטה, בפיג׳מה. שואל "סבא, תמיד גרנו בירושלים?", ואחרי הגלות "איך אנחנו גרים פה היום?"', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/characters/yonatan-9/' },
         { group: 'נתן', name: 'נתן · 17', flag: 'לבנות', pending: false, images: ['assets/characters/natan-17/natan-17-option-A-weekday.jpg', 'assets/characters/natan-17/natan-17-option-B-shabbat.jpg', 'assets/characters/natan-17/natan-17-closeup-4k.jpg', 'assets/characters/natan-17/natan-17-sheet.jpg'], role: 'תחנה 2 · שקלוב, 1808', text: 'נער ממשפחה מבוססת, הבן של תלמיד הגר״א. עוזב חיים טובים ויוצא לדרך. לבוש חדש לפי דיוקנאות 1790–1830: אפשרות A חול, אפשרות B שבת.', path: 'assets/characters/natan-17/' },
         { group: 'נתן', name: 'נתן · 46', flag: 'לבנות', pending: false, images: ['assets/characters/natan-46/natan-46-closeup.jpg', 'assets/characters/natan-46/natan-46-sheet.jpg'], role: 'תחנה 2 · רעידת האדמה, 1837', text: 'אותו נתן, אבא למשפחה בצפת. אחרי הרעידה עולה עם הניצולים לירושלים.', path: 'assets/characters/natan-46/' },
         { group: 'נתן', name: 'נתן · 73', flag: 'לבנות', pending: false, images: ['assets/characters/natan-73/natan-73-closeup-4k.jpg', 'assets/characters/natan-73/natan-73-sheet.jpg'], role: 'תחנה 2 · החורבה, 1864', text: 'אותו נתן, זקן. נכנס לבית הכנסת החורבה שנבנה מחדש. התמונה מקבילה לאליהו מול החורבה החרבה.', path: 'assets/characters/natan-73/' },
         { group: 'שיינדל', name: 'שיינדל · 18', flag: 'לבנות', pending: false, images: ['assets/characters/sheindel-18/sheindel-18-closeup-4k.jpg', 'assets/characters/sheindel-18/sheindel-18-sheet.jpg'], role: 'תחנה 2 · צפת, כ-1812', text: 'אשתו של נתן. כלה צעירה בצפת.', path: 'assets/characters/sheindel-18/' },
         { group: 'שיינדל', name: 'שיינדל · 42', flag: 'לבנות', pending: false, images: ['assets/characters/sheindel-42/sheindel-42-closeup-4k.jpg', 'assets/characters/sheindel-42/sheindel-42-sheet.jpg'], role: 'תחנה 2 · רעידת האדמה, 1837', text: 'אם המשפחה בצפת ברעידת האדמה.', path: 'assets/characters/sheindel-42/' },
         { group: 'שיינדל', name: 'שיינדל · מבוגרת', flag: 'לבנות', pending: false, images: ['assets/characters/sheindel/sheindel-closeup-4k.jpg', 'assets/characters/sheindel/sheindel-sheet.jpg'], role: 'בסיס הדמות · מתמונת המשפחה', text: 'שיינדל בזקנתה, מהצילום של משפחת השמש. ממנה נבנו הגילאים הצעירים.', path: 'assets/characters/sheindel/' },
+        { group: 'שיינדל', name: 'ההורים של שיינדל', flag: 'לא עכשיו', pending: true, images: [], role: 'תחנה 2 · צפת', text: 'כרגע לא צריך להכין.' },
         { group: 'שמואל', name: 'שמואל', flag: 'אזכור', pending: false, images: ['assets/characters/shmuel/shmuel-option-A-weekday.jpg', 'assets/characters/shmuel/shmuel-option-B-shabbat.jpg', 'assets/characters/shmuel/shmuel-option-C-outdoors.jpg'], role: 'תחנה 2 · שקלוב', text: 'אבא של נתן, תלמיד הגר״א. כנראה רק אזכור, או אבא ברקע של סצנת העזיבה, בלי פנים קבועות. לבוש חדש לפי דיוקנאות 1790–1830: אפשרות A חול, B שבת, C בחוץ.', path: 'assets/characters/shmuel/' },
         { group: 'זוהרה', name: 'זוהרה · 18–24', flag: 'לבנות', pending: false, images: ['assets/characters/zohara-18/zohara-18-anchor-4k.jpg', 'assets/characters/zohara-18/zohara-18-closeup-4k.jpg'], role: 'תחנות 6–7 · 1961–1967', text: 'צעירה שהגיעה באונייה ממרוקו. מתאהבת באליהו, מתחתנת איתו ב-1964, ומחכה בבית ב-1967. סבתא של יונתן.', path: 'assets/characters/zohara-18/' },
         { group: 'יואב', name: 'יואב · 51', flag: 'לבנות', pending: false, images: ['assets/characters/yoav-51/yoav-51-sheet.jpg', 'assets/characters/yoav-51/yoav-51-4k-234.jpg'], role: 'התמונה האחרונה · היום', text: 'הבן של אליהו וזוהרה, אבא של יונתן. נכנס עם יונתן לבית הכנסת ביום שישי.', path: 'assets/characters/yoav-51/' },
@@ -385,10 +396,10 @@ const PROJECT = {
         { name: 'הסידור המשפחתי', flag: 'לבדיקה', pending: false, images: ['assets/props/siddur/siddur-closed-4k.jpg', 'assets/props/siddur/siddur-sheet-4k.jpg'], role: 'תחנות 2, 5, 7 והחדר האחרון', text: 'כריכת עור כהה ואבזם נחושת. בעמוד הראשון כל דור כותב את שמו. מקשר בין נתן לאליהו, ובסוף יונתן כותב בו את שמו.', path: 'assets/props/siddur/' },
       ]},
       { id: 'locations', title: 'לוקיישנים', wide: true, byScene: true, unit: 'לוקיישנים', intro: 'מחולק לפי סצנות. כל סצנה מחזיקה כמה לוקיישנים, ונוסיף עוד כשהתסריט יתפתח.', cards: [
-        { group: '0 · החדר (מסגרת)', name: 'החדר של יונתן', flag: 'לבנות', pending: true, images: [], text: 'ירושלים, היום, לילה. סבא ליד המיטה. חוזרים אליו בין התחנות.', path: 'assets/locations/00-frame/bedroom/' },
-        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים בבית ראשון ושני', flag: 'לבנות', pending: true, images: [], text: 'פתיח ויזואלי: העיר והמקדש.', path: 'assets/locations/01-jerusalem-ages/temple-periods/' },
-        { group: '1 · ירושלים לאורך הדורות', name: 'החורבן והפיזור', flag: 'לבנות', pending: true, images: [], text: 'העיר נחרבת והעם מתפזר.', path: 'assets/locations/01-jerusalem-ages/destruction/' },
-        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים תחת שליטים מתחלפים', flag: 'לבנות', pending: true, images: [], text: 'שליטים ודגלים מתחלפים עד המאה ה-19. יהודים ממשיכים לחיות בארץ.', path: 'assets/locations/01-jerusalem-ages/rulers/' },
+        { group: '0 · החדר (מסגרת)', name: 'החדר של יונתן', flag: 'לבנות', pending: true, images: [], text: 'חדר של ילד בן 9 בירושלים של היום, לילה, קצת מבולגן: מחשב על השולחן, פוסטרים, סקייטבורד בפינה, בגדים על הכיסא. על המדף סידור ותנ״ך לילדים, וכיפה סרוגה על השולחן. מהחלון רואים את אורות ירושלים, עד שסבא סוגר את הווילון. בית ממוצע מחוץ לרובע. חוזרים אליו בין התחנות.', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/locations/00-frame/bedroom/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים בבית ראשון ושני', flag: 'לבנות', pending: true, images: [], text: 'ירושלים בימי בית שני, לפי המודל של מוזיאון ישראל: בית המקדש לבן וזהב באמצע הר הבית, החומות, והעיר העליונה עם ארמון הורדוס. בתוך הפרק: שער החומה עם עולי הרגל, רחוב שוק במדרגות, מקווה חצוב בסלע למרגלות המדרגות הדרומיות, הפינה הגבוהה של הר הבית בשקיעה, ובית אבן קטן עם נרות שבת. בתסריט אין כרגע בית ראשון.', script: '1.1–1.5', shots: ['1.1', '1.2', '1.3', '1.4', '1.5'], path: 'assets/locations/01-jerusalem-ages/temple-periods/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'החורבן והפיזור', flag: 'לבנות', pending: true, images: [], text: 'לילה, 70 לספירה. חיילים רומאים בתוך העיר ובית המקדש עולה באש, בלי אלימות גרפית: אש, עשן וצלליות. אחר כך יהודים יוצאים דרך שער החומה, חלקם בשלשלאות, וילד מסתכל אחורה על העשן שעולה מהעיר.', script: '1.6–1.7', shots: ['1.6', '1.7'], path: 'assets/locations/01-jerusalem-ages/destruction/' },
+        { group: '1 · ירושלים לאורך הדורות', name: 'ירושלים תחת שליטים מתחלפים', flag: 'לבנות', pending: true, images: [], text: 'שליטים ודגלים מתחלפים עד המאה ה-19. יהודים ממשיכים לחיות בארץ. <b>לא מופיע בתסריט הנוכחי (טיוטה 2):</b> הפרק עובר מהגלות ישר לחדר.', path: 'assets/locations/01-jerusalem-ages/rulers/' },
         { group: '2 · נתן: מהגולה עד החורבה', name: 'שקלוב: הבית', flag: 'לבנות', pending: true, images: [], text: '1808. בית מבוסס של משפחה ליטאית, חדר לימוד וספרים.', path: 'assets/locations/02-natan/shklov-home/' },
         { group: '2 · נתן: מהגולה עד החורבה', name: 'שקלוב: העיירה', flag: 'לבנות', pending: true, images: [], text: '1808. עיירת מסחר על הדנייפר: השוק, הרחוב, בית הכנסת מעץ.', path: 'assets/locations/02-natan/shklov-town/' },
         { group: '2 · נתן: מהגולה עד החורבה', name: 'הדרך ביבשה', flag: 'לבנות', pending: true, images: [], text: '1808–1809. עגלות, דרכי בוץ, פונדק, נמל אודסה או קושטא.', path: 'assets/locations/02-natan/overland/' },
@@ -843,7 +854,7 @@ const PROJECT = {
     if (imgs.length < 2) return picture(imgs[0], c.name, cls);
     return '<div class="' + cls + ' carousel-viewport" data-carousel>' + imgs.map(function (src, i) {
       return '<a class="cslide' + (i ? '' : ' active') + '" href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(c.name) + '"></a>';
-    }).join('') + '<button type="button" class="carousel-nav carousel-prev" aria-label="התמונה הקודמת">›</button><button type="button" class="carousel-nav carousel-next" aria-label="התמונה הבאה">‹</button>' +
+    }).join('') + '<button type="button" class="carousel-nav carousel-prev" aria-label="התמונה הקודמת"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button><button type="button" class="carousel-nav carousel-next" aria-label="התמונה הבאה"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>' +
       '<div class="carousel-dots">' + imgs.map(function (_, i) { return '<button type="button" class="dot' + (i ? '' : ' active') + '" aria-label="תמונה ' + (i + 1) + '"></button>'; }).join('') + '</div></div>';
   }
   var REF_BASE = '', REF_KEY = 'story-of-israel:refs';
@@ -867,10 +878,15 @@ const PROJECT = {
     var b = e.target.closest('.refbtn-card');
     if (b) {
       e.preventDefault();
-      var r = cardRefs(b.dataset.card);
+      var r = cardRefs(b.dataset.card), legN = 0;
       refModal.querySelector('h3').textContent = 'רפרנסים · ' + b.dataset.name;
-      refModal.querySelector('.refbody').innerHTML = (r.n ? r.parts.map(function (x) {
-        return '<div class="rgrid">' + x.ims.map(function (im) {
+      refModal.querySelector('.refbody').innerHTML = (r.n ? r.parts.reduce(function (out, x) {
+        if (!x.p.legs) return out.concat([x]);
+        return out.concat(x.p.legs.map(function (lg) { return { leg: lg, ims: x.ims.filter(function (im) { return im.leg === lg; }) }; }).filter(function (g) { return g.ims.length; }),
+          x.ims.some(function (im) { return x.p.legs.indexOf(im.leg) < 0; }) ? [{ ims: x.ims.filter(function (im) { return x.p.legs.indexOf(im.leg) < 0; }) }] : []);
+      }, []).map(function (x) {
+        var num = x.leg && !/^המפה/.test(x.leg) ? (legN = (legN || 0) + 1) + ' · ' : '';
+        return (x.leg ? '<h4 class="rleg">' + num + esc(x.leg) + '</h4>' : '') + '<div class="rgrid">' + x.ims.map(function (im) {
           var src = REF_BASE + im.src;
           return '<figure><a href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(im.title) + '"></a><figcaption><b>' + esc(im.title) + '</b><div>' + esc(im.shows) + '</div>' +
             '<div class="rmeta">' + esc(im.place) + ' · ' + esc(im.date) + '</div>' + (im.caveat ? '<div class="rcav">⚠️ ' + esc(im.caveat) + '</div>' : '') + '</figcaption></figure>';
@@ -900,6 +916,7 @@ const PROJECT = {
           return '<article class="card" data-ckey="' + esc(s.id + ':' + (c.path || c.name)) + '" data-clabel="' + esc(c.name) + '">' + cardFrame(c, s.wide) + refButton(c) + '<div class="plate"><div class="namerow"><h3>' + esc(c.name) + '</h3>' +
             (c.flag ? '<span class="flag' + (c.pending ? ' pending' : '') + '">' + esc(c.flag) + '</span>' : '') + '</div>' +
             (c.role ? '<p class="role">' + esc(c.role) + '</p>' : '') + (c.text ? '<p class="tell">' + c.text + '</p>' : '') +
+            (c.shots ? '<p class="scriptlink"><a href="#seehear" data-shots="' + esc(c.shots.join(',')) + '">בתסריט: שוטים <bdi dir="ltr">' + esc(c.script) + '</bdi></a></p>' : '') +
             (c.path ? '<p class="path">' + esc(c.path) + '</p>' : '') + '</div></article>';
         }) + '</section>';
     }).join('');
@@ -921,13 +938,55 @@ const PROJECT = {
 
   /* ---------- תמונה במסך מלא ---------- */
   var box = document.createElement('div'); box.className = 'llb'; box.hidden = true;
-  box.innerHTML = '<img alt=""><button type="button" aria-label="סגירה">×</button>'; document.body.appendChild(box);
+  box.innerHTML = '<img alt=""><button type="button" class="llb-close" aria-label="סגירה">×</button>' +
+    '<button type="button" class="llb-nav llb-prev" aria-label="התמונה הקודמת"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>' +
+    '<button type="button" class="llb-nav llb-next" aria-label="התמונה הבאה"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><div class="llb-count"></div>';
+  document.body.appendChild(box);
+  var lbList = [], lbIdx = 0;
+  function lbShow(i) {
+    lbIdx = (i + lbList.length) % lbList.length;
+    $('img', box).src = lbList[lbIdx];
+    $('.llb-count', box).textContent = (lbIdx + 1) + ' / ' + lbList.length;
+    box.classList.toggle('single', lbList.length < 2);
+  }
+  function lbGroup(a) {
+    var el = a.closest('[data-carousel]') || a.parentElement;
+    while (el && el !== document.body && el.querySelectorAll('a[data-lb]').length < 2) el = el.parentElement;
+    var links = el ? Array.prototype.slice.call(el.querySelectorAll('a[data-lb]')) : [a];
+    if (links.indexOf(a) < 0) links = [a];
+    return links;
+  }
   function closeBox() { box.hidden = true; $('img', box).removeAttribute('src'); }
-  box.addEventListener('click', closeBox);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeBox(); });
+  box.addEventListener('click', function (e) {
+    if (e.target.closest('.llb-prev')) { e.stopPropagation(); lbShow(lbIdx - 1); return; }
+    if (e.target.closest('.llb-next')) { e.stopPropagation(); lbShow(lbIdx + 1); return; }
+    closeBox();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') { e.stopImmediatePropagation(); closeBox(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); e.stopImmediatePropagation(); lbShow(lbIdx + 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); e.stopImmediatePropagation(); lbShow(lbIdx - 1); }
+  }, true);
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[data-lb]'); if (!a) return;
-    e.preventDefault(); $('img', box).src = a.getAttribute('href'); box.hidden = false;
+    e.preventDefault();
+    var links = lbGroup(a);
+    lbList = links.map(function (l) { return l.getAttribute('href'); });
+    box.hidden = false; lbShow(links.indexOf(a));
+  });
+
+  /* ---------- קישור מכרטיס לשוטים בתסריט ---------- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-shots]'); if (!a) return;
+    e.preventDefault();
+    var ids = a.dataset.shots.split(',');
+    show('seehear');
+    var rows = ids.map(function (id) { return document.querySelector('#seehear tr[data-id="' + id + '"]'); }).filter(Boolean);
+    if (!rows.length) return;
+    rows.forEach(function (tr) { var d = tr.closest('details'); if (d && !d.open) d.open = true; });
+    rows[0].scrollIntoView({ block: 'center' });
+    rows.forEach(function (tr) { tr.classList.remove('shot-hl'); void tr.offsetWidth; tr.classList.add('shot-hl'); });
   });
 
   /* ---------- הפעלה ---------- */
