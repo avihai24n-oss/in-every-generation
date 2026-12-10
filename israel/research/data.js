@@ -1818,6 +1818,371 @@ window.RESEARCH = {
        "pinned": false
       }
      ]
+    },
+    {
+     "id": "B",
+     "key": "b-eliyahu-kippah-1948",
+     "label": "אליהו בן 7: כיפה וכובע, 1948",
+     "cards": [
+      "assets/characters/eliyahu-7/",
+      "assets/characters/eliyahu-parents/"
+     ],
+     "topic": "תחנה 5 · B: מה אליהו בן 7 חובש על הראש, 1948",
+     "summary": "ילדים וגברים ברובע היהודי בשנים 1925–1948. ההמלצה לאליהו: ביום חול כיפת בד שחורה, רכה וגדולה, שמכסה את כל קודקוד הראש. בשבת כובע שחור קטן עם שוליים עגולים, כמו של אבא בקטן. גם קסקט (כובע מצחייה מבד) מתאים, והוא נפוץ בצילומי הפינוי.",
+     "notes": {
+      "men_he": "פרושים ליטאים: כובע שחור עם שוליים רחבים, קפוטה שחורה ארוכה וזקן. גברים פחות שמרנים: פדורה או קסקט. שטריימל רק אצל חסידים, לא במשפחה של אליהו.",
+      "boys_he": "כיפת בד שחורה גדולה ביום חול, כובע שחור קטן עם שוליים בשבת, או קסקט. מעיל ארוך כהה, מכנסיים קצרים וגרביים כהות."
+     },
+     "avoid": [
+      "כיפה סרוגה: עוד לא נפוצה ב-1948, ושייכת למגזר אחר",
+      "שטריימל לאבא: זה לבוש של חסידים, והמשפחה פרושית",
+      "הכיפה הספרדית הגבוהה של הרב חזן"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Wikimedia Commons, אוסף מטסון (ספריית הקונגרס) ולשכת העיתונות הממשלתית",
+       "url": "https://commons.wikimedia.org"
+      },
+      {
+       "n": 2,
+       "title": "מוזיאון חצר היישוב הישן, קטלוג \"מיבנה לירושלים\" (צילומי יהושע מרקוביץ)",
+       "url": "https://oyc.co.il/wp-content/uploads/2025/01/מיבנה לירושלים - קטלוג.pdf"
+      },
+      {
+       "n": 3,
+       "title": "ארכיון תפארת ישראל: צילומים מהספרים (במחשב)",
+       "url": ""
+      }
+     ],
+     "images": [
+      {
+       "id": "S5-B01",
+       "label": "B1",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1940_markowitz_old-city-boys-club_stone-chiseling_COPYRIGHT.jpg",
+       "title": "מועדון הבנים בעיר העתיקה",
+       "shows": "ילדים בני 8–11 ביום חול, בכיפות בד שחורות גדולות ועגולות שמכסות את כל קודקוד הראש. מכנסיים קצרים, כתפיות וחולצות בהירות.",
+       "date": "קיץ 1940",
+       "place": "העיר העתיקה, ירושלים",
+       "credit": "יהושע מרקוביץ, מוזיאון חצר היישוב הישן. מוגן בזכויות יוצרים",
+       "url": "https://oyc.co.il/wp-content/uploads/2025/01/מיבנה לירושלים - קטלוג.pdf",
+       "use": "הראיה הכי חזקה לכיפה של אליהו ביום חול",
+       "caveat": "רפרנס פנימי בלבד. במועדון היו גם ילדים ספרדים",
+       "pinned": true
+      },
+      {
+       "id": "S5-B02",
+       "label": "B2",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1934-39_matson_sabbath-walk-western-wall_man-2-youths.jpg",
+       "title": "בדרך לכותל בשבת: אב ושני נערים",
+       "shows": "ילד בן 8 בערך בכובע שחור קטן עם שוליים עגולים, כמו של אבא בקטן. נער שני בכיפת בד שחורה גבוהה. מעיל ארוך, מכנסיים קצרים וגרביים כהות.",
+       "date": "1934–1939",
+       "place": "סמטאות העיר העתיקה",
+       "credit": "אוסף מטסון, ספריית הקונגרס. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Orthodox_Jews_on_their_usual_Sabbath_walk_to_the_Wailing_Wall_(1_man_2_youths_covering_f(aces)_with_hands)_LOC_matpc.19060.jpg",
+       "use": "הכובע של אליהו בשבת",
+       "caveat": "האב בשטריימל: חסידי, לא כמו המשפחה של אליהו",
+       "pinned": true
+      },
+      {
+       "id": "S5-B03",
+       "label": "B3",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1934-39_matson_sabbath-walk-western-wall_man-3-youths.jpg",
+       "title": "בדרך לכותל בשבת: אב ושלושה נערים",
+       "shows": "נערים בכובעים שחורים קטנים עם שוליים ובמעילים ארוכים.",
+       "date": "1934–1939",
+       "place": "סמטאות העיר העתיקה",
+       "credit": "אוסף מטסון, ספריית הקונגרס. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Orthodox_Jews_on_their_usual_Sabbath_walk_to_the_Wailing_Wall_(1_man,_3_youths,_covering_face)_LOC_matpc.19065.jpg",
+       "use": "לבוש שבת של ילדים",
+       "caveat": "האב בשטריימל",
+       "pinned": false
+      },
+      {
+       "id": "S5-B04",
+       "label": "B4",
+       "src": "research/station-05/b-eliyahu-kippah-1948/tiferet-6514_boy-hat-coat-alley.jpg",
+       "title": "ילד בכובע ומעיל בסמטה",
+       "shows": "ילד עם פאות, בכובע שחור עגול עם שוליים קצרים, מעיל כהה ארוך וצווארון לבן, בסמטה עם מדרגות אבן.",
+       "date": "שנות ה-20 עד ה-40 (משוער)",
+       "place": "העיר העתיקה, ירושלים",
+       "credit": "ארכיון תפארת ישראל, צילום מספר",
+       "url": "",
+       "use": "הכובע, המעיל והפאות של אליהו בבגדי שבת",
+       "caveat": "אין תאריך מדויק",
+       "pinned": false
+      },
+      {
+       "id": "S5-B05",
+       "label": "B5",
+       "src": "research/station-05/b-eliyahu-kippah-1948/tiferet-6516_boy-father-tallit-to-shul.jpg",
+       "title": "ילד ואב בטלית בדרך לבית הכנסת",
+       "shows": "ילד בכובע שחור עם שוליים ובמעיל כהה, עם תיק טלית ביד. האב בשטריימל ובטלית מעל המעיל.",
+       "date": "שנות ה-20 עד ה-40 (משוער)",
+       "place": "העיר העתיקה, ירושלים",
+       "credit": "ארכיון תפארת ישראל, צילום מספר",
+       "url": "",
+       "use": "בוקר שבת: ילד הולך עם אבא לבית הכנסת",
+       "caveat": "האב חסידי, בשטריימל",
+       "pinned": false
+      },
+      {
+       "id": "S5-B06",
+       "label": "B6",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1948-05_evacuation-zion-gate_refugees.jpg",
+       "title": "הפינוי דרך שער ציון",
+       "shows": "תושבי הרובע יוצאים: נערים וגברים בקסקטים בהירים וכהים, גברים בפדורה ובכובע שחור עגול. כיפה כהה קטנה אחת ליד השער. הנשים במטפחות.",
+       "date": "מאי 1948",
+       "place": "שער ציון, ירושלים",
+       "credit": "צלם לא ידוע. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter_Refugees.jpg",
+       "use": "מה לבשו ביום הפינוי עצמו: קסקט כחלופה לכיפה",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S5-B07",
+       "label": "B7",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1948-05_phillips-LIFE_jewish-families-evacuated_COPYRIGHT.jpg",
+       "title": "משפחות מפונות מהרובע",
+       "shows": "שני ילדים בני 8–10 בחולצות לבנות, עם סל וצרור. לילד משמאל כיפה כהה קטנה. זקן עם זקן בקסקט.",
+       "date": "מאי–יוני 1948",
+       "place": "הרובע היהודי",
+       "credit": "ג׳ון פיליפס, LIFE. מוגן בזכויות יוצרים",
+       "url": "https://artsandculture.google.com/asset/0AHMxUK0YHG3pA",
+       "use": "ילד מפונה עם צרור: הרגע של אליהו",
+       "caveat": "רפרנס פנימי בלבד",
+       "pinned": false
+      },
+      {
+       "id": "S5-B08",
+       "label": "B8",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1948-05_phillips_rabbis-hazan-mintzberg_arab-legion.jpg",
+       "title": "רבני הרובע וחיילי הלגיון",
+       "shows": "הרב זאב מינצברג (אשכנזי) במעיל שחור ארוך ובכובע שחור עם שוליים רחבים. הרב בן-ציון חזן (ספרדי) בכיפה ספרדית גבוהה.",
+       "date": "סוף מאי 1948",
+       "place": "הרובע היהודי",
+       "credit": "ג׳ון פיליפס, LIFE. מסומן בוויקישיתוף כנחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:רבני_הרובע_וחיילי_הלגיון.jpg",
+       "use": "הלבוש של אבא של אליהו",
+       "caveat": "הזכויות לא ודאיות",
+       "pinned": false
+      },
+      {
+       "id": "S5-B09",
+       "label": "B9",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1948-05-28_weingarten-and-el-tell_surrender.jpg",
+       "title": "הכניעה: מרדכי ויינגרטן ועבדאללה א-תל",
+       "shows": "המוכתר של הרובע, ממשפחה אשכנזית מהיישוב הישן, בפדורה כהה ובמעיל.",
+       "date": "28 במאי 1948",
+       "place": "הרובע היהודי",
+       "credit": "מתוך קולינס ולפייר. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Weingarten_and_el_Tell.JPG",
+       "use": "גבר אשכנזי פחות שמרני ב-1948",
+       "caveat": "איכות נמוכה, צילום מספר",
+       "pinned": false
+      },
+      {
+       "id": "S5-B10",
+       "label": "B10",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1936_matson_evacuation-jewish-quarter_british-escort.jpg",
+       "title": "חיילים בריטים מלווים מפונים מהרובע",
+       "shows": "גבר חרדי עם זקן בכובע שחור עם שוליים ובמעיל ארוך. גברים אחרים בפדורות. נשים ונערות במטפחות.",
+       "date": "1936",
+       "place": "העיר העתיקה",
+       "credit": "מטסון, לשכת העיתונות הממשלתית. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:BRITISH_SOLDIERS_ESCORT_JEWS_EVACUATED_FROM_THE_JEWISH_QUARTER_OF_THE_OLD_CITY_OF_JERUSALEM_TO_THE_NEW_CITY_DURING_ARAB_RIOTING_AGAINST_JEWS_SOMETIME_D220-070.jpg",
+       "use": "פינוי קודם מהרובע: מבנה הסצנה והלבוש",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S5-B11",
+       "label": "B11",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1925_matson_jewish-children-balcony-sabbath.jpg",
+       "title": "ילדים במרפסת בשבת",
+       "shows": "הטווח של ילדים אשכנזים חרדים: כובע שחור עם שוליים, כיפת בד שחורה גבוהה, וגם קסקט בשבת.",
+       "date": "1925",
+       "place": "ירושלים (כנראה לא העיר העתיקה)",
+       "credit": "מטסון, ספריית הקונגרס. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Jewish_children_on_balcony,_during_Sabbath_LOC_matpc.13022.jpg",
+       "use": "השוואה בין סוגי כיסוי הראש של ילדים",
+       "caveat": "מוקדם ב-20 שנה",
+       "pinned": false
+      },
+      {
+       "id": "S5-B12",
+       "label": "B12",
+       "src": "research/station-05/b-eliyahu-kippah-1948/1940_markowitz_old-city-boys-club_theater_COPYRIGHT.jpg",
+       "title": "מועדון הבנים: הצגה",
+       "shows": "ילדים ליד קיר אבן. רובם נראים בלי כיסוי ראש, וילד אחד בכובע כהה. השחקנים בכובעים גבוהים של תחפושת.",
+       "date": "תחילת שנות ה-40",
+       "place": "העיר העתיקה",
+       "credit": "יהושע מרקוביץ, מוזיאון חצר היישוב הישן. מוגן בזכויות יוצרים",
+       "url": "https://oyc.co.il/wp-content/uploads/2025/01/מיבנה לירושלים - קטלוג.pdf",
+       "use": "רקע: ילדי הרובע",
+       "caveat": "רפרנס פנימי בלבד. ייתכן שכיפות קטנות לא נראות ברזולוציה הזו",
+       "pinned": false
+      },
+      {
+       "id": "S5-B13",
+       "label": "B13",
+       "src": "research/station-05/b-eliyahu-kippah-1948/pre1910_etz-chaim-yeshiva-faculty.jpg",
+       "title": "המורים של ישיבת עץ חיים",
+       "shows": "כל המורים בכובע שחור עם שוליים עגולים, זקן ומעיל שחור ארוך.",
+       "date": "לפני 1910",
+       "place": "החורבה, ירושלים",
+       "credit": "נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:Etz_Chaim_Yeshiva_faculty.jpg",
+       "use": "הלבוש הפרושי-ליטאי שעבר במשפחה",
+       "caveat": "מוקדם ב-40 שנה, אבל הסגנון נשמר",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-eliyahu-kippah-1961-1967",
+     "label": "אליהו החייל: הכיפה, 1961–1967",
+     "cards": [
+      "assets/characters/eliyahu-20/"
+     ],
+     "topic": "תחנה 7 · A: הכיפה של אליהו כחייל, 1961–1967",
+     "summary": "ההמלצה: כיפה סרוגה קטנה (10–12 ס\"מ), שטוחה על הקודקוד, בצבע כהה (כחול, שחור, חום או אפור) עם פס או שוליים דקים, בסגנון בני עקיבא. הכיפה הסרוגה הופיעה בסוף שנות ה-40 ובשנות ה-50, ובשנות ה-60 הייתה נפוצה בבני עקיבא בערים. חלופה: כיפת בד שחורה קטנה, כמו בבית של אבא. בקרב ב-1967 כל הצנחנים בקסדות עם רשת, והכיפה מתחת לקסדה ולא נראית.",
+     "notes": {
+      "men_he": "בקרב: קסדה עם רשת. ליד הכותל: קסדה, כובע טמבל, כומתה, בד על הראש או כיפה. רבנים צבאיים בכובע קצין עם סמל הרבנות."
+     },
+     "avoid": [
+      "כיפה גדולה, צבעונית או עם אותיות: זה מראה של היום",
+      "כיפה גלויה על חייל באמצע קרב: בצילומים כולם בקסדות"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "שלומי רוזנפלד: תולדות הכיפה הסרוגה",
+       "url": "https://www.shlomirosenfeld.co.il/kmusa/kipa?lang=en"
+      },
+      {
+       "n": 2,
+       "title": "Jewish Press: הרב נריה, \"אבי הכיפות הסרוגות\"",
+       "url": "https://jewishpress.com/?p=954"
+      },
+      {
+       "n": 3,
+       "title": "ישיבה: שאלה על מקור הכיפה הסרוגה",
+       "url": "https://www.yeshiva.co/ask/58212"
+      },
+      {
+       "n": 4,
+       "title": "Wikipedia: Moshe-Zvi Neria",
+       "url": "https://en.wikipedia.org/wiki/Moshe-Zvi_Neria"
+      }
+     ],
+     "images": [
+      {
+       "id": "S7-A01",
+       "label": "A1",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967_rothenberg_kotel-B_997009158470005171.jpg",
+       "title": "בחור מתפלל בכותל עם כיפה סרוגה",
+       "shows": "בחור צעיר במרכז מתפלל בכותל, בכיפה סרוגה קטנה וכהה עם פס דוגמה. לידו גברים בכובע טמבל ובכובע מצחייה.",
+       "date": "1967",
+       "place": "הכותל, ירושלים",
+       "credit": "בנו רוטנברג, הספרייה הלאומית. CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009158470005171.jpg",
+       "use": "הכיפה של אליהו: הגודל, הצבע והפס של שנות ה-60",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S7-A02",
+       "label": "A2",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967-06-07_rubinger_paratroopers-western-wall_PD.jpg",
+       "title": "הצנחנים בכותל",
+       "shows": "הצילום המפורסם: צנחנים בקסדות עם רשת. ציון קרסנטי בלי כיסוי ראש, עם הקסדה ביד. לא רואים כיפות.",
+       "date": "7 ביוני 1967",
+       "place": "הכותל, ירושלים",
+       "credit": "דוד רובינגר, לשכת העיתונות הממשלתית. מסומן כנחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:צנחנים_בכותל_המערבי.jpg",
+       "use": "המדים והקסדה של אליהו ב-1967",
+       "caveat": "בקובץ כתוב שלשימוש מסחרי צריך אישור",
+       "pinned": false
+      },
+      {
+       "id": "S7-A03",
+       "label": "A3",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967-06-07_rubinger_goren-shofar-soldiers_D327-043.jpg",
+       "title": "הרב גורן תוקע בשופר",
+       "shows": "הרב גורן בקסדת פלדה בלי רשת. חייל עם זקן מימין בקסדה עם רשת. הקסדות מכסות הכול.",
+       "date": "7 ביוני 1967",
+       "place": "הכותל, ירושלים",
+       "credit": "דוד רובינגר, לשכת העיתונות הממשלתית. CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren,_who_is_surrounded_by_IDF_soldiers,_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg",
+       "use": "חייל דתי עם זקן בקסדה",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S7-A04",
+       "label": "A4",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967-06-07_bamahane_paratroopers-around-goren_PD.jpg",
+       "title": "צנחנים סביב הרב גורן בהר הבית",
+       "shows": "כ-50 צנחנים, כמעט כולם בקסדות עם רשת, וכמה בלי כיסוי ראש. הרב גורן בכובע כהה.",
+       "date": "7 ביוני 1967",
+       "place": "הר הבית",
+       "credit": "צלם \"במחנה\". נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:IDF_Paratroopers_surrounding_the_chief_of_staff_rabbi_Shlomo_Goren_at_Jerusalem%27s_Western_Wall.jpg",
+       "use": "קבוצת חיילים: מה רואים על הראש",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S7-A05",
+       "label": "A5",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967-06-09_tzukerman_paratrooper-wedding-kotel_D327-048.jpg",
+       "title": "חתונה של צנחן בכותל",
+       "shows": "צנחנים בלילה ליד הכותל: קסדות, כובעי טמבל מקומטים, בד לבן על הראש, והרבה בלי כיסוי ראש.",
+       "date": "9 ביוני 1967",
+       "place": "הכותל, ירושלים",
+       "credit": "אהרן צוקרמן, לשכת העיתונות הממשלתית. CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:One_of_the_paratroopers_who_took_part_in_the_battle_for_the_old_city_of_Jerusalem_celebrating_his_wedding_in_front_of_the_Western_Wall._June_1967._D327-048.jpg",
+       "use": "חיילים מכסים את הראש במה שיש להם",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S7-A06",
+       "label": "A6",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967_soldier-torah-scroll-kotel_PD.jpg",
+       "title": "חיילים עם ספר תורה בכותל",
+       "shows": "צילום צבע דהוי: כובעי טמבל בצבע חאקי, כובעי שדה, ושני רבנים צבאיים בכובע קצין עם סמל הרבנות.",
+       "date": "1967",
+       "place": "הכותל, ירושלים",
+       "credit": "צילום משפחתי. נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:הכותל_-_מלחמת_ששת_הימים.jpg",
+       "use": "צבעי המדים והכובעים",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S7-A07",
+       "label": "A7",
+       "src": "research/station-07/a-eliyahu-kippah-1961-1967/1967_rothenberg_kotel-A_997009158469005171.jpg",
+       "title": "אזרחים בכותל אחרי המלחמה",
+       "shows": "פדורות, כומתה שחורה, גבר אחד בכיסוי ראש לבן סרוג או מבד, וילדים בלי כיסוי ראש.",
+       "date": "1967",
+       "place": "הכותל, ירושלים",
+       "credit": "בנו רוטנברג, הספרייה הלאומית. CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009158469005171.jpg",
+       "use": "רקע: אזרחים בכותל",
+       "caveat": "",
+       "pinned": false
+      }
+     ]
     }
    ]
   },
@@ -2025,6 +2390,94 @@ window.RESEARCH = {
        "url": "https://commons.wikimedia.org/wiki/File:פנורמה_אנכית_של_פנים_ביכ\"נ_החורבה_-_המשופץ.jpg",
        "use": "הקשר בין הכיפה, העזרות והאולם, וגובה החלל לשוט עלייה (tilt-up)",
        "caveat": "זו פנורמה מחוברת, ולכן יש בה עיוות עדשה. לא לקחת ממנה פרופורציות מדויקות",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-eliyahu-kippah-today",
+     "label": "סבא אליהו: הכיפה היום",
+     "cards": [
+      "assets/characters/eliyahu-85/"
+     ],
+     "topic": "היום · A: הכיפה של סבא אליהו בגיל 85, קטמון",
+     "summary": "ההמלצה: כיפה סרוגה בינונית (13–16 ס\"מ) בצבע מאופק, למשל כחול כהה עם שוליים לבנים, אפור, או לבן עם שוליים כחולים. אנשי הדור הזה שומרים על הכיפה שאימצו בצעירותם. חלופה: כיפה סרוגה שחורה או כיפת קטיפה שחורה, אבל זה מראה יותר חרד\"לי.",
+     "notes": {
+      "men_he": "חולצה לבנה בלי עניבה, ז׳קט כהה, זקן לבן, וכיפה סרוגה בינונית כהה."
+     },
+     "avoid": [
+      "כיפה לבנה גדולה (ברסלב, נוער הגבעות)",
+      "כובע שחור וחליפה שחורה: מראה של רב חרד\"לי, לא של סבא בקטמון",
+      "כיפות צבעוניות או עם דמויות"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "Wikimedia Commons",
+       "url": "https://commons.wikimedia.org"
+      }
+     ],
+     "images": [
+      {
+       "id": "S9-A01",
+       "label": "A1",
+       "src": "research/station-09/a-eliyahu-kippah-today/2019-09_rabbi-shlomo-aviner-b1943_knitted.jpg",
+       "title": "הרב שלמה אבינר (נולד ב-1943)",
+       "shows": "כיפה סרוגה בינונית, כחולה כהה עם שוליים לבנים דקים, על הקודקוד. זקן לבן, ז׳קט כהה וחולצה לבנה בלי עניבה. משמאל למטה רב מבוגר בכיפה סרוגה לבנה.",
+       "date": "1 בספטמבר 2019",
+       "place": "בית אל",
+       "credit": "אריה מינקוב. CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:הרב_שלמה_אבינר.jpg",
+       "use": "הדוגמה הכי טובה לכיפה של סבא אליהו",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S9-A02",
+       "label": "A2",
+       "src": "research/station-09/a-eliyahu-kippah-today/2008-05_rabbi-haim-druckman-b1932_knitted.jpg",
+       "title": "הרב חיים דרוקמן (נולד ב-1932)",
+       "shows": "כיפה סרוגה בהירה, מונחת רחוק לאחור על הראש. חולצה לבנה.",
+       "date": "מאי 2008",
+       "place": "מגרון",
+       "credit": "\"Shuki\". CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Haim_Drukman.jpg",
+       "use": "איך הכיפה יושבת על הראש אצל אנשי הדור הזה",
+       "caveat": "רזולוציה נמוכה",
+       "pinned": false
+      },
+      {
+       "id": "S9-A03",
+       "label": "A3",
+       "src": "research/station-09/a-eliyahu-kippah-today/2017-02_knitted-kippot-collection_reference.jpg",
+       "title": "אוסף של כיפות סרוגות",
+       "shows": "כ-30 כיפות סרוגות של היום, בגדלים ובדוגמאות שונים.",
+       "date": "22 בפברואר 2017",
+       "place": "",
+       "credit": "\"Maor X\". CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Knitted_kippot_(personal_collection).jpg",
+       "use": "לבחור את הכיפה: כחול כהה, אפור כהה, שחור עם שוליים, לבן עם שוליים כחולים",
+       "caveat": "לא לבחור את הצבעוניות",
+       "pinned": false
+      },
+      {
+       "id": "S9-A04",
+       "label": "A4",
+       "src": "research/station-09/a-eliyahu-kippah-today/2017-07_rabbi-yaakov-ariel-b1937_black-hat-COUNTEREXAMPLE.jpg",
+       "title": "הרב יעקב אריאל (נולד ב-1937): דוגמה נגדית",
+       "shows": "כובע שחור וחליפה שחורה: מראה של רב חרד\"לי.",
+       "date": "16 ביולי 2017",
+       "place": "",
+       "credit": "מרק ניימן. CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Yaakov_Ariel,_July_2017_(0332).jpg",
+       "use": "מה לא לעשות לסבא אליהו",
+       "caveat": "דוגמה נגדית",
        "pinned": false
       }
      ]
