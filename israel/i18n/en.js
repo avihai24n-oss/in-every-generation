@@ -420,6 +420,7 @@ window.I18N_EN = {
 "גודל העיר וצפיפות הבתים": "The size of the town and the density of the houses",
 "גוון ירקרק של שקופית ישנה. גם כאן יש גרסה מראה ({0}), כך שהכיוון לא ודאי": "The greenish tint of an old slide. Here too there is a mirrored version ({0}), so the orientation is uncertain",
 "גילים": "Ages",
+"גלויה: בימה גבוהה מוגבהת עם מעקות ברזל מסולסלים, ארבעה עמודים לבנים עם כותרות וכתר מעוטר מעליה. ברקע ארון הקודש בשתי קומות עם עמודים, ונברשות עטופות בבד. כיתוב: 'Jerusalem, The Synagogue Hurva' / 'חורבת ר' יהודה החסיד'.": "Postcard: a tall raised bimah with ornate wrought-iron railings, four white columns with capitals and a decorated crown above it. In the background, the two-tiered Torah ark with columns, and chandeliers wrapped in cloth. Caption: 'Jerusalem, The Synagogue Hurva' / 'The Hurva of Rabbi Yehuda HeHasid'.",
 "גלי העלייה": "The waves of immigration",
 "גרסה ברזולוציה של {0} פיקסלים (המקור {1}). מספר ההרוגים מוקדם ונמוך": "A version at a resolution of {0} pixels (the original is {1}). The death toll is an early, low figure",
 "גשר ברזל, ספינת קיטור או דוברה עם ארובה. מעבר הנהר היה בגשר צף או במעבורת": "An iron bridge, a steamship or a barge with a funnel. The river was crossed by a pontoon bridge or a ferry",
