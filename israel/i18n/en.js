@@ -87,6 +87,7 @@ window.I18N_EN = {
 "Talmoryair, נחלת הכלל, via Wikimedia Commons": "Talmoryair, public domain, via Wikimedia Commons",
 "The Times (London), {0} March {1} – Wikimedia Commons, נחלת הכלל": "The Times (London), {0} March {1} – Wikimedia Commons, public domain",
 "The Times, מרץ {0}: מכתב הקונסול הבריטי": "The Times, March {0}: the British consul's letter",
+"The characters are fictional. Background on the disciples of the Vilna Gaon: מחקר-תלמידי-הגרא.md.": "The characters are fictional. Background on the disciples of the Vilna Gaon: מחקר-תלמידי-הגרא.md.",
 "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" ({0}MV, {1}) · scene{2}-destruction-v{3}": "TodoAI · from the Shabbat film \"One Table Across Time\" ({0}MV, {1}) · scene{2}-destruction-v{3}",
 "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" ({0}MV, {1}) · scene{2}-exodus-split-v{3}": "TodoAI · from the Shabbat film \"One Table Across Time\" ({0}MV, {1}) · scene{2}-exodus-split-v{3}",
 "TodoAI · מתוך הסרט של השבת \"One Table Across Time\" ({0}MV, {1}) · scene{2}-families-v{3}": "TodoAI · from the Shabbat film \"One Table Across Time\" ({0}MV, {1}) · scene{2}-families-v{3}",
