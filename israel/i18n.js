@@ -44,7 +44,8 @@
     }
     return null;
   }
-  function note(t) { if (/^(https?:\/\/|docs\/)/.test(t)) return; var k = t.match(NUM) ? norm(t) : t; if (!D[k]) missing[k] = 1; }
+  var VALS = {}; for (var vk in D) VALS[D[vk]] = 1; /* text that is already a translation */
+  function note(t) { if (/^(https?:\/\/|docs\/)/.test(t) || VALS[t]) return; var k = t.match(NUM) ? norm(t) : t; if (!D[k]) missing[k] = 1; }
   /* the whole text, then the parts between " · " */
   function tr(s) {
     var t = s.replace(/\s+/g, ' ').trim();
