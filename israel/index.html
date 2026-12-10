@@ -194,12 +194,12 @@ a.ts:hover{color:#000}
 .fx-open li{padding:3px 0;font-size:15.5px}
 
 /* ---------- דמויות, לוקיישנים ורפרנסים (מהקאסט של Vaslui) ---------- */
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(238px,1fr))}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .grid.wide{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
 .card{background:#fff;border:1px solid var(--edge);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
-.frame{display:block;background:var(--plate);aspect-ratio:3/4;overflow:hidden}
+.frame{display:block;background:var(--plate);aspect-ratio:16/9;overflow:hidden} /* רוחבי: רוב התמונות 16:9 */
 .frame.w{aspect-ratio:16/9}
-.frame img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
+.frame img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
 .plate{padding:14px 15px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
 .namerow{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .plate h3{font-size:22px;letter-spacing:.03em;line-height:1.1;text-transform:uppercase}
@@ -251,8 +251,8 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 @media (max-width:760px){.prog{word-spacing:normal}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}}
 .crow{padding:22px 0 26px;border-bottom:1px solid var(--edge-soft)}.crow:last-child{border-bottom:0}
 .cgroup{font-size:22px;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}.cgroup span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--faint);word-spacing:-.32em}
-.crow .grid{grid-template-columns:repeat(auto-fill,minmax(165px,180px));gap:14px}
-.crow .frame{aspect-ratio:1/1}
+.crow .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.crow .frame{aspect-ratio:16/9}
 .crow .plate{padding:10px 12px 12px;gap:5px}
 .crow .plate h3{font-size:17px}
 .crow .role{font-size:12.5px}
@@ -448,7 +448,7 @@ const PROJECT = {
         { group: 'סבא אליהו', name: 'אליהו · 20–26', flag: 'לבנות', pending: false, images: ['assets/characters/eliyahu-20/eliyahu-26-128-closeup-4k.jpg', 'assets/characters/eliyahu-20/eliyahu-26-145-anchor-battledress-belt-4k-b.jpg'], role: 'תחנות 6–7 · 1961–1967', text: 'חייל צנחן. עוזר לזוהרה באונייה, מתחתן איתה, ונלחם בששת הימים. עומד מול החורבה ההרוסה.', path: 'assets/characters/eliyahu-20/' },
         { group: 'סבא אליהו', name: 'סבא אליהו · 85', flag: 'נעול', pending: false, images: ['assets/characters/eliyahu-85/eliyahu-85-sheet.jpg', 'assets/characters/eliyahu-85/eliyahu-85-closeup.jpg'], role: 'המספר. המסגרת, היום', text: 'יושב ליד המיטה של הנכד ומספר. בסוף מתגלה שהוא הילד מהרובע, הצנחן ב-1967 והחתן של זוהרה. בתסריט: סוגר את הווילון בחדר של יונתן, נעצר כשיונתן שואל, ומתיישב על קצה המיטה. מכאן הקול שלו ממשיך מעל התמונות.', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/characters/eliyahu-85/' },
         { group: 'יונתן', name: 'יונתן · 9', flag: 'נעול', pending: false, images: ['assets/characters/yonatan-9/yonatan-sheet.jpg', 'assets/characters/yonatan-9/yonatan-portrait.jpg'], role: 'הנכד. המסגרת והסיום', text: 'שואל את השאלות שמניעות את הסיפור. בסוף מבין שכל האנשים בסיפור הם המשפחה שלו. בתסריט: במיטה, בפיג׳מה. שואל "סבא, תמיד גרנו בירושלים?", ואחרי הגלות "איך אנחנו גרים פה היום?"', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/characters/yonatan-9/' },
-        { group: 'נתן', name: 'נתן · 17', flag: 'לבנות', pending: false, images: ['assets/characters/natan-17/natan-17-option-A-weekday.jpg', 'assets/characters/natan-17/natan-17-option-B-shabbat.jpg', 'assets/characters/natan-17/natan-17-closeup-4k.jpg', 'assets/characters/natan-17/natan-17-sheet.jpg'], role: 'תחנה 2 · שקלוב, 1808', text: 'נער ממשפחה מבוססת, הבן של תלמיד הגר״א. עוזב חיים טובים ויוצא לדרך. לבוש חדש לפי דיוקנאות 1790–1830: אפשרות A חול, אפשרות B שבת.', path: 'assets/characters/natan-17/' },
+        { group: 'נתן', name: 'נתן · 17', flag: 'לבנות', pending: false, images: ['assets/characters/natan-17/natan-17-closeup-4k.jpg', 'assets/characters/natan-17/natan-17-sheet.jpg', 'assets/characters/natan-17/natan-17-option-A-weekday.jpg', 'assets/characters/natan-17/natan-17-option-B-shabbat.jpg'], role: 'תחנה 2 · שקלוב, 1808', text: 'נער ממשפחה מבוססת, הבן של תלמיד הגר״א. עוזב חיים טובים ויוצא לדרך. לבוש חדש לפי דיוקנאות 1790–1830: אפשרות A חול, אפשרות B שבת.', path: 'assets/characters/natan-17/' },
         { group: 'נתן', name: 'נתן · 46', flag: 'לבנות', pending: false, images: ['assets/characters/natan-46/natan-46-closeup.jpg', 'assets/characters/natan-46/natan-46-sheet.jpg'], role: 'תחנה 2 · רעידת האדמה, 1837', text: 'אותו נתן, אבא למשפחה בצפת. אחרי הרעידה עולה עם הניצולים לירושלים.', path: 'assets/characters/natan-46/' },
         { group: 'נתן', name: 'נתן · 73', flag: 'לבנות', pending: false, images: ['assets/characters/natan-73/natan-73-closeup-4k.jpg', 'assets/characters/natan-73/natan-73-sheet.jpg'], role: 'תחנה 2 · החורבה, 1864', text: 'אותו נתן, זקן. נכנס לבית הכנסת החורבה שנבנה מחדש. התמונה מקבילה לאליהו מול החורבה החרבה.', path: 'assets/characters/natan-73/' },
         { group: 'שיינדל', name: 'שיינדל · 18', flag: 'לבנות', pending: false, images: ['assets/characters/sheindel-18/sheindel-18-closeup-4k.jpg', 'assets/characters/sheindel-18/sheindel-18-sheet.jpg'], role: 'תחנה 2 · צפת, כ-1812', text: 'אשתו של נתן. כלה צעירה בצפת.', path: 'assets/characters/sheindel-18/' },
