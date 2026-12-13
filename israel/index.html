@@ -75,6 +75,20 @@ a.tile{text-decoration:none;line-height:normal}
 .top .eyebrow{color:#B5532D}
 
 
+/* ---------- מפת המסע ---------- */
+.t-journey{--c:#7A2E26;--soft:#F8EEEA;--line:#E6CFC8}
+.jr{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start;margin-top:24px}
+.jr-map{margin:0}.jr-map a[data-lb]{display:block;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 24px rgba(60,30,10,.14);cursor:zoom-in}
+.jr-map img{width:100%;display:block}
+.jr-map figcaption{margin-top:8px;font-size:13px}.jr-map figcaption a{color:var(--faint)}
+.jr-stops{list-style:none;margin:0;padding:0;position:relative}
+.jr-stops::before{content:"";position:absolute;top:14px;bottom:14px;inset-inline-start:13px;width:2px;background:#C9A893}
+.jr-stops li{display:flex;gap:14px;padding:0 0 18px;position:relative}
+.jr-n{flex:0 0 28px;height:28px;border-radius:50%;background:#7A2E26;color:#fff;font-family:var(--f-head);font-size:15px;display:flex;align-items:center;justify-content:center;position:relative}
+.jr-stops h3{font-size:19px;margin:2px 0 2px}.jr-when{font-family:var(--f-mono);font-size:12px;color:var(--faint);font-weight:400}
+.jr-stops p{margin:0;font-size:14px;line-height:1.5}.jr-how{color:#7A2E26;font-weight:600;font-size:13px!important}
+@media (max-width:900px){.jr{grid-template-columns:1fr}}
+
 /* ---------- עץ משפחה ---------- */
 .t-family{--c:#8A4B2D;--soft:#FAF1EA;--line:#EBD5C6}
 .ft{display:flex;flex-direction:column;align-items:center;margin:28px 0 8px}
@@ -470,6 +484,24 @@ const PROJECT = {
     },
   ],
 
+  /* מפת המסע (טאב "מפת המסע"). המפה נבנתה בבלנדר: assets/maps/blender-source. */
+  journey: {
+    label: 'מפת המסע',
+    intro: 'הדרך של נתן ומשפחתו עם תלמידי הגר״א, משקלוב לצפת, 1808–1809. הקווים משוערים, לפי מה שידוע על דרכם של הפרושים. לחיצה על המפה פותחת אותה בגדול.',
+    map: 'assets/maps/perushim-route-1808-web.jpg',
+    full: 'assets/maps/perushim-route-1808.png',
+    stops: [
+      { n: '1', place: 'שקלוב', when: '1808', how: '', text: 'היציאה. נתן בן 17, הבן של שמואל, עוזב עם המשפחה חיים טובים.', card: 'assets/locations/02-natan/shklov-town/' },
+      { n: '2', place: 'ביבשה', when: '1808', how: 'בעגלות סוסים', text: 'דרך האימפריה הרוסית, דרומה עד הים השחור.', card: 'assets/locations/02-natan/overland/' },
+      { n: '3', place: 'קושטא', when: '1808', how: '', text: 'מחכים לספינה שתיקח אותם לארץ ישראל.', card: 'assets/locations/02-natan/sea-arrival/' },
+      { n: '4', place: 'בים', when: '1808–1809', how: 'בספינת מפרש', text: 'מקושטא, בין האיים היווניים, עד עכו.', card: 'assets/locations/02-natan/sea-arrival/' },
+      { n: '5', place: 'עכו', when: '1809', how: '', text: 'יורדים לחוף בארץ ישראל.', card: 'assets/locations/02-natan/sea-arrival/' },
+      { n: '6', place: 'בגליל', when: '1809', how: 'ברגל ועל חמורים', text: 'מעכו מזרחה, אל ההרים.', card: '' },
+      { n: '7', place: 'צפת', when: '1809', how: '', text: 'כאן המשפחה מתיישבת. נתן מתחתן עם שיינדל, ונולדים להם ילדים.', card: 'assets/locations/02-natan/safed/' },
+    ],
+    after: 'אחרי המפה: רעידת האדמה בצפת, 1837, והעלייה לירושלים עם הניצולים. ב-1864 נתן בן 73 נכנס לחורבה שנבנתה מחדש.',
+  },
+
   /* עץ המשפחה (טאב "עץ משפחה"). מהסינופסיס. כל גיל: card = הנתיב של כרטיס הדמות, img = התמונה בעץ. */
   family: {
     label: 'עץ משפחה',
@@ -589,6 +621,7 @@ const PROJECT = {
   <div class="pane" id="p-synopsis" role="tabpanel" hidden><iframe id="syn-frame" title="סינופסיס" style="display:block;width:100%;border:0;min-height:80vh;margin:24px 0"></iframe></div>
   <div class="pane" id="p-seehear" role="tabpanel" hidden></div>
   <div class="pane" id="p-family" role="tabpanel" hidden></div>
+  <div class="pane" id="p-journey" role="tabpanel" hidden></div>
   <div class="pane" id="p-fixes" role="tabpanel" hidden></div>
   <div class="pane" id="p-elements" role="tabpanel" hidden></div>
   <footer id="foot"></footer>
@@ -619,6 +652,7 @@ const PROJECT = {
     { id: 'synopsis', label: P.scriptFile.label, desc: P.scriptFile.desc, stat: P.scriptFile.stat },
     { id: 'elements', label: P.elements.label, desc: 'כל מה שהסרט בנוי ממנו, עם התמונות המאושרות.' },
     { id: 'family', label: P.family.label, desc: 'מי זה כל אחד, ליד התמונה שלו בכל גיל, ואיך כולם קשורים.' },
+    { id: 'journey', label: P.journey.label, desc: 'הדרך של נתן ומשפחתו משקלוב לצפת, 1808–1809, תחנה אחרי תחנה.' },
     { id: 'fixes', label: 'תיקונים', desc: 'צ׳ק ליסט תיקונים, מסודר לפי סבבים.' },
   ];
 
@@ -660,10 +694,11 @@ const PROJECT = {
     check: '<path d="m3 7 2 2 4-4"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>',
     people: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
     pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+    map: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
     tree: '<circle cx="12" cy="4.5" r="2.5"/><circle cx="5.5" cy="19.5" r="2.5"/><circle cx="18.5" cy="19.5" r="2.5"/><path d="M12 7v5M5.5 17v-3a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3"/>',
     image: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',
   };
-  var TILE_ICONS = { script: ['file'], synopsis: ['file'], seehear: ['eye', 'sound'], fixes: ['check'], elements: ['people', 'pin', 'image'], family: ['tree'] };
+  var TILE_ICONS = { script: ['file'], synopsis: ['file'], seehear: ['eye', 'sound'], fixes: ['check'], elements: ['people', 'pin', 'image'], family: ['tree'], journey: ['map'] };
   function tileTop(id, num) {
     var icons = (TILE_ICONS[id] || []).map(function (k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + I[k] + '</svg>'; }).join('');
     return '<span class="tile-top"><span class="tile-ic">' + icons + '</span><span class="i">0' + num + '</span></span>';
@@ -687,9 +722,23 @@ const PROJECT = {
     set('elements', P.elements.sections.map(function (s) { return s.cards.length + ' ' + s.title; }).join(' · '));
     var fp = 0, fa = 0; P.family.gens.forEach(function (g) { (g.people || []).forEach(function (x) { fp++; fa += x.ages.length; }); });
     set('family', fp + ' אנשים · ' + fa + ' תמונות');
+    set('journey', P.journey.stops.length + ' תחנות · 1808–1809');
   }
 
   /* ---------- תמונה ---------- */
+
+  /* ---------- מפת המסע ---------- */
+  function renderJourney() {
+    var J = P.journey;
+    var stops = J.stops.map(function (x) {
+      return '<li><span class="jr-n">' + esc(x.n) + '</span><div><h3>' + esc(x.place) + ' <bdi dir="ltr" class="jr-when">' + esc(x.when) + '</bdi></h3>' +
+        (x.how ? '<p class="jr-how">' + esc(x.how) + '</p>' : '') + '<p>' + esc(x.text) + '</p></div></li>';
+    }).join('');
+    $('#p-journey').innerHTML = '<section id="journey">' + shead(J.label, J.stops.length + ' תחנות') + '<p class="sintro">' + esc(J.intro) + '</p>' +
+      '<div class="jr"><figure class="jr-map"><a href="' + esc(J.map) + '" data-lb><img src="' + esc(J.map) + '" alt="' + esc(J.label) + '"></a>' +
+      '<figcaption><a href="' + esc(J.full) + '" target="_blank" rel="noopener">המפה ברזולוציה מלאה (4K)</a></figcaption></figure>' +
+      '<ol class="jr-stops">' + stops + '</ol></div><p class="ft-thread">' + esc(J.after) + '</p></section>';
+  }
 
   /* ---------- עץ משפחה ---------- */
   function renderFamily() {
@@ -1172,7 +1221,7 @@ const PROJECT = {
   });
 
   /* ---------- הפעלה ---------- */
-  renderHome(); renderSeeHear(); renderFixes(); renderElements(); renderFamily(); stats(); loadShared(true);
+  renderHome(); renderSeeHear(); renderFixes(); renderElements(); renderFamily(); renderJourney(); stats(); loadShared(true);
   var hash = location.hash.slice(1).split('/');
   show(hash[0] || 'home', hash[1], true);
   window.addEventListener('hashchange', function () { var h = location.hash.slice(1).split('/'); show(h[0] || 'home', h[1], true); });
