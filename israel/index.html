@@ -74,6 +74,36 @@ a.tile{text-decoration:none;line-height:normal}
 .t-elements{--c:#6A4A8C;--soft:#F3EFF8;--line:#DCD0EA}
 .top .eyebrow{color:#B5532D}
 
+
+/* ---------- עץ משפחה ---------- */
+.t-family{--c:#8A4B2D;--soft:#FAF1EA;--line:#EBD5C6}
+.ft{display:flex;flex-direction:column;align-items:center;margin:28px 0 8px}
+.ft-gen{display:flex;flex-direction:column;align-items:center;width:100%}
+.ft-label{margin:0 0 10px;font-family:var(--f-mono);font-size:12px;color:var(--faint);letter-spacing:.02em}
+.ft-row{display:flex;justify-content:center;align-items:stretch;gap:18px;flex-wrap:wrap;width:100%}
+.ft-row.couple{gap:0}
+.ft-knot{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 10px;border-radius:50%;background:#8A4B2D;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ft-p{background:#fff;border:1px solid var(--edge);border-top:3px solid #8A4B2D;border-radius:var(--r);padding:14px 16px 16px;max-width:520px;flex:0 1 auto;min-width:220px}
+.ft-p h3{font-size:21px;margin-bottom:4px}
+.ft-p p{margin:0;font-size:14px;line-height:1.55;color:var(--body,#444)}
+.ft-p.dashed{border-style:dashed;border-top-width:1px;background:var(--plate);min-width:0;max-width:300px}
+.ft-p.side{opacity:.85}
+.ft-ages{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.ft-age{margin:0;width:132px}
+.ft-age a{display:block;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--plate)}
+.ft-age img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;transition:transform .2s}
+.ft-age a:hover img{transform:scale(1.04)}
+.ft-age figcaption{margin-top:5px;font-size:12.5px;line-height:1.35}
+.ft-age figcaption b{font-family:var(--f-head);font-size:17px;margin-inline-end:6px}
+.ft-age figcaption span{color:var(--faint)}
+.ft-link{display:flex;flex-direction:column;align-items:center;height:46px;justify-content:center;position:relative}
+.ft-link::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:#C9A893}
+.ft-link span{position:relative;background:var(--bg,#fff);padding:2px 8px;font-size:12px;color:#8A4B2D;font-weight:600}
+.ft-link span:empty{display:none}
+.ft-gap{max-width:560px;text-align:center;font-size:13.5px;color:var(--faint);border:1px dashed #C9A893;border-radius:var(--r);padding:10px 16px;background:repeating-linear-gradient(135deg,#fff,#fff 8px,#faf6f2 8px,#faf6f2 16px)}
+.ft-thread{max-width:760px;margin:28px auto 0;text-align:center;font-size:14.5px;color:#5a4a3f;background:#FAF1EA;border-radius:var(--r);padding:12px 18px}
+@media (max-width:760px){.ft-row.couple{flex-direction:column;align-items:center}.ft-knot{margin:8px 0}.ft-p{max-width:100%;width:100%}.ft-age{width:calc(33% - 7px)}}
+
 /* ---------- כותרת של כל טאב וכל סעיף ---------- */
 section{padding-top:48px}
 .shead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:6px}
@@ -440,6 +470,47 @@ const PROJECT = {
     },
   ],
 
+  /* עץ המשפחה (טאב "עץ משפחה"). מהסינופסיס. כל גיל: card = הנתיב של כרטיס הדמות, img = התמונה בעץ. */
+  family: {
+    label: 'עץ משפחה',
+    intro: 'מי זה כל אחד, ליד התמונה שלו בכל גיל שמופיע בסרט, ואיך כולם קשורים. מלמעלה, 1808, ועד היום. בסרט עצמו הקשר בין נתן לסבא אליהו מתגלה לצופה רק בסוף.',
+    thread: 'הסידור המשפחתי עובר בין הדורות. בעמוד הראשון כל דור כותב את שמו: שמואל, נתן, … אליהו, יואב. בסוף הסרט יונתן כותב בו את שמו.',
+    gens: [
+      { label: 'דור ראשון · שקלוב', people: [
+        { name: 'שמואל', who: 'תלמיד הגר״א, אבא של נתן. כנראה רק אזכור, או אבא ברקע של סצנת העזיבה.', ages: [
+          { card: 'assets/characters/shmuel/', img: 'assets/characters/shmuel/shmuel-option-A-weekday.jpg', age: '', when: 'שקלוב, 1808' } ] },
+        { name: 'ההורים של שיינדל', side: true, who: 'רק אזכור. כרגע לא מכינים להם תמונה.', ages: [] } ] },
+      { link: 'הבן של שמואל', label: 'נתן ושיינדל · 1808–1864', couple: true, people: [
+        { name: 'נתן נטע', who: 'עוזב את שקלוב בגיל 17 עם המשפחה, מתיישב בצפת, עולה לירושלים אחרי רעידת האדמה, ונכנס לחורבה שנבנתה מחדש. אב קדמון של סבא אליהו.', ages: [
+          { card: 'assets/characters/natan-17/', img: 'assets/characters/natan-17/natan-17-closeup-4k.jpg', age: '17', when: 'שקלוב, 1808' },
+          { card: 'assets/characters/natan-46/', img: 'assets/characters/natan-46/natan-46-closeup.jpg', age: '46', when: 'רעידת האדמה, 1837' },
+          { card: 'assets/characters/natan-73/', img: 'assets/characters/natan-73/natan-73-closeup-4k.jpg', age: '73', when: 'החורבה, 1864' } ] },
+        { name: 'שיינדל', who: 'אשתו של נתן. כלה צעירה בצפת, אם המשפחה ברעידת האדמה.', ages: [
+          { card: 'assets/characters/sheindel-18/', img: 'assets/characters/sheindel-18/sheindel-18-closeup-4k.jpg', age: '18', when: 'צפת, כ-1812' },
+          { card: 'assets/characters/sheindel-42/', img: 'assets/characters/sheindel-42/sheindel-42-closeup-4k.jpg', age: '42', when: 'רעידת האדמה, 1837' },
+          { card: 'assets/characters/sheindel/', img: 'assets/characters/sheindel/sheindel-closeup-4k.jpg', age: 'מבוגרת', when: 'בסיס הדמות' } ] } ] },
+      { link: 'הילדים שלהם', label: 'הילדים של נתן ושיינדל', people: [
+        { name: 'הילדים', dashed: true, who: 'נולדים בצפת. בלי שם ובלי פנים קבועות.', ages: [] } ] },
+      { gap: 'כמה דורות שהסרט לא מראה, 1864–1941. המשפחה נשארת בירושלים, ברובע היהודי, והרצף נשמר דרך החורבה והסידור.' },
+      { link: 'ההורים של אליהו', label: 'הרובע, 1948', people: [
+        { name: 'ההורים של אליהו', dashed: true, who: 'בני 30 בערך, בלי שם. מופיעים ברקע של הפינוי מהרובע.', ages: [] } ] },
+      { link: 'הבן שלהם', label: 'סבא אליהו וסבתא זוהרה', couple: true, people: [
+        { name: 'סבא אליהו', who: 'נולד ברובע היהודי. בגיל 7 מפונה עם המשפחה ומביט אחורה אל החורבה. בגיל 20 צנחן שעוזר לזוהרה באונייה, ובגיל 26 נלחם בששת הימים ועומד מול החורבה ההרוסה. היום, בגיל 85, הוא המספר.', ages: [
+          { card: 'assets/characters/eliyahu-7/', img: 'assets/characters/eliyahu-7/eliyahu-7-closeup-4k.jpg', age: '7', when: 'הרובע, 1948' },
+          { card: 'assets/characters/eliyahu-20/', img: 'assets/characters/eliyahu-20/eliyahu-26-128-closeup-4k.jpg', age: '20–26', when: '1961–1967' },
+          { card: 'assets/characters/eliyahu-85/', img: 'assets/characters/eliyahu-85/eliyahu-85-closeup.jpg', age: '85', when: 'היום, המספר' } ] },
+        { name: 'סבתא זוהרה', who: 'מגיעה באונייה ממרוקו ב-1961, בגיל 18. מתחתנת עם אליהו ב-1964, ומחכה בבית ב-1967.', ages: [
+          { card: 'assets/characters/zohara-18/', img: 'assets/characters/zohara-18/zohara-18-closeup-4k.jpg', age: '18–24', when: '1961–1967' } ] } ] },
+      { link: 'הבן של אליהו וזוהרה', label: 'ההורים של יונתן', couple: true, people: [
+        { name: 'יואב', who: 'הבן של אליהו וזוהרה, נולד בערך ב-1975. אבא של יונתן. בתמונה האחרונה נכנס עם יונתן לבית הכנסת ביום שישי.', ages: [
+          { card: 'assets/characters/yoav-51/', img: 'assets/characters/yoav-51/yoav-51-4k-234.jpg', age: '51', when: 'היום' } ] },
+        { name: 'אמא של יונתן', dashed: true, who: 'רק אזכור בקריינות ("בדיוק כמו אמא"). בלי כרטיס.', ages: [] } ] },
+      { link: 'הבן שלהם', label: 'הנכד', people: [
+        { name: 'יונתן', who: 'בן 9. שואל את השאלות שמניעות את הסיפור, ובסוף מבין שכל האנשים בסיפור הם המשפחה שלו.', ages: [
+          { card: 'assets/characters/yonatan-9/', img: 'assets/characters/yonatan-9/yonatan-portrait.jpg', age: '9', when: 'היום' } ] } ] },
+    ],
+  },
+
   elements: {
     label: 'דמויות, לוקיישנים ורפרנסים',
     sections: [
@@ -517,6 +588,7 @@ const PROJECT = {
   <div class="pane" id="p-home" role="tabpanel"></div>
   <div class="pane" id="p-synopsis" role="tabpanel" hidden><iframe id="syn-frame" title="סינופסיס" style="display:block;width:100%;border:0;min-height:80vh;margin:24px 0"></iframe></div>
   <div class="pane" id="p-seehear" role="tabpanel" hidden></div>
+  <div class="pane" id="p-family" role="tabpanel" hidden></div>
   <div class="pane" id="p-fixes" role="tabpanel" hidden></div>
   <div class="pane" id="p-elements" role="tabpanel" hidden></div>
   <footer id="foot"></footer>
@@ -546,6 +618,7 @@ const PROJECT = {
     { id: 'seehear', label: 'רואים שומעים', desc: 'הטבלה של הסרט: מה רואים, קריינות והערות לכל סצנה.' },
     { id: 'synopsis', label: P.scriptFile.label, desc: P.scriptFile.desc, stat: P.scriptFile.stat },
     { id: 'elements', label: P.elements.label, desc: 'כל מה שהסרט בנוי ממנו, עם התמונות המאושרות.' },
+    { id: 'family', label: P.family.label, desc: 'מי זה כל אחד, ליד התמונה שלו בכל גיל, ואיך כולם קשורים.' },
     { id: 'fixes', label: 'תיקונים', desc: 'צ׳ק ליסט תיקונים, מסודר לפי סבבים.' },
   ];
 
@@ -587,9 +660,10 @@ const PROJECT = {
     check: '<path d="m3 7 2 2 4-4"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>',
     people: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
     pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+    tree: '<circle cx="12" cy="4.5" r="2.5"/><circle cx="5.5" cy="19.5" r="2.5"/><circle cx="18.5" cy="19.5" r="2.5"/><path d="M12 7v5M5.5 17v-3a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3"/>',
     image: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',
   };
-  var TILE_ICONS = { script: ['file'], synopsis: ['file'], seehear: ['eye', 'sound'], fixes: ['check'], elements: ['people', 'pin', 'image'] };
+  var TILE_ICONS = { script: ['file'], synopsis: ['file'], seehear: ['eye', 'sound'], fixes: ['check'], elements: ['people', 'pin', 'image'], family: ['tree'] };
   function tileTop(id, num) {
     var icons = (TILE_ICONS[id] || []).map(function (k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + I[k] + '</svg>'; }).join('');
     return '<span class="tile-top"><span class="tile-ic">' + icons + '</span><span class="i">0' + num + '</span></span>';
@@ -611,9 +685,32 @@ const PROJECT = {
     set('synopsis', P.scriptFile.stat);
     set('fixes', P.rounds.length + ' סבבים · בוצעו ' + did + ' מתוך ' + all);
     set('elements', P.elements.sections.map(function (s) { return s.cards.length + ' ' + s.title; }).join(' · '));
+    var fp = 0, fa = 0; P.family.gens.forEach(function (g) { (g.people || []).forEach(function (x) { fp++; fa += x.ages.length; }); });
+    set('family', fp + ' אנשים · ' + fa + ' תמונות');
   }
 
   /* ---------- תמונה ---------- */
+
+  /* ---------- עץ משפחה ---------- */
+  function renderFamily() {
+    function ltrNums(h) { return h.replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }); }
+    var F = P.family;
+    function person(x) {
+      var ages = x.ages.map(function (a) {
+        return '<figure class="ft-age"><a href="' + esc(a.img) + '" data-lb><img loading="lazy" src="' + esc(a.img) + '" alt="' + esc(x.name + (a.age ? ' · ' + a.age : '')) + '"></a>' +
+          '<figcaption>' + (a.age ? '<b>' + ltrNums(esc(a.age)) + '</b>' : '') + '<span>' + ltrNums(esc(a.when)) + '</span></figcaption></figure>';
+      }).join('');
+      return '<div class="ft-p' + (x.side ? ' side' : '') + (x.dashed || x.side ? ' dashed' : '') + '"><h3>' + esc(x.name) + '</h3><p>' + esc(x.who) + '</p>' + (ages ? '<div class="ft-ages">' + ages + '</div>' : '') + '</div>';
+    }
+    var gens = F.gens.map(function (g, i) {
+      var link = i ? '<div class="ft-link"><span>' + esc(g.link || '') + '</span></div>' : '';
+      if (g.gap) return '<div class="ft-link"><span></span></div><div class="ft-gap">' + esc(g.gap) + '</div>';
+      var ppl = g.people.map(person).join(g.couple ? '<span class="ft-knot" aria-label="נשואים">⚭</span>' : '');
+      return link + '<div class="ft-gen"><p class="ft-label">' + esc(g.label) + '</p><div class="ft-row' + (g.couple ? ' couple' : '') + '">' + ppl + '</div></div>';
+    }).join('');
+    $('#p-family').innerHTML = '<section id="family">' + shead(F.label, F.gens.filter(function (g) { return !g.gap; }).length + ' דורות') +
+      '<p class="sintro">' + esc(F.intro) + '</p><div class="ft">' + gens + '</div><p class="ft-thread">📖 ' + esc(F.thread) + '</p></section>';
+  }
   function picture(src, alt, cls) {
     if (!src) return '<span class="' + cls + '"><span class="noimg">תמונה</span></span>';
     return '<a class="' + cls + '" href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(alt) + '"></a>';
@@ -1075,7 +1172,7 @@ const PROJECT = {
   });
 
   /* ---------- הפעלה ---------- */
-  renderHome(); renderSeeHear(); renderFixes(); renderElements(); stats(); loadShared(true);
+  renderHome(); renderSeeHear(); renderFixes(); renderElements(); renderFamily(); stats(); loadShared(true);
   var hash = location.hash.slice(1).split('/');
   show(hash[0] || 'home', hash[1], true);
   window.addEventListener('hashchange', function () { var h = location.hash.slice(1).split('/'); show(h[0] || 'home', h[1], true); });
