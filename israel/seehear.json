@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:24:18.000Z",
+ "updated": "2026-12-14T12:09:01.000Z",
  "chapters": [
   {
    "id": "0",
@@ -31,7 +31,7 @@
      "time": "2026",
      "title": "השאלה",
      "see": "יונתן שואל, וסבא נעצר עם היד על הווילון.",
-     "vo_en": "<b>Yonatan:</b> Saba, have we always lived in Jerusalem?",
+     "vo_en": "<b>Yonatan:</b> Grandpa, have we always lived in Jerusalem?",
      "vo_he": "<b>יונתן:</b> סבא, תמיד גרנו בירושלים?",
      "notes": "",
      "uid": "0.3"
@@ -41,7 +41,7 @@
      "time": "2026",
      "title": "התשובה",
      "see": "סבא מחייך ומתיישב על קצה המיטה. מכאן הקול שלו ממשיך מעל התמונות. פייד.",
-     "vo_en": "<b>Saba:</b> I'm glad you asked. But that question takes us back three thousand years.",
+     "vo_en": "<b>Grandpa:</b> I'm glad you asked. But that question takes us back three thousand years.",
      "vo_he": "<b>סבא:</b> טוב שאתה שואל. אבל השאלה הזאת לוקחת אותנו שלושת אלפים שנה אחורה.",
      "notes": "",
      "uid": "0.4"
@@ -58,8 +58,8 @@
      "time": "בית שני",
      "title": "ירושלים מלמעלה",
      "see": "שוט אוויר רחב ומרשים על ירושלים בימי בית שני, לפי המודל של מוזיאון ישראל: בית המקדש לבן וזהב באמצע הר הבית, החומות, העיר העליונה עם ארמון הורדוס, והעמקים מסביב. אור בוקר. המצלמה מתקרבת לאט.",
-     "vo_en": "<b>Saba:</b> Look, Yonatan. This was Jerusalem when the Temple stood.",
-     "vo_he": "<b>סבא:</b> תסתכל, יונתן. ככה נראתה ירושלים כשבית המקדש עמד.",
+     "vo_en": "<b>Grandpa:</b> Look, Yonatan. This was Jerusalem when the Second Temple stood. Jews lived here a life of faith and family.",
+     "vo_he": "<b>סבא:</b> תסתכל, יונתן. ככה נראתה ירושלים כשבית המקדש השני עמד. היהודים חיו פה חיי דת ומשפחה.",
      "notes": "רפרנס: המודל של ירושלים בימי בית שני ממוזיאון ישראל. יוצרים ממנו הדמיה ולוקחים ממנה רפרנסים.",
      "uid": "1.1"
     },
@@ -68,7 +68,7 @@
      "time": "בית שני",
      "title": "עולי הרגל",
      "see": "עולי רגל מגיעים לעיר ונכנסים בשער החומה: משפחות ברגל, חמורים עמוסים, כמה רוכבים על סוסים, ומישהו מוביל כבש. ילדים רצים ליד ההורים. רוב האנשים יהודים: ציציות בכנפות הבגדים.",
-     "vo_en": "<b>Saba:</b> Three times a year, everyone came up. On foot, on donkeys, singing.",
+     "vo_en": "<b>Grandpa:</b> Three times a year, everyone came up. On foot, on donkeys, singing.",
      "vo_he": "<b>סבא:</b> שלוש פעמים בשנה כולם עלו לכאן. ברגל, על חמורים, ושרו בדרך.",
      "notes": "",
      "uid": "1.2"
@@ -78,7 +78,7 @@
      "time": "בית שני",
      "title": "השוק",
      "see": "בתוך החומות: רחוב אבן במדרגות, חנויות משני הצדדים. דוכני לחם, כדים של שמן, ערמות תבלינים, יונים בכלובים. סוחרים קוראים, אנשים קונים ומתמקחים. רוב האנשים יהודים.",
-     "vo_en": "<b>Saba:</b> The markets were packed. Bread, oil, spices, and so much noise.",
+     "vo_en": "<b>Grandpa:</b> The markets were packed. Bread, oil, spices, and so much noise.",
      "vo_he": "<b>סבא:</b> השווקים היו מלאים. לחם, שמן, תבלינים, והמון רעש.",
      "notes": "",
      "uid": "1.3"
@@ -88,7 +88,7 @@
      "time": "בית שני",
      "title": "המקווה",
      "see": "מקווה חצוב בסלע למרגלות המדרגות הדרומיות של הר הבית. אבא ובן יורדים במדרגות לתוך המים, טובלים, ויוצאים בצד השני. מאחוריהם המדרגות הגדולות שעולות אל המקדש.",
-     "vo_en": "<b>Saba:</b> Before going up to the Temple, everyone dipped in the mikveh.",
+     "vo_en": "<b>Grandpa:</b> Before going up to the Temple, everyone dipped in the mikveh.",
      "vo_he": "<b>סבא:</b> ולפני שעלו לבית המקדש, כולם טבלו במקווה.",
      "notes": "אפשר במקום זה הקרבת קורבן.",
      "uid": "1.4"
@@ -98,7 +98,7 @@
      "time": "בית שני",
      "title": "נכנסת שבת",
      "see": "שקיעה. כוהן עומד בפינה הגבוהה של הר הבית ותוקע בחצוצרה, והעיר נרגעת. קאט לבית אבן קטן: אמא מדליקה נרות שמן מחרס, והמשפחה סביב שולחן עם לחם. ילד בגיל של יונתן מסתכל על האור. רגע שקט וחם.",
-     "vo_en": "<b>Saba:</b> On Friday, a trumpet blew from the Temple, and every home lit Shabbat lights. Like Ima.",
+     "vo_en": "<b>Grandpa:</b> On Friday, a trumpet blew from the Temple, and every home lit Shabbat lights. Like Ima.",
      "vo_he": "<b>סבא:</b> ביום שישי תקעו בחצוצרה מבית המקדש, ובכל בית הדליקו נרות שבת. בדיוק כמו אמא.",
      "notes": "רפרנס: הסרט של השבת, שם עשינו משהו דומה. כאן יוצרים משהו קצת שונה.",
      "uid": "1.5"
@@ -108,7 +108,7 @@
      "time": "70 לספירה",
      "title": "החורבן",
      "see": "לילה. חיילים רומאים בתוך העיר, ובית המקדש עולה באש. בלי אלימות גרפית: אש, עשן, צלליות.",
-     "vo_en": "<b>Saba:</b> Then the Romans came, and burned the Temple.",
+     "vo_en": "<b>Grandpa:</b> Then the Romans came, and burned the Temple.",
      "vo_he": "<b>סבא:</b> ואז באו הרומאים ושרפו את בית המקדש.",
      "notes": "",
      "uid": "1.6"
@@ -118,8 +118,8 @@
      "time": "70 לספירה",
      "title": "הגלות",
      "see": "יהודים יוצאים דרך שער החומה, חלקם בשלשלאות. ילד מסתכל אחורה על העשן שעולה מהעיר.",
-     "vo_en": "<b>Saba:</b> Many were taken far away. But we never forgot Jerusalem.",
-     "vo_he": "<b>סבא:</b> רבים נלקחו רחוק. אבל את ירושלים לא שכחנו אף פעם.",
+     "vo_en": "<b>Grandpa:</b> The Jews were forced to leave Jerusalem, and to build their lives anew all over the world.",
+     "vo_he": "<b>סבא:</b> היהודים נאלצו לעזוב את ירושלים ולמצוא את עצמם מחדש ברחבי העולם.",
      "notes": "",
      "uid": "1.7"
     },
@@ -128,7 +128,7 @@
      "time": "2026",
      "title": "בחדר",
      "see": "חזרה לחדר. יונתן שואל. סבא מתרגש קצת מהשאלה, כי הוא עומד לספר על המשפחה שלו. יונתן לא מבין למה.",
-     "vo_en": "<b>Yonatan:</b> But Saba, if they left Jerusalem, how do we live here today?",
+     "vo_en": "<b>Yonatan:</b> But Grandpa, if they left Jerusalem, how do we live here today?",
      "vo_he": "<b>יונתן:</b> אבל סבא, אם הם עזבו את ירושלים, איך אנחנו גרים פה היום?",
      "notes": "",
      "uid": "1.8"
