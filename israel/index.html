@@ -146,6 +146,8 @@ section{padding-top:48px}
 #seehear tr:last-child td{border-bottom:0}
 #seehear td.n{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:19px;width:44px}
 #seehear td[data-k="time"]{white-space:nowrap;font-family:var(--f-mono);font-size:12.5px;width:120px}
+#seehear td[data-k="sec"],#seehear th.sec{white-space:nowrap;font-family:var(--f-mono);font-size:12.5px;width:56px;text-align:center}
+@media (max-width:760px){#seehear tbody tr[data-id] td[data-k="sec"]{grid-column:1/-1;margin-top:6px;text-align:start}#seehear tbody tr[data-id] td[data-k="sec"]::before{content:"שניות"}#seehear tbody tr[data-id] td[data-k="sec"]:empty{display:none}}
 #seehear td[data-k="title"]{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:16px;letter-spacing:.02em;width:130px}
 #seehear td.en{direction:ltr;text-align:left}
 #seehear td.notes{position:relative;min-width:210px;width:18%;padding:0;font-size:14.5px;border-inline-start:1px solid var(--edge-soft)}
@@ -192,6 +194,10 @@ section{padding-top:48px}
 .ch-tag{font-family:var(--f-mono);font-size:11px;line-height:1.5;border:1px solid var(--faint);border-radius:var(--r-xs);padding:0 7px;word-spacing:-.32em}
 .ch-tag.cut{background:var(--faint);color:#fff}
 .ch-tag.optional{border-style:dashed;color:var(--faint)}
+.ch.room{background:#EEF4FA;border-inline-start:4px solid #1E5A8A}
+.ch.room .ch-head:hover{background:#E3EDF7}
+.ch.room .ch-n,.ch.room .ch-title{color:#1E5A8A}
+.ch-tag.room{background:#1E5A8A;border-color:#1E5A8A;color:#fff}
 .ch.dim .ch-n,.ch.dim .ch-title,.ch.dim .ch-sub,.ch.dim .ch-meta,.ch.dim .ch-chev,.ch.dim .tw{opacity:.5}
 .ch .tw{border:0;border-top:1px solid var(--edge);border-radius:0}
 #seehear td.dn,#seehear th.dn{width:60px;text-align:center}
@@ -401,6 +407,8 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
    images    נתיב יחסי לקובץ הזה. בלי תמונה מוצג מקום ריק.
    chapters  רואים שומעים מחולק לפרקים, וכל פרק מחזיק את השוטים שלו ב-scenes. הכול נפתח סגור.
    status    בפרק: 'cut' (ירד) או 'optional' (אופציונלי). הפרק מקבל תגית וטקסט חלש יותר.
+   kind      בפרק: 'room' = חלק בחדר (סבא אליהו ויונתן), בכחול. כל חזרה לחדר היא חלק נפרד ולא שוט בתוך פרק (חוק מ-15.12.2026).
+             מזהה של מעבר: מ<מספר הפרק שלפניו>, והשוטים שלו מ1.1, מ1.2... tag: הטקסט בתגית (ברירת מחדל: מעבר).
    notes     הערה התחלתית לשוט. הערה שנכתבת בדשבורד נשמרת בדפדפן וגוברת עליה.
    gap       הפס שבין סצנה לבאה, למשל כמה שנים עברו. אפשר להשמיט.
    ready/done סימון התחלתי של "מוכן" ו"בוצע". סימון בדפדפן גובר עליו.
@@ -423,7 +431,7 @@ const PROJECT = {
   },
 
   seeHear: {
-    intro: 'פותחים פרק כדי לראות את השוטים שלו. פרקים 0 ו-1 בטיוטה: הקריינות בקול של סבא, והזמן מחושב ממנה (2 מילים לשנייה). ✏️ ליד מספר השוט עורך את השוט הזה בלבד, ו-💬 פותח הערות עליו. "עריכת כל הטבלה" היא להוספה ולמחיקה של שוטים.',
+    intro: 'פותחים פרק כדי לראות את השוטים שלו. החלקים בכחול הם החדר של סבא ויונתן: כל חזרה לחדר היא חלק נפרד, מעבר בין פרק לפרק. פרקים 0 עד 2 בטיוטה: הקריינות בקול של סבא, והזמן מחושב ממנה (2 מילים לשנייה). ✏️ ליד מספר השוט עורך את השוט הזה בלבד, ו-💬 פותח הערות עליו. "עריכת כל הטבלה" היא להוספה ולמחיקה של שוטים.',
     timeLabel: 'שנה',
     titleLabel: 'שוט',
     columns: [
@@ -433,7 +441,7 @@ const PROJECT = {
       { k: 'notes', label: 'הערות', notes: true },
     ],
     chapters: [
-      { id: '0', title: 'המסגרת: החדר', sub: 'ירושלים · היום, לילה · טיוטה 1', scenes: [
+      { id: '0', kind: 'room', tag: 'פתיחה', title: 'המסגרת: החדר', sub: 'ירושלים · היום, לילה · טיוטה 1', scenes: [
         { id: "0.1", time: "2026", title: "ירושלים בלילה", see: "שוט אוויר מלמעלה על ירושלים בחושך. כל האורות דולקים, העיר יפה ומוארת, והחומות מוארות באמצע.", vo_en: "—", vo_he: "—", notes: "בלי מוזיקה. רק אמביאנס של עיר בלילה מגובה: רוח, רחש תנועה רחוק. <b>קאט</b> ישר לחדר, בלי כניסה דרך החלון." },
         { id: "0.2", time: "2026", title: "החדר", see: "חדר של ילד בן 9 היום, קצת מבולגן: מחשב על השולחן, פוסטרים, סקייטבורד בפינה, בגדים על הכיסא. על המדף סידור ותנ״ך לילדים, וכיפה סרוגה על השולחן (ממלכתי-דתי). סבא אליהו (85) סוגר את הווילון, ולפני שהוא נסגר רואים מהחלון את אורות ירושלים של היום. יונתן (9) במיטה, בפיג׳מה, ומסתכל על סבא.", vo_en: "—", vo_he: "—", notes: "הבית בקטמון: לשם יושבו המפונים מהרובע היהודי ב-1948. מהחלון שם רואים את אורות העיר, אבל כנראה לא את החומות." },
         { id: "0.3", time: "2026", title: "השאלה", see: "יונתן שואל, וסבא נעצר עם היד על הווילון.", vo_en: "<b>Yonatan:</b> Grandpa, have we always lived in Jerusalem?", vo_he: "<b>יונתן:</b> סבא, תמיד גרנו בירושלים?", notes: "" },
@@ -447,15 +455,34 @@ const PROJECT = {
         { id: "1.5", time: "בית שני", title: "נכנסת שבת", see: "שקיעה. כוהן עומד בפינה הגבוהה של הר הבית ותוקע בחצוצרה, והעיר נרגעת. קאט לבית אבן קטן: אמא מדליקה נרות שמן מחרס, והמשפחה סביב שולחן עם לחם. ילד בגיל של יונתן מסתכל על האור. רגע שקט וחם.", vo_en: "<b>Grandpa:</b> On Friday, a trumpet blew from the Temple, and every home lit Shabbat lights. Like Ima.", vo_he: "<b>סבא:</b> ביום שישי תקעו בחצוצרה מבית המקדש, ובכל בית הדליקו נרות שבת. בדיוק כמו אמא.", notes: "כוהן תקע מפינת הר הבית בכניסת השבת וביציאתה (יוסף בן מתתיהו). שם נמצאה אבן עם הכתובת \"לבית התקיעה\". נרות שבת בימי בית שני היו נרות שמן.<br>רפרנס: סצנת השבת מ-One Table Across Time, בבימוי אחר. התקיעה היא אפקט קול, לא מוזיקה." },
         { id: "1.6", time: "70 לספירה", title: "החורבן", see: "לילה. חיילים רומאים בתוך העיר, ובית המקדש עולה באש. בלי אלימות גרפית: אש, עשן, צלליות.", vo_en: "<b>Grandpa:</b> Then the Romans came, and burned the Temple.", vo_he: "<b>סבא:</b> ואז באו הרומאים ושרפו את בית המקדש.", notes: "" },
         { id: "1.7", time: "70 לספירה", title: "הגלות", see: "יהודים יוצאים דרך שער החומה, חלקם בשלשלאות. ילד מסתכל אחורה על העשן שעולה מהעיר.", vo_en: "<b>Grandpa:</b> Many were taken far away. But we never forgot Jerusalem.", vo_he: "<b>סבא:</b> רבים נלקחו רחוק. אבל את ירושלים לא שכחנו אף פעם.", notes: "\"רבים נלקחו\" ולא \"כולם גורשו\": יהודים המשיכו לחיות בגליל. האיסור לגור בירושלים עצמה בא אחרי מרד בר כוכבא (135).<br>\"את ירושלים לא שכחנו\" הוא המשפט החוזר של סבא בכל הסרט." },
-        { id: "1.8", time: "2026", title: "בחדר", see: "חזרה לחדר. יונתן שואל. סבא מתרגש קצת מהשאלה, כי הוא עומד לספר על המשפחה שלו. יונתן לא מבין למה.", vo_en: "<b>Yonatan:</b> But Grandpa, if they left Jerusalem, how do we live here today?", vo_he: "<b>יונתן:</b> אבל סבא, אם הם עזבו את ירושלים, איך אנחנו גרים פה היום?", notes: "מכאן ממשיכים לפרק 2 (נתן)." },
       ] },
-      { id: '2', title: 'נתן: מהגולה עד החורבה', sub: 'שקלוב ← צפת ← ירושלים · 1808–1864 · פיילוט', scenes: [] },
+      { id: 'מ1', kind: 'room', title: 'בחדר: השאלה השנייה', sub: 'היום, לילה · מעבר מפרק 1 לפרק 2', scenes: [
+        { id: "מ1.1", time: "2026", title: "השאלה השנייה", see: "חזרה לחדר. יונתן שואל. סבא מתרגש קצת מהשאלה, כי הוא עומד לספר על המשפחה שלו. יונתן לא מבין למה.", vo_en: "<b>Yonatan:</b> But Grandpa, if they left Jerusalem, how do we live here today?<br><b>Grandpa:</b> That's a long story. It begins far from here, with a boy named Natan.", vo_he: "<b>יונתן:</b> אבל סבא, אם הם עזבו את ירושלים, איך אנחנו גרים פה היום?<br><b>סבא:</b> זה סיפור ארוך. הוא מתחיל רחוק מכאן, עם נער אחד, שקראו לו נתן.", notes: "מכאן ממשיכים לפרק 2 (נתן)." },
+      ] },
+      { id: '2', title: 'נתן: מהגולה עד החורבה', sub: 'שקלוב ← צפת ← ירושלים · 1808–1864 · טיוטה 1', scenes: [
+        {"id": "2.1", "time": "1808", "sec": "4", "title": "שקלוב", "see": "שוט אווירי ממבט של רחפן עם dolly in מעל המקום בו הסיפור מתרחש  - <br>ערב חורף. שקלוב מכוסה שלג: בתי עץ נמוכים, כיכר השוק, ובית הכנסת הגדול מאבן לבנה. אורות צהובים בחלונות.", "vo_en": "<b>Grandpa:</b> Natan was seventeen, and his family had a good life here.", "vo_he": "<b>סבא:</b> נתן היה בן 17, ולמשפחה שלו היו כאן חיים טובים.", "notes": "שקלוב: עיר מסחר עשירה תחת שלטון רוסי, שני ירידים בשנה, מרכז של דפוס עברי (מחקר תחנה 2, A). הלבוש לפי חלק I במחקר."},
+        {"id": "2.2", "time": "1808", "sec": "3", "title": "הרחוב בשלג", "see": "שלג כבד בחוץ. נתן (17), בכובע פרווה ומעיל עם צווארון פרווה, הולך מהר עם ספר תחת הזרוע ברחוב של בתי עץ נמוכים, עם גגות קרשים וגדרות כלונסאות. הוא נכנס לאחד הבתים, בית עץ כמו כל השאר ברחוב, ודופק את השלג מהמגפיים.", "vo_en": "—", "vo_he": "—", "notes": "לפי המחקר (תחנה 2, A): רוב שקלוב הייתה בתי עץ נמוכים עם גגות קרשים או קש וגדרות כלונסאות, ומבני אבן היו מעטים. הבית של המשפחה נראה כמו של השכנים ולא בולט.<br>סאונד: רוח, שלג שנדרס, צעדים. בלי מוזיקה."},
+        {"id": "2.3", "time": "1808", "sec": "5", "title": "הכניסה", "see": "נתן נכנס לבית, תולה את המעיל על וו ליד הדלת, הולך לאורך המסדרון ופותח את הדלת של חדר הלימוד של אבא שלו.", "vo_en": "—", "vo_he": "—", "notes": ""},
+        {"id": "2.4", "time": "1808", "sec": "", "title": "הארגזים", "see": "נתן נמצא בחזית הדלת עם חצי דלת פתוחה <br>מתחיל ב behind the soulders מאחורי נתן ורואים את האבא מביט אל נתן תוך כדי שהוא מתחיל לדבר ובזמן שהאבא אורז את אחד סיפרי התורה", "vo_en": "<b>Natan</b> <i>(in amazement)</i><b>:</b> Dad, why are you packing the holy books?<br><b>Shmuel</b> <i>(full of pride)</i><b>:</b> We're moving to Jerusalem, to the land of our fathers.", "vo_he": "<b>נתן</b> <i>(בהשתאות)</i><b>:</b> אבא, למה אתה אורז את ספרי הקודש?<br><b>שמואל</b> <i>(מלא גאווה)</i><b>:</b> אנחנו עוברים לירושלים, לארץ אבותינו.", "notes": ""},
+        {"id": "2.5", "time": "1808", "sec": "", "title": "ירושלים?", "see": "נתן לא זז. הוא נכנס צעד לתוך החדר, מול אבא שלו והארגזים.", "vo_en": "<b>Natan:</b> Dad, I've heard there are plagues there, and life is hard. Here we have a home, honor, Torah. I don't want to leave.", "vo_he": "<b>נתן:</b> אבא, שמעתי שיש שם מגפות והחיים שם קשים. כאן יש לנו בית, כבוד, תורה. אני לא רוצה לעזוב.", "notes": ""},
+        {"id": "2.6", "time": "1808", "sec": "", "title": "בגלות", "see": "שמואל עוצר. הוא ניגש לנתן ומניח לו את הידיים על הכתפיים. מבט סביב החדר החם: הספרים, הנרות, תנור האריחים.", "vo_en": "<b>Shmuel:</b> This room is warm and pleasant, and everyone respects us. <i>(beat)</i> And still, we are in exile.", "vo_he": "<b>שמואל:</b> החדר הזה חם ונעים, וכולם מכבדים אותנו. <i>(רגע)</i> ובכל זאת, אנחנו בגלות.", "notes": ""},
+        {"id": "2.7", "time": "1808", "sec": "", "title": "התורה השלמה", "see": "שמואל מצביע על כרך סדר זרעים הפתוח על השולחן. נתן מסתכל על הדף, ואחר כך על אבא שלו.", "vo_en": "<b>Shmuel:</b> All these years we've studied how to keep the commandments, and not one of them can be kept here.<br><b>Natan:</b> And how exactly will we get there, Dad?", "vo_he": "<b>שמואל:</b> כל השנים אנחנו לומדים לקיים מצוות, ואת אף אחת מהן אי אפשר לקיים כאן. <br><b>נתן:</b> ואיך בדיוק נגיע לשם, אבא?", "notes": "מצוות התלויות בארץ היו מניע מרכזי של הפרושים, תלמידי הגר\"א. היציאה בחורף מתאימה: הקבוצה הראשונה הגיעה לארץ באלול תקס\"ח (1808)."},
+        {"id": "2.8", "time": "1808–1809", "sec": "20", "title": "מונטאז׳ המסע", "see": "קאט חד מהבית למונטאז׳ של המסע. בכל שוט הם במקום אחר, עם כלי תחבורה או צורת מסע אחרת, לפי המקום:<br>1. שקלוב, שלג: יוצאים בקיביטקה, מזחלת מכוסה עם שלושה סוסים.<br>2. האימפריה הרוסית, אביב ובוץ: עגלות מכוסות תקועות בדרך עפר, ונתן דוחף.<br>3. נהר: מעבורת שטוחה חוצה עם העגלה והסוסים.<br>4. הערבה: הולכים ברגל ליד העגלה, מרחב ריק בלי עצים.<br>5. קושטא: מחכים בנמל עם החבילות, כיפות וצריחים ברקע.<br>6. בים, בין האיים היווניים: ספינת מפרש, המשפחה על הסיפון ברוח.<br>7. עכו: סירה קטנה מורידה אותם לחוף. נתן ושמואל רואים את הארץ בפעם הראשונה ומסתכלים זה על זה: מבט של תקווה ושל הצלחה משותפת, חיוך קטן.<br>8. הגליל: ברגל ועל חמורים בשבילי ההרים, בדרך לצפת.<br>בין השוטים: מפה תקופתית בדיו על נייר ישן, וקו המסלול מתקדם עליה מתחנה לתחנה.", "vo_en": "<b>Grandpa:</b> They traveled for more than a year. In hard conditions, and all along the way they never gave up on reaching the Land of Israel.", "vo_he": "<b>סבא:</b> הם נסעו יותר משנה. בתנאים קשים, ולכל האורך לא ויתרו כדי להגיע לארץ ישראל.", "notes": "מונטאז׳ של כ-20 שניות. כלי התחבורה לפי המחקר: קיביטקה ועגלות מכוסות ביבשה, מעבורות על הנהרות, ספינת מפרש של ספנים יוונים-עות׳מאנים, סירות קטנות לחוף בעכו, ושיירת בהמות בגליל (מחקר C ו-D).<br>המבט בחוף סוגר את הוויכוח מהבית בשקלוב.<br>אפקט מפה: נקודות המסלול לפי הטאב \"מפת המסע\" (תחנות 1–7).<br>המסע ארך כ-15 חודשים ולווה ברעב. לפי רוב המקורות הספינות הגיעו לעכו; לפי מקור עברי אחד, הקבוצה הראשונה נחתה בחיפה. לבדוק לפני שמחליטים."},
+        {"id": "2.9", "time": "1812–1836", "sec": "", "title": "משפחה בצפת", "see": "המשך המונטאז׳ של המסע, בקצב קצת יותר איטי. בלי חתונה: ישר לבית אבן בצפת. נתן ולידו שיינדל, וילדים מתרוצצים סביבם בבית.", "vo_en": "<b>Grandpa:</b> In Safed, they were finally able to raise a family.", "vo_he": "<b>סבא:</b> בצפת, סוף סוף, הם זכו להקים משפחה.", "notes": "החתונה לא מוצגת: קופצים ישר למשפחה. הגילים לפי טבלת הדמויות: נתן נולד בערך ב-1791, שיינדל בערך ב-1795. הילדים בלי שמות, נולדים בצפת."},
+        {"id": "2.10", "time": "1837", "sec": "", "title": "לירושלים", "see": "קאט. שוב בדרך, אבל הפעם לירושלים. כמה משפחות ניצולות בשיירה בשבילי ההרים: על חמורים וברגל, עם הציוד הדל שהצליחו לחלץ. נתן (46), שיינדל והילדים ביניהם. תוך כדי ההליכה אחד הילדים שואל את נתן לאן הם הולכים, ונתן עונה לו. על מפת המסע הקו ממשיך מצפת לירושלים.", "vo_en": "<b>Grandpa:</b> But their journey did not end there, because of an earthquake that struck Safed.<br><b>Child:</b> Dad, where are we going?<br><b>Natan:</b> To Jerusalem.", "vo_he": "<b>סבא:</b> אבל המסע שלהם לא נגמר שם, עקב רעידת אדמה שהתרחשה בצפת.<br><b>ילד:</b> אבא, לאן אנחנו הולכים?<br><b>נתן:</b> לירושלים.", "notes": "את הרעידה לא רואים: רק הקריינות מספרת עליה. 1 בינואר 1837, כאלפיים יהודים נהרגו (מחקר F).<br>איך הגיעו: לא מצאתי תיעוד של הדרך עצמה. בארץ ישראל של אז לא היו דרכים לעגלות (הכביש הראשון, יפו–ירושלים, נסלל ב-1869), ולכן נסעו בשיירות על חמורים ופרדות וברגל, כמה ימים בדרך ההרים.<br>רוב הפרושים שניצלו עברו לירושלים, והקהילה שלהם שם גדלה. אשכנזים נכנסו לירושלים בזהירות בגלל החובות הישנים, וחלקם התחפשו לספרדים (ויקיפדיה, Perushim)."},
+        {"id": "2.11", "time": "1864", "sec": "", "title": "בדרך לבית הכנסת", "see": "שוט אחד מהיר. יום החנוכה של בית הכנסת. סמטאות הרובע היהודי בירושלים, אנשים זורמים לבית הכנסת בבגדי חג. נתן (73) הולך עם שיינדל, הילדים שכבר גדלו והנכדים. בקצה הסמטה מופיעה הכיפה הגדולה, ובית הכנסת כבר בנוי. נכד קטן מושך את נתן ביד ושואל, ונתן עונה בלי לעצור. הם נכנסים יחד עם הקהל.", "vo_en": "<b>Grandson:</b> Zeide, why do they call it the Ruin, if it's so beautiful?<br><b>Natan:</b> Because for more than a hundred years, it was a ruin. Until we built it again.", "vo_he": "<b>הנכד:</b> זיידע, למה קוראים לו \"החורבה\" אם הוא כל כך יפה?<br><b>נתן:</b> כי יותר ממאה שנה הוא היה הרוס. עד שבנינו אותו מחדש.", "notes": "את ההריסה לא מראים: בית הכנסת כבר בנוי, והדיאלוג מספר שהם בנו אותו.<br>\"זיידע\" (סבא ביידיש) ולא \"סבא\", כדי שלא יתבלבל עם סבא אליהו שמספר את הסיפור.<br>עובדות: החצר נשרפה ב-1720/21. הקהילה של הפרושים בנתה אותה מחדש ב-1855–1864, והחנוכה הייתה באלול תרכ\"ד (ספטמבר 1864), בשם \"בית יעקב\" (מחקר G). שיינדל בת כ-69. לפי הסינופסיס נתן מחזיק כאן את הסידור (עדיין לבדיקה)."},
+      ] },
+      { id: 'מ2', kind: 'room', title: 'בחדר: היו הראשונים?', sub: 'היום, לילה · מעבר מפרק 2 לפרק 3 · לבדיקה', scenes: [] },
       { id: '3', title: 'העליות והבריטים', sub: '1882–1945', scenes: [] },
+      { id: 'מ3', kind: 'room', title: 'בחדר: עוצרים ברגע הכי קשה', sub: 'היום, לילה · מעבר מפרק 3 לפרק 4', scenes: [] },
       { id: '4', title: 'המרד: עתלית', sub: 'אוקטובר 1945', scenes: [] },
       { id: '5', title: 'ההכרזה והרובע', sub: '1947–1949', scenes: [] },
+      { id: 'מ5', kind: 'room', title: 'בחדר: סבא מנסה לסיים', sub: 'היום, לילה · מעבר מפרק 5 לפרק 6', scenes: [] },
       { id: '6', title: 'גלי העלייה', sub: '1949–1964', scenes: [] },
+      { id: 'מ6', kind: 'room', title: 'בחדר: הגילוי הראשון', sub: 'היום, לילה · מעבר מפרק 6 לפרק 7', scenes: [] },
       { id: '7', title: 'ששת הימים', sub: '1967', scenes: [] },
       { id: '8', title: 'בונים מחדש', sub: '1967–2010', scenes: [] },
+      { id: 'מ8', kind: 'room', title: 'בחדר: השאלה האחרונה והגילוי', sub: 'היום, לילה · מעבר מפרק 8 לפרק 9', scenes: [] },
       { id: '9', title: 'התמונה האחרונה', sub: 'היום, יום שישי', scenes: [] },
     ],
   },
@@ -792,7 +819,7 @@ const PROJECT = {
   function voSecs(list, k) { return list.reduce(function (a, s) { return a + voWords(s[k]) / WPS; }, 0); }
   function voBadge(list) { var en = voSecs(list, 'vo_en'), he = voSecs(list, 'vo_he'); return (en || he) ? 'EN ' + fmtSec(en) + ' · HE ' + fmtSec(he) : ''; }
   function shRows(ch, notes) {
-    var span = 4 + SH.columns.length, rows = '';
+    var span = 5 + SH.columns.length, rows = '';
     var addRow = editing ? '<tr class="addrow"><td colspan="' + span + '"><button type="button" class="sh-add" data-ch="' + esc(ch.id) + '">＋ הוסף שוט</button></td></tr>' : '';
     if (!ch.scenes.length) return (editing ? '' : '<tr><td class="ch-empty" colspan="' + span + '">עוד אין שוטים בפרק הזה.</td></tr>') + addRow;
     ch.scenes.forEach(function (s, i) {
@@ -800,7 +827,7 @@ const PROJECT = {
       var ce = re ? ' class="ce" contenteditable="true"' : '';
       var rowBtns = editing ? '' : mine ? '<span class="row-tools"><button type="button" class="pri" data-row="save">💾 שמור</button><button type="button" data-row="cancel">ביטול</button></span>' : '<button type="button" class="row-edit" data-row="edit" title="ערוך את השוט הזה" aria-label="ערוך את שוט ' + esc(s.id) + '">✏️</button>';
       rows += '<tr' + (mine ? ' class="rowedit"' : '') + ' data-id="' + esc(s.id) + '" data-uid="' + esc(u) + '" data-idx="' + i + '"><td class="dn">' + (editing ? '<button type="button" class="sh-del" title="מחק שוט" aria-label="מחק שוט">✕</button>' : '<button type="button" class="ck" aria-pressed="false" aria-label="סמן כמוכן"></button>') + '</td>' +
-        '<td class="n' + (editing ? ' ce" contenteditable="true"' : '"') + ' data-k="id">' + esc(s.id) + rowBtns + '</td><td data-k="time"' + ce + '>' + (s.time || '') + '</td><td data-k="title"' + ce + '>' + (s.title || '') + '</td>'.replace('</td>', re || !voBadge([s]) ? '</td>' : '<span class="vo-t" title="זמן קריינות לפי 2 מילים לשנייה">' + voBadge([s]) + '</span></td>') +
+        '<td class="n' + (editing ? ' ce" contenteditable="true"' : '"') + ' data-k="id">' + esc(s.id) + rowBtns + '</td><td data-k="time"' + ce + '>' + (s.time || '') + '</td><td data-k="sec"' + ce + '>' + (s.sec || '') + '</td><td data-k="title"' + ce + '>' + (s.title || '') + '</td>'.replace('</td>', re || !voBadge([s]) ? '</td>' : '<span class="vo-t" title="זמן קריינות לפי 2 מילים לשנייה">' + voBadge([s]) + '</span></td>') +
         SH.columns.map(function (c) {
           if (c.notes) return '<td data-k="' + c.k + '" class="notes"><textarea class="note-in" rows="1" dir="auto" placeholder="כתוב הערה" aria-label="הערה לשוט ' + esc(s.id) + '">' + esc(noteOf(s, notes)) + '</textarea><span class="note-state" aria-live="polite"></span></td>';
           if (re) return '<td data-k="' + c.k + '"' + (c.en ? ' dir="ltr" class="en ce"' : ' class="ce"') + ' contenteditable="true">' + (s[c.k] || '') + '</td>';
@@ -814,11 +841,15 @@ const PROJECT = {
   var editing = false, editRow = null, remoteSha = null, openChs = {}, shBound = false;
   function applyShared(d) {
     if (!d || !Array.isArray(d.chapters)) return;
+    var order = [];
     d.chapters.forEach(function (rc) {
       var ch = SH.chapters.filter(function (c) { return c.id === rc.id; })[0];
-      if (!ch) { SH.chapters.push(rc); return; }
-      if (rc.title) ch.title = rc.title; if (rc.sub != null) ch.sub = rc.sub; ch.scenes = rc.scenes || [];
+      if (!ch) { order.push(rc); return; }
+      if (rc.title) ch.title = rc.title; if (rc.sub != null) ch.sub = rc.sub; if (rc.kind) ch.kind = rc.kind; if (rc.tag) ch.tag = rc.tag; ch.scenes = rc.scenes || [];
+      order.push(ch);
     });
+    SH.chapters.forEach(function (c) { if (order.indexOf(c) < 0) order.push(c); });
+    SH.chapters = order;
     SHOTS = SH.chapters.reduce(function (a, c) { return a.concat(c.scenes); }, []);
   }
   function shState(msg) { var el = shEl && $('.sh-state', shEl); if (el) el.textContent = msg; }
@@ -846,7 +877,7 @@ const PROJECT = {
     SHOTS = SH.chapters.reduce(function (a, c) { return a.concat(c.scenes); }, []);
     return sharedData();
   }
-  function sharedData() { return { updated: new Date().toISOString(), chapters: SH.chapters.map(function (c) { return { id: c.id, title: c.title, sub: c.sub, scenes: c.scenes }; }) }; }
+  function sharedData() { return { updated: new Date().toISOString(), chapters: SH.chapters.map(function (c) { var o = { id: c.id, title: c.title, sub: c.sub, scenes: c.scenes }; if (c.kind) o.kind = c.kind; if (c.tag) o.tag = c.tag; return o; }) }; }
   function savedMsg(C) { return C.local ? 'נשמר במחשב ✓ כדי שיופיע גם באוויר: ⬆ דחוף לאוויר (למטה משמאל).' : 'נשמר ✓ כל מי שיפתח את הדשבורד יראה את הגרסה הזאת.'; }
   /* שמירה של שוט אחד: טוענים קודם את הגרסה העדכנית, ומחליפים בה רק את השוט הזה, כדי לא לדרוס שוטים שאחרים ערכו */
   function saveRow(tr) {
@@ -898,9 +929,9 @@ const PROJECT = {
     var notes = savedNotes();
     if (shEl) $$('.ch', shEl).forEach(function (d) { openChs[d.dataset.ch] = d.open; });
     var chapters = SH.chapters.map(function (ch) {
-      return '<details class="ch' + (ch.status ? ' dim' : '') + '" data-ch="' + esc(ch.id) + '"' + (openChs[ch.id] || (editing && ch.scenes.length) ? ' open' : '') + '><summary class="ch-head"><span class="ch-chev" aria-hidden="true">‹</span><span class="ch-n">' + esc(ch.id) + '</span><span class="ch-title">' + esc(ch.title) + '</span>' +
-        (ch.sub ? '<span class="ch-sub">' + esc(ch.sub).replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }) + '</span>' : '') + (ch.status ? '<span class="ch-tag ' + esc(ch.status) + '">' + (ch.status === 'cut' ? 'ירד' : 'אופציונלי') + '</span>' : '') + '<span class="ch-meta"></span></summary>' +
-        '<div class="tw"><table><thead><tr><th class="dn">מוכן</th><th>#</th><th>' + esc(SH.timeLabel) + '</th><th>' + esc(SH.titleLabel) + '</th>' +
+      return '<details class="ch' + (ch.status ? ' dim' : '') + (ch.kind === 'room' ? ' room' : '') + '" data-ch="' + esc(ch.id) + '"' + (openChs[ch.id] || (editing && ch.scenes.length) ? ' open' : '') + '><summary class="ch-head"><span class="ch-chev" aria-hidden="true">‹</span><span class="ch-n">' + esc(ch.id) + '</span><span class="ch-title">' + esc(ch.title) + '</span>' +
+        (ch.sub ? '<span class="ch-sub">' + esc(ch.sub).replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }) + '</span>' : '') + (ch.status ? '<span class="ch-tag ' + esc(ch.status) + '">' + (ch.status === 'cut' ? 'ירד' : 'אופציונלי') + '</span>' : '') + (ch.kind === 'room' ? '<span class="ch-tag room">' + esc(ch.tag || 'מעבר') + '</span>' : '') + '<span class="ch-meta"></span></summary>' +
+        '<div class="tw"><table><thead><tr><th class="dn">מוכן</th><th>#</th><th>' + esc(SH.timeLabel) + '</th><th class="sec">שניות</th><th>' + esc(SH.titleLabel) + '</th>' +
         SH.columns.map(function (c) { return '<th>' + esc(c.label) + '</th>'; }).join('') + '</tr></thead><tbody>' + shRows(ch, notes) + '</tbody></table></div></details>';
     }).join('');
     $('#p-seehear').innerHTML = '<section id="seehear">' + shead('רואים שומעים', (SH.chapters.length === 1 ? 'פרק אחד' : SH.chapters.length + ' פרקים') + ' · ' + SHOTS.length + ' שוטים') + '<p class="sintro">' + SH.intro + '</p>' + (voBadge(SHOTS) ? '<p class="sh-total">זמן קריינות בכל הסרט (2 מילים לשנייה): ' + voBadge(SHOTS) + '</p>' : '') + shTools() + chapters + '</section>';
