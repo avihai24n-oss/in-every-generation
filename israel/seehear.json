@@ -199,8 +199,8 @@
      "time": "1808",
      "title": "הארגזים",
      "see": "נתן נמצא בחזית הדלת עם חצי דלת פתוחה <br>מתחיל ב behind the soulders מאחורי נתן ורואים את האבא מביט אל נתן תוך כדי שהוא מתחיל לדבר ובזמן שהאבא אורז את אחד סיפרי התורה",
-     "vo_en": "<b>Natan</b> <i>(astonished)</i><b>:</b> Dad… why are you packing away the holy books?<br><b>Shmuel</b> <i>(proudly)</i><b>:</b> We're leaving for Jerusalem. For the land of our forefathers.",
-     "vo_he": "<b>נתן</b> <i>(בהשתאות)</i><b>:</b> אבא, למה אתה אורז את ספרי הקודש?<br><b>שמואל</b> <i>(מלא גאווה)</i><b>:</b> אנחנו עוברים לירושלים, לארץ אבותינו.",
+     "vo_en": "<b>Natan</b> <i>(astonished)</i><b>:</b> Dad… why are you packing away the holy books?<br><b>Shmuel</b> <i>(proudly)</i><b>:</b> We're leaving for the Holy Land. The land of our forefathers.",
+     "vo_he": "<b>נתן</b> <i>(בהשתאות)</i><b>:</b> אבא, למה אתה אורז את ספרי הקודש?<br><b>שמואל</b> <i>(מלא גאווה)</i><b>:</b> אנחנו עוברים לארץ הקודש, לארץ אבותינו.",
      "notes": "",
      "id": "2.4",
      "uid": "2.4",
@@ -288,8 +288,20 @@
   {
    "id": "מ2",
    "title": "בחדר: היו הראשונים?",
-   "sub": "היום, לילה · מעבר מפרק 2 לפרק 3 · לבדיקה",
-   "scenes": [],
+   "sub": "היום, לילה · מעבר מפרק 2 לפרק 3",
+   "scenes": [
+    {
+     "id": "מ2.1",
+     "uid": "מ2.1",
+     "time": "2026",
+     "sec": "",
+     "title": "היו הראשונים?",
+     "see": "חוזרים לחדר, לילה. יונתן כבר יושב במיטה, ער לגמרי, הסיפור תפס אותו. סבא יושב על קצה המיטה.",
+     "vo_en": "<b>Yonatan:</b> Grandpa, were Natan and his family the first ones to come back?<br><b>Grandpa:</b> There were always Jews here, Yonatan. But Natan's family were among the first to come back. And after them came tens of thousands more.",
+     "vo_he": "<b>יונתן:</b> סבא, נתן והמשפחה שלו היו הראשונים שחזרו לארץ?<br><b>סבא:</b> יהודים חיו כאן תמיד, יונתן. אבל נתן והמשפחה שלו היו מהראשונים שחזרו. ואחריהם הגיעו עוד עשרות אלפים.",
+     "notes": "שאלה אחת ותשובה אחת, וממשיכים: \"ואחריהם הגיעו עוד עשרות אלפים\" מוביל ישר לפרק 3 (אוניות מול יפו).<br>עובדות: נוכחות יהודית רציפה בארץ (ירושלים, צפת, טבריה, חברון, פקיעין). \"מהראשונים\" ולא \"הראשונים\": חסידים עלו כבר ב-1777. בעלייה הראשונה (1882–1903) הגיעו כ-25–35 אלף, ובשנייה (1904–1914) עוד כ-35–40 אלף.<br>יונתן אומר \"נתן והמשפחה שלו\", לא \"שלנו\": הקשר המשפחתי מתגלה רק בסוף."
+    }
+   ],
    "kind": "room"
   },
   {
