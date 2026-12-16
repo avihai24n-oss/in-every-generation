@@ -414,6 +414,7 @@ window.I18N_EN = {
 "בלי עצי דקל בצפת עצמה (יש בטבריה, לא בהר); בצפת: זיתים, תאנים, גפנים.": "No palm trees in Safed itself (there are some in Tiberias, not on the mountain); in Safed: olive trees, fig trees, grapevines.",
 "בלי צבע כחול על דלתות וקירות (מנהג מאוחר), בלי גלריות אמנים ושלטים.": "No blue paint on doors and walls (a later custom), no artists' galleries or signs.",
 "בן {0}. שואל את השאלות שמניעות את הסיפור, ובסוף מבין שכל האנשים בסיפור הם המשפחה שלו.": "Aged {0}. He asks the questions that drive the story, and at the end realises that everyone in the story is his own family.",
+"בן, אנחנו עוברים לארץ הקודש.": "Son, we're moving to the Holy Land.",
 "בן-גוריון מכריז על המדינה, ויש שמחה ברחובות.": "Ben-Gurion declares the state, and there is joy in the streets.",
 "בנו רוטנברג, הספרייה הלאומית. CC BY {0}": "Beno Rothenberg, National Library of Israel. CC BY {0}",
 "בני {0} בערך, בלי שם. מופיעים ברקע של הפינוי מהרובע.": "About {0} years old, unnamed. They appear in the background of the evacuation of the Quarter.",
