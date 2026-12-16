@@ -93,23 +93,12 @@
      "sec": ""
     },
     {
-     "id": "1.4",
-     "time": "בית שני",
-     "title": "המקווה",
-     "see": "מקווה חצוב בסלע למרגלות המדרגות הדרומיות של הר הבית. אבא ובן יורדים במדרגות לתוך המים, טובלים, ויוצאים בצד השני. מאחוריהם המדרגות הגדולות שעולות אל המקדש.",
-     "vo_en": "<b>Grandpa:</b> Before going up to the Temple, everyone dipped in the mikveh.",
-     "vo_he": "<b>סבא:</b> ולפני שעלו לבית המקדש, כולם טבלו במקווה.",
-     "notes": "אפשר במקום זה הקרבת קורבן.",
-     "uid": "1.4",
-     "sec": ""
-    },
-    {
      "id": "1.5",
      "time": "בית שני",
      "title": "נכנסת שבת",
-     "see": "שקיעה. כוהן עומד בפינה הגבוהה של הר הבית ותוקע בחצוצרה, והעיר נרגעת. קאט לבית אבן קטן: אמא מדליקה נרות שמן מחרס, והמשפחה סביב שולחן עם לחם. ילד בגיל של יונתן מסתכל על האור. רגע שקט וחם.",
-     "vo_en": "<b>Grandpa:</b> On Friday, a trumpet blew from the Temple, and every home lit Shabbat lights. Like Ima.",
-     "vo_he": "<b>סבא:</b> ביום שישי תקעו בחצוצרה מבית המקדש, ובכל בית הדליקו נרות שבת. בדיוק כמו אמא.",
+     "see": "שקיעה ביום שישי. כוהן עומד בפינה הגבוהה של הר הבית ותוקע בחצוצרה. להקת ציפורים מתעופפת מהגגות בבהלה מהרעש.",
+     "vo_en": "<b>Grandpa:</b> Every Friday, a priest would sound a trumpet from the Temple, to mark the coming of Shabbat.",
+     "vo_he": "<b>סבא:</b> בכל יום שישי, כוהן היה תוקע בחצוצרה מבית המקדש, כדי לסמן את בואה של השבת.",
      "notes": "רפרנס: הסרט של השבת, שם עשינו משהו דומה. כאן יוצרים משהו קצת שונה.",
      "uid": "1.5",
      "sec": ""
@@ -118,9 +107,9 @@
      "id": "1.6",
      "time": "70 לספירה",
      "title": "החורבן",
-     "see": "לילה. חיילים רומאים בתוך העיר, ובית המקדש עולה באש. בלי אלימות גרפית: אש, עשן, צלליות.",
-     "vo_en": "<b>Grandpa:</b> Then the Romans came, and burned the Temple.",
-     "vo_he": "<b>סבא:</b> ואז באו הרומאים ושרפו את בית המקדש.",
+     "see": "רגע שקט בעיר. קאט חד ללילה: אש ועשן, חיילים רומאים פורצים לתוך מתחם הר הבית. אחד מהם מרים את החרב וצועק. בלי אלימות גרפית: אש, עשן, צלליות.",
+     "vo_en": "<b>Grandpa:</b> And then came the day that changed everything…<br><i>(hard cut)</i><br><b>Roman soldier</b> <i>(shouting)</i><b>:</b> Burn it all!",
+     "vo_he": "<b>סבא:</b> ואז הגיע היום שבו הכל השתנה…<br><i>(קאט חד)</i><br><b>חייל רומאי</b> <i>(צועק)</i><b>:</b> תשרפו הכל!",
      "notes": "",
      "uid": "1.6",
      "sec": ""
@@ -130,8 +119,8 @@
      "time": "70 לספירה",
      "title": "הגלות",
      "see": "יהודים יוצאים דרך שער החומה, חלקם בשלשלאות. ילד מסתכל אחורה על העשן שעולה מהעיר.",
-     "vo_en": "<b>Grandpa:</b> The Jews were forced to leave Jerusalem, and to build their lives anew all over the world.",
-     "vo_he": "<b>סבא:</b> היהודים נאלצו לעזוב את ירושלים ולמצוא את עצמם מחדש ברחבי העולם.",
+     "vo_en": "<b>Grandpa:</b> The Temple lay in ruins. The Jews were driven out of Jerusalem, and scattered to the ends of the earth.",
+     "vo_he": "<b>סבא:</b> בית המקדש חרב. היהודים גורשו מירושלים, ונפוצו לכל קצוות תבל.",
      "notes": "",
      "uid": "1.7",
      "sec": ""
