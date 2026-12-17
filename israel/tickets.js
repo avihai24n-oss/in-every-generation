@@ -24,6 +24,8 @@
   var CO = window.COLLAB || null;
   var LOCAL = !!(CO && CO.local);
   var SFILE = 'israel/tickets-status.json', LSKEY = 'ieg-tickets-pending';
+  /* העורך שלנו בענן (הפרויקט המשותף חי שם, גם כשהדשבורד מקומי). ?project=&ticket= פותח את הפרויקט על הטיקט. */
+  var EDITOR_URL = 'https://our-editor-api.todo-ai31.workers.dev/';
   function T(he, en) { return EN ? en : he; }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
@@ -34,7 +36,7 @@
     return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + '.' + d.getFullYear() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
 
-  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=2';
+  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=3';
   document.head.appendChild(css);
 
   var DATA = null;      /* tickets.json, או null כשאין קובץ */
@@ -90,7 +92,12 @@
     var at = t.timeSec != null ? Math.max(0, t.timeSec) : 0;
     var media = t.video
       ? '<video controls playsinline preload="none"' + (t.poster ? ' poster="' + esc(t.poster) + '"' : '') + ' src="' + esc(t.video) + (at ? '#t=' + at : '') + '" data-at="' + at + '"></video>'
-      : '<div class="tk-novid">' + T('אין תצוגה מקדימה לטייק הזה', 'No preview for this take') + '</div>';
+      /* כל הטיקטים של הטייק תוקנו: הסרטון ירד מהדשבורד, נשארה תמונה מהרגע של ההערה */
+      : t.poster ? '<button type="button" class="tk-still" data-poster aria-label="' + T('הגדל את התמונה', 'Enlarge the picture') + '"><img loading="lazy" alt="" src="' + esc(t.poster) + '"></button>' +
+        (t.videoRemoved ? '<div class="tk-gone">' + (fixed ? T('הסרטון הוסר אחרי התיקון', 'The video was removed after the fix') : T('הסרטון יחזור בסנכרון הבא', 'The video comes back on the next sync')) + '</div>' : '')
+        : '<div class="tk-novid">' + T('אין תצוגה מקדימה לטייק הזה', 'No preview for this take') + '</div>';
+    var edit = DATA && DATA.projectId
+      ? '<a class="btn tk-edit" target="_blank" rel="noopener" href="' + esc(EDITOR_URL + '?project=' + encodeURIComponent(DATA.projectId) + '&ticket=' + encodeURIComponent(t.id)) + '">' + T('פתח בעורך', 'Open in editor') + ' ↗</a>' : '';
     var moment = t.timeSec != null
       ? (t.video ? '<button type="button" class="tk-time no-i18n" data-seek="' + at + '" title="' + T('נגן מהרגע של ההערה', 'Play from the moment of the note') + '">▶ ' + clock(at) + '</button>' : '<span class="tk-time no-i18n">' + clock(at) + '</span>')
       : '<span class="tk-time">' + T('כל הטייק', 'Whole take') + '</span>';
@@ -111,6 +118,7 @@
       (imgs ? '<div class="tk-imgs">' + imgs + '</div>' : '') +
       '<div class="tk-meta">' + meta + '</div>' +
       (t.take ? '<div class="tk-file no-i18n">' + esc(t.take) + '</div>' : '') +
+      (edit ? '<div class="tk-acts">' + edit + '</div>' : '') +
       '</div></article>';
   }
 
@@ -158,6 +166,7 @@
     if (st) { if (st.getAttribute('aria-pressed') !== 'true') setStatus(DATA.tickets[+c.dataset.i], st.dataset.set); return; }
     var s = e.target.closest('[data-seek]');
     if (s) { var v = c.querySelector('video'); if (v) { seekPlay(v, +s.dataset.seek); } return; }
+    if (e.target.closest('[data-poster]')) { openLb([DATA.tickets[+c.dataset.i].poster], 0); return; }
     var b = e.target.closest('[data-img]');
     if (b) { var t = DATA.tickets[+c.dataset.i]; openLb(t.images.map(function (im) { return im.src; }), +b.dataset.img); }
   });

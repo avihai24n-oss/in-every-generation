@@ -1,8 +1,8 @@
 {
- "syncedAt": "2026-12-17T09:49:32+02:00",
+ "syncedAt": "2026-12-17T10:16:39+02:00",
  "project": "הסיפור של ישראל",
  "projectId": "prj_9f39ecf9e31c",
- "projectUpdatedAt": "2026-12-17T09:49:17+02:00",
+ "projectUpdatedAt": "2026-12-17T10:16:32+02:00",
  "count": 2,
  "open": 2,
  "fixed": 0,
@@ -20,6 +20,7 @@
    "fixedAt": null,
    "onTimeline": true,
    "video": "tickets/takes/ast_386437da1100.mp4",
+   "videoRemoved": false,
    "poster": "tickets/tkt_mxr8n2ap4pirb6/poster-5420.jpg",
    "durationSec": 8.03,
    "images": [
@@ -46,6 +47,7 @@
    "fixedAt": null,
    "onTimeline": true,
    "video": "tickets/takes/ast_c19bf9590897.mp4",
+   "videoRemoved": false,
    "poster": "tickets/tkt_mxr8ozwtrby3uv/poster-1000.jpg",
    "durationSec": 10.03,
    "images": [
