@@ -1,0 +1,57 @@
+/* tickets.css: האזור "טיקטים" בטאב תיקונים (tickets.js). משתמש במשתנים ובמחלקות של index.html. */
+#tickets{margin:0 0 56px}
+#tickets .sintro{margin-bottom:16px}
+.tk-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px}
+.tk-bar .btn{display:inline-flex;align-items:baseline;gap:7px}
+.tk-bar .btn i{font:400 11.5px var(--f-mono);font-style:normal;opacity:.7}
+.tk-side{margin-inline-start:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tk-sync{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
+.tk-msg{font-size:13.5px;color:#a3261a;flex-basis:100%;text-align:end}
+.tk-refresh[disabled]{opacity:.55;cursor:default}
+.tk-empty{border:1px dashed var(--edge);border-radius:var(--r);padding:18px;margin:0;color:var(--faint);font-size:15px}
+
+.tk-shot{border:1px solid var(--edge);border-radius:var(--r);padding:16px 18px 2px;margin:0 0 14px}
+.tk-shot .fx-head{margin-bottom:2px}
+.tk-card{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:18px;border-top:1px solid var(--edge-soft);padding:16px 0}
+.tk-card.fixed .tk-text{color:var(--faint)}
+.tk-media{min-width:0}
+.tk-media video{display:block;width:100%;max-height:340px;background:#000;border-radius:var(--r-s)}
+.tk-novid{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:var(--plate);border-radius:var(--r-s);font-size:13.5px;color:var(--faint);text-align:center;padding:12px}
+.tk-body{min-width:0;display:flex;flex-direction:column;gap:9px}
+.tk-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.tk-label{font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:19px;letter-spacing:.02em}
+.tk-chip{display:inline-flex;align-items:center;gap:6px;font:600 12.5px var(--f-body);border-radius:999px;padding:3px 11px 3px 10px;border:1px solid}
+.tk-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.tk-chip.open{color:#946512;background:#FBF5E6;border-color:#EBDDB9}
+.tk-chip.fixed{color:var(--ok-ink);background:#EDF6EF;border-color:#b6cdb9}
+.tk-time{font:500 12.5px var(--f-mono);border:1px solid var(--edge);border-radius:var(--r-xs);background:#fff;padding:2px 8px;cursor:pointer;direction:ltr}
+.tk-time:hover{border-color:#000}
+span.tk-time{cursor:default;color:var(--faint)}
+span.tk-time:hover{border-color:var(--edge)}
+.tk-file{font-family:var(--f-mono);font-size:11.5px;color:var(--faint);direction:ltr;unicode-bidi:isolate;text-align:right;overflow-wrap:anywhere}
+html.i18n-en .tk-file{text-align:left}
+.tk-text{margin:0;font-size:16.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.tk-meta{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
+.tk-imgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.tk-imgs button{padding:0;border:1px solid var(--edge);border-radius:var(--r-s);background:var(--plate);overflow:hidden;cursor:zoom-in;width:92px;height:68px}
+.tk-imgs button:hover{border-color:#000}
+.tk-imgs img{display:block;width:100%;height:100%;object-fit:cover}
+.tk-stat{white-space:nowrap}
+
+.tk-lb{position:fixed;inset:0;z-index:9999;background:rgba(8,9,12,.92);display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+.tk-lb img{max-width:96vw;max-height:92vh;object-fit:contain}
+.tk-lb button{position:absolute;border:0;color:#fff;cursor:pointer;background:rgba(255,255,255,.14);width:48px;height:48px;border-radius:50%;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center}
+.tk-lb button:hover{background:rgba(255,255,255,.3)}
+.tk-lb .x{top:12px;left:14px}
+.tk-lb .p{right:18px;top:50%;transform:translateY(-50%)}
+.tk-lb .n{left:18px;top:50%;transform:translateY(-50%)}
+.tk-lb .c{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,.75);font-size:14px;direction:ltr}
+.tk-lb.single .p,.tk-lb.single .n,.tk-lb.single .c{display:none}
+
+@media (max-width:760px){
+  .tk-card{grid-template-columns:1fr;gap:12px}
+  .tk-shot{padding:14px 14px 2px}
+  .tk-side{margin-inline-start:0;flex-basis:100%}
+  .tk-msg{text-align:start}
+  .tk-lb .p,.tk-lb .n{top:auto;bottom:calc(14px + env(safe-area-inset-bottom));transform:none}
+}

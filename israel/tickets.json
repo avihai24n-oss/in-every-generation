@@ -1,0 +1,58 @@
+{
+ "syncedAt": "2026-12-17T09:36:23+02:00",
+ "project": "הסיפור של ישראל",
+ "projectUpdatedAt": "2026-12-17T09:32:46+02:00",
+ "count": 2,
+ "open": 2,
+ "fixed": 0,
+ "tickets": [
+  {
+   "id": "tkt_mxr8n2ap4pirb6",
+   "take": "israel-529 0.1-0.2 סבא הולך וסוגר וילון - טיוטה 1.mp4",
+   "shot": "0.1",
+   "takeNo": null,
+   "text": "היד שלו נראת קצת מוזר איך שהיא אוחזת נראה קצת מוזר, לשקול לעשות שוב אם אתה מצליח.\nגם ראה תמונה 2 הוא אוחז בצורה אחרת",
+   "timeSec": 5.42,
+   "author": "אביחי",
+   "date": "2026-12-17T09:28:46+02:00",
+   "status": "open",
+   "fixedAt": null,
+   "onTimeline": true,
+   "video": "tickets/takes/ast_386437da1100.mp4",
+   "poster": "tickets/tkt_mxr8n2ap4pirb6/poster-5420.jpg",
+   "durationSec": 8.03,
+   "images": [
+    {
+     "src": "tickets/tkt_mxr8n2ap4pirb6/1-tki_mxr8n2a99ddxs9gx.jpg",
+     "name": "israel-529 0.1-0.2 סבא הולך וסוגר וילון - טיוטה 1 00-00-05-12.jpg"
+    },
+    {
+     "src": "tickets/tkt_mxr8n2ap4pirb6/2-tki_mxr8n2ajrdf8sset.jpg",
+     "name": "image.png"
+    }
+   ]
+  },
+  {
+   "id": "tkt_mxr8ozwtrby3uv",
+   "take": "israel-637 2.4 Natan and Shmuel dialogue - Draft.mp4",
+   "shot": "2.4",
+   "takeNo": null,
+   "text": "הספר צריך להיות סגור כמו בסצנה החדשה",
+   "timeSec": null,
+   "author": "אביחי",
+   "date": "2026-12-17T09:30:17+02:00",
+   "status": "open",
+   "fixedAt": null,
+   "onTimeline": true,
+   "video": "tickets/takes/ast_c19bf9590897.mp4",
+   "poster": "tickets/tkt_mxr8ozwtrby3uv/poster-1000.jpg",
+   "durationSec": 10.03,
+   "images": [
+    {
+     "src": "tickets/tkt_mxr8ozwtrby3uv/1-tki_mxr8ozwdl0wbfu3j.jpg",
+     "name": "image.png"
+    }
+   ]
+  }
+ ]
+}

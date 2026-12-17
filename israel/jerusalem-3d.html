@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ירושלים בתלת ממד · מודל בסיסי</title>
+<script src="i18n/en.js"></script><script src="i18n.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#cfd8de;font-family:"Heebo",system-ui,sans-serif}
+#c{position:fixed;inset:0;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+#bar{position:fixed;top:10px;right:10px;left:10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;pointer-events:none}
+#bar>*{pointer-events:auto}
+#bar b{background:rgba(255,255,255,.88);padding:6px 10px;border-radius:7px;font-size:14px}
+button{font:500 13px "Heebo",sans-serif;background:rgba(255,255,255,.88);border:1px solid #bbb;border-radius:7px;padding:6px 10px;cursor:pointer}
+button:hover{background:#fff}
+#help{position:fixed;bottom:10px;right:10px;background:rgba(255,255,255,.85);border-radius:7px;padding:6px 10px;font-size:12px;color:#333;max-width:calc(100% - 20px)}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:16px;color:#222;pointer-events:none}
+.lb{position:fixed;transform:translate(-50%,-100%);background:rgba(0,0,0,.72);color:#fff;font-size:12px;padding:3px 8px;border-radius:5px;white-space:nowrap;cursor:pointer;user-select:none}
+.lb:hover{background:#000}
+#labels.off .lb{display:none}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="load">טוען את המודל…</div>
+<div id="bar">
+  <b>ירושלים, 66 לספירה · מודל בסיסי</b>
+  <button data-v="ref">מבט כמו בתמונת הרפרנס</button>
+  <button data-v="sw">מבט מדרום-מערב</button>
+  <button data-v="top">מלמעלה</button>
+  <button data-v="temple">הר הבית מקרוב</button>
+  <button id="lbtn">הסתרת שמות</button>
+</div>
+<div id="labels"></div>
+<div id="help">גרירה: סיבוב · גלגלת או צביטה: זום · קליק ימני או שתי אצבעות: הזזה · לחיצה על שם: מתקרבים אליו. גרסה קלה של מודל הבלנדר: פחות פרטים, בלי טקסטורות.</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
+
+// Blender (x east, y north, z = elevation - 600) -> three (x, z, -y)
+const B = (x,y,z) => new THREE.Vector3(x, z, -y);
+const LM = [
+  ['בית המקדש',[13,-1.5,203]], ['מבצר אנטוניה',[-95,236,185]], ['הסטיו המלכותי',[62,-228,174]],
+  ['קשת רובינסון',[-90,-266,143]], ['ארמון הורדוס',[-708,-400,203]], ['המגדלים: פצאל, היפיקוס, מרים',[-663,-199,226]],
+  ['שער העיר',[-807,-141,211]], ['ארמון החשמונאים',[-236,-142,191]], ['הקסיסטוס',[-179,-100,150]],
+  ['התיאטרון',[-518,-677,219]], ['ההיפודרום',[-150,-577,134]], ['בריכת השילוח',[-32,-854,45]], ['בריכת בית חסדא',[55,375,155]]
+];
+const VIEWS = {
+  ref:   {pos:B(701.6,-2735.1,1033.7), tgt:B(-216,-460,135), fov:18},
+  sw:    {pos:B(-1350,-1650,620), tgt:B(-300,-250,150), fov:40},
+  top:   {pos:B(-300,-251,2600), tgt:B(-300,-250,120), fov:45},
+  temple:{pos:B(260,-520,330), tgt:B(10,-40,170), fov:45},
+};
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xc9d6df);
+scene.fog = new THREE.Fog(0xc9d6df, 3000, 7500);
+const cam = new THREE.PerspectiveCamera(40, 1, 5, 20000);
+scene.add(new THREE.HemisphereLight(0xeef4ff, 0x8a7250, 1.6));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4); sun.position.set(-1500, 1400, 600); scene.add(sun);
+
+const ctl = new OrbitControls(cam, canvas);
+ctl.enableDamping = true; ctl.dampingFactor = .08; ctl.screenSpacePanning = false;
+ctl.minDistance = 25; ctl.maxDistance = 6000; ctl.maxPolarAngle = Math.PI * .47; ctl.zoomToCursor = true;
+
+function setView(v, instant){
+  const V = VIEWS[v]; fly(V.pos, V.tgt, V.fov, instant);
+}
+let anim = null;
+function fly(pos, tgt, fov, instant){
+  const p0 = cam.position.clone(), t0 = ctl.target.clone(), f0 = cam.fov, T = instant ? 0 : 1100, s = performance.now();
+  anim = (now) => {
+    let k = T ? Math.min(1, (now - s) / T) : 1; const e = k < .5 ? 2*k*k : 1 - Math.pow(-2*k + 2, 2) / 2;
+    cam.position.lerpVectors(p0, pos, e); ctl.target.lerpVectors(t0, tgt, e); cam.fov = f0 + (fov - f0) * e; cam.updateProjectionMatrix();
+    if (k >= 1) anim = null;
+  };
+}
+document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => setView(b.dataset.v));
+const lbox = document.getElementById('labels'), lbtn = document.getElementById('lbtn');
+lbtn.onclick = () => { const off = lbox.classList.toggle('off'); lbtn.textContent = off ? 'הצגת שמות' : 'הסתרת שמות'; };
+const labels = LM.map(([name, p]) => {
+  const el = document.createElement('div'); el.className = 'lb'; el.textContent = name; lbox.appendChild(el);
+  const w = B(p[0], p[1], p[2] + 12);
+  el.onclick = () => { const dir = cam.position.clone().sub(ctl.target).normalize(); fly(w.clone().add(dir.multiplyScalar(320)), w.clone(), 45); };
+  return {el, w};
+});
+
+function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+setView('sw', true);
+
+const draco = new DRACOLoader(); draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+const gl = new GLTFLoader(); gl.setDRACOLoader(draco);
+const load = document.getElementById('load');
+gl.load('assets/3d/jerusalem-lite.glb', g => {
+  // contrast: earthy darker ground and scrub, lighter stone for the buildings
+  const RECOLOR = {ground:[.30,.24,.15], scrub:[.16,.17,.08], olive:[.18,.22,.10], city_gate_scrub:[.16,.17,.08]};
+  const LIFT = /^(limestone|houses_plaster|houses_pavement|marble|tm_wall|antonia_wall|herod_trim|herod_pavement)/;
+  const seen = new Set();
+  g.scene.traverse(o => { if (!o.isMesh) return;
+    for (const m of (Array.isArray(o.material) ? o.material : [o.material])) {
+      if (seen.has(m)) continue; seen.add(m); m.side = THREE.DoubleSide; m.metalness = 0;
+      if (RECOLOR[m.name]) m.color.setRGB(...RECOLOR[m.name]);
+      else if (LIFT.test(m.name)) m.color.multiplyScalar(1.12);
+    } });
+  scene.add(g.scene); load.remove(); window.__ready = true;
+}, e => { if (e.total) load.textContent = 'טוען את המודל… ' + Math.round(e.loaded / e.total * 100) + '%'; },
+   err => { load.textContent = 'המודל לא נטען: ' + err.message; });
+
+const v = new THREE.Vector3();
+renderer.setAnimationLoop(now => {
+  if (anim) anim(now);
+  ctl.update(); renderer.render(scene, cam);
+  const W = innerWidth, H = innerHeight;
+  for (const L of labels) {
+    v.copy(L.w).project(cam);
+    const vis = v.z < 1 && Math.abs(v.x) < 1.05 && Math.abs(v.y) < 1.05;
+    L.el.style.display = vis ? '' : 'none';
+    if (vis) { L.el.style.left = ((v.x + 1) / 2 * W) + 'px'; L.el.style.top = ((1 - v.y) / 2 * H) + 'px'; }
+  }
+});
+window.__view = (p, t) => fly(B(...p), B(...t), 45, true);
+const q = new URLSearchParams(location.search).get('view'); if (q && VIEWS[q]) setView(q, true);
+</script>
+</body>
+</html>
