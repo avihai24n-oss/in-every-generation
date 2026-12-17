@@ -1,5 +1,17 @@
-/* tickets.css: האזור "טיקטים" בטאב תיקונים (tickets.js). משתמש במשתנים ובמחלקות של index.html. */
-#tickets{margin:0 0 56px}
+/* tickets.css: הטאב "טיקטים" (tickets.js). משתמש במשתנים ובמחלקות של index.html. */
+.t-tickets{--c:#6A4C93;--soft:#F3EFF8;--line:#DCD2EA}
+#tickets{min-height:40vh}
+.tk-seg{display:inline-flex;border:1px solid var(--edge);border-radius:999px;overflow:hidden;background:#fff}
+.tk-seg button{font:600 12.5px var(--f-body);border:0;background:none;padding:4px 12px;cursor:pointer;color:var(--faint);display:inline-flex;align-items:center;gap:6px}
+.tk-seg button+button{border-inline-start:1px solid var(--edge)}
+.tk-seg button:hover{color:var(--ink);background:var(--plate)}
+.tk-seg button[aria-pressed="true"]{cursor:default}
+.tk-seg button[aria-pressed="true"]::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.tk-seg button.open[aria-pressed="true"]{color:#946512;background:#FBF5E6}
+.tk-seg button.fixed[aria-pressed="true"]{color:var(--ok-ink);background:#EDF6EF}
+.tk-seg button[disabled]{opacity:.55;cursor:default}
+.tk-wait{font-family:var(--f-mono);font-size:11.5px;color:#946512}
+.tk-card .tk-msg{text-align:start;flex-basis:auto}
 #tickets .sintro{margin-bottom:16px}
 .tk-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px}
 .tk-bar .btn{display:inline-flex;align-items:baseline;gap:7px}
@@ -36,7 +48,6 @@ html.i18n-en .tk-file{text-align:left}
 .tk-imgs button{padding:0;border:1px solid var(--edge);border-radius:var(--r-s);background:var(--plate);overflow:hidden;cursor:zoom-in;width:92px;height:68px}
 .tk-imgs button:hover{border-color:#000}
 .tk-imgs img{display:block;width:100%;height:100%;object-fit:cover}
-.tk-stat{white-space:nowrap}
 
 .tk-lb{position:fixed;inset:0;z-index:9999;background:rgba(8,9,12,.92);display:flex;align-items:center;justify-content:center;cursor:zoom-out}
 .tk-lb img{max-width:96vw;max-height:92vh;object-fit:contain}
