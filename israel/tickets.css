@@ -20,6 +20,10 @@
 .tk-sync{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
 .tk-msg{font-size:13.5px;color:#a3261a;flex-basis:100%;text-align:end}
 .tk-refresh[disabled]{opacity:.55;cursor:default}
+.tk-rf{font-size:13.5px;flex-basis:100%;text-align:end;color:var(--ok-ink)}
+.tk-rf:empty{display:none}
+.tk-rf.err{color:#a3261a}
+.tk-rf a{color:inherit}
 .tk-empty{border:1px dashed var(--edge);border-radius:var(--r);padding:18px;margin:0;color:var(--faint);font-size:15px}
 
 .tk-shot{border:1px solid var(--edge);border-radius:var(--r);padding:16px 18px 2px;margin:0 0 14px}
@@ -68,6 +72,6 @@ html.i18n-en .tk-file{text-align:left}
   .tk-card{grid-template-columns:1fr;gap:12px}
   .tk-shot{padding:14px 14px 2px}
   .tk-side{margin-inline-start:0;flex-basis:100%}
-  .tk-msg{text-align:start}
+  .tk-msg,.tk-rf{text-align:start}
   .tk-lb .p,.tk-lb .n{top:auto;bottom:calc(14px + env(safe-area-inset-bottom));transform:none}
 }

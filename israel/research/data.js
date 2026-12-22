@@ -2536,6 +2536,171 @@ window.RESEARCH = {
    ]
   },
   {
+   "n": 4,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-atlit-camp-1945",
+     "label": "מחנה עתלית, 1944–1945",
+     "cards": [],
+     "topic": "מחנה המעצר בעתלית, 1944–1945: גדרות תיל, צריפי עץ ועצורים",
+     "summary": "מחנה עתלית הוקם ב-1939 מדרום לחיפה, ליד החוף ומתחת לכרמל. הבריטים עצרו בו מעפילים שהגיעו בלי רישיון עלייה. המחנה היה שורות של צריפי עץ עם גגות פח, מוקפים בגדרות תיל כפולות ובמגדלי שמירה. העצורים לבשו בגדים אזרחיים פשוטים, ובקיץ חולצות קצרות ומכנסיים קצרים. הכביסה נתלתה על הגדרות. בליל 9–10 באוקטובר 1945 פרץ הפלמ\"ח למחנה ושחרר כ-200 עצורים.",
+     "notes": {},
+     "avoid": [
+      "התמונות מ-1944 צולמו כשעתלית שימש מחנה מעבר לעולים עם רישיון. המבנה והגדרות זהים, אבל האווירה רגועה יותר משל מחנה מעצר ב-1945",
+      "התמונות מהמוזיאון של היום (07, 08) משוחזרות: צבע וגג חדשים, ריהוט מוצג. לקחת מהן רק את המבנה והחומרים",
+      "במחנה שמרו בעיקר שוטרים ערבים ויהודים, ומעט בריטים. לא למלא את המחנה בחיילים בריטים",
+      "לא להשתמש בתמונה של הרכבת (03) כרפרנס לפריצה. היא מראה הגעה של ילדים ניצולים ביולי 1945"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "מחנה המעצר עתלית – ויקיפדיה העברית",
+       "url": "https://he.wikipedia.org/wiki/מחנה_המעצר_עתלית"
+      },
+      {
+       "n": 2,
+       "title": "ארגון מורשת ההגנה – עתלית",
+       "url": "https://hahagana.org.il/sites/sites/sitepage/?itemId=48418"
+      },
+      {
+       "n": 3,
+       "title": "Wikimedia Commons – GPO and PikiWiki images of Atlit camp",
+       "url": "https://commons.wikimedia.org/wiki/Category:Atlit_former_detainee_camp"
+      }
+     ],
+     "images": [
+      {
+       "id": "S4-A01",
+       "label": "A1",
+       "src": "research/station-04/a-atlit-camp-1945/01_women-detainees-laundry-on-fence_atlit_1945.jpg",
+       "title": "עצורות תולות כביסה על הגדר",
+       "shows": "קבוצת נשים צעירות ונערות בשמלות קיץ ליד גדר תיל, בגדים כהים תלויים על התיל. מאחור צריפי עץ, עצי ברוש ועוד עצורים",
+       "date": "1945 בערך",
+       "place": "מחנה עתלית",
+       "credit": "נשלחה על ידי אביחי. המקור והזכויות לא ידועים",
+       "url": "",
+       "use": "4.2: האחות תולה כביסה על הגדר כשהיא מזהה את האח. הלבוש של העצורות, הגדר והצריפים",
+       "caveat": "לבדוק מקור וזכויות לפני שימוש פומבי בתמונה עצמה",
+       "pinned": true
+      },
+      {
+       "id": "S4-A02",
+       "label": "A2",
+       "src": "research/station-04/a-atlit-camp-1945/02_detainees-behind-barbed-wire_atlit_1945.jpg",
+       "title": "עצורים מאחורי גדר התיל",
+       "shows": "קהל של עצורים, גברים ונשים, עומדים צפופים מאחורי גדר תיל מסולסלת. מאחוריהם צריפי עץ גדולים עם גגות משופעים ועשן",
+       "date": "1945 בערך",
+       "place": "מחנה עתלית",
+       "credit": "נשלחה על ידי אביחי. המקור והזכויות לא ידועים",
+       "url": "",
+       "use": "4.4–4.5: איך נראית גדר התיל המסולסלת שחותכים, והצפיפות במחנה",
+       "caveat": "לבדוק מקור וזכויות לפני שימוש פומבי בתמונה עצמה",
+       "pinned": true
+      },
+      {
+       "id": "S4-A03",
+       "label": "A3",
+       "src": "research/station-04/a-atlit-camp-1945/03_survivor-children-off-train_atlit_1945-07-15.jpg",
+       "title": "ילדים ניצולים יורדים מהרכבת",
+       "shows": "נערים וילדים עם מזוודות וצרורות יורדים מקרונות משא. מאחוריהם שוטרים בכובעי מצחייה",
+       "date": "15.7.1945",
+       "place": "תחנת עתלית",
+       "credit": "Zoltan Kluger, GPO – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Atlit_camp_1945.jpg",
+       "use": "הלבוש של נערים ב-1945 (כמו האח), מזוודות וצרורות, מדים של השוטרים",
+       "caveat": "זו הגעה למחנה, לא הפריצה",
+       "pinned": false
+      },
+      {
+       "id": "S4-A04",
+       "label": "A4",
+       "src": "research/station-04/a-atlit-camp-1945/04_barbed-wire-and-barracks_atlit_1944-07.jpg",
+       "title": "גדר התיל והצריפים",
+       "shows": "גדר תיל על עמודי עץ, ומאחוריה רחבה של עפר וצריפי עץ גדולים עם גגות משופעים. עצורים במכנסיים קצרים מסתובבים ברחבה",
+       "date": "14.7.1944",
+       "place": "מחנה עתלית",
+       "credit": "GPO (לשכת העיתונות הממשלתית) – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:ATLIT_RECEPTION_CAMP._מחנה_המעבר_לעולים_בעתלית.D820-059.jpg",
+       "use": "4.1 ו-4.4: הגדר עם עמודי העץ, המרחק בין הגדר לצריפים, הקרקע",
+       "caveat": "מ-1944, כשהמחנה שימש מחנה מעבר",
+       "pinned": false
+      },
+      {
+       "id": "S4-A05",
+       "label": "A5",
+       "src": "research/station-04/a-atlit-camp-1945/05_immigrants-walking-between-barracks_atlit_1944-11.jpg",
+       "title": "עולים הולכים בין הצריפים",
+       "shows": "שורה של גברים צעירים עם תיקים הולכת בשביל עפר בין צריפי עץ ארוכים. מימין גדר עם עמוד עץ",
+       "date": "4.11.1944",
+       "place": "מחנה עתלית",
+       "credit": "GPO (לשכת העיתונות הממשלתית) – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:A_GROUP_OF_NEW_IMMIGRANTS_ARRIVING_AT_THE_ATLIT_RECEPTION_CAMP._עולים_חדשים_לישראל_מגיעים_למחנה_המעבר_בעתלית.D820-045.jpg",
+       "use": "4.2: האח עובר בין הצריפים. שורות הצריפים, השבילים והאור",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S4-A06",
+       "label": "A6",
+       "src": "research/station-04/a-atlit-camp-1945/06_orphan-children-by-fence_atlit_1944-07.jpg",
+       "title": "יתומים ניצולי שואה ליד הגדר",
+       "shows": "קבוצת ילדים ונערים, חלקם יחפים ובבגדים פשוטים, עומדים ליד גדר רשת במחנה",
+       "date": "14.7.1944",
+       "place": "מחנה עתלית",
+       "credit": "GPO (לשכת העיתונות הממשלתית) – CC BY-SA 3.0 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_A_group_of_orphans,_survivors_of_the_holocaust,_at_the_reception_camp_in_Atlit..jpg",
+       "use": "הלבוש והמראה של ילדים ניצולים, לאחות ולעצורים בשיעור",
+       "caveat": "",
+       "pinned": false
+      },
+      {
+       "id": "S4-A07",
+       "label": "A7",
+       "src": "research/station-04/a-atlit-camp-1945/07_reconstructed-barrack-interior_atlit-museum_today.jpg",
+       "title": "צריף מגורים משוחזר, מבפנים",
+       "shows": "צריף עץ עם קורות גלויות וגג פח. מיטות עץ פשוטות, מזוודות, שקי בד תלויים מהתקרה, כביסה על חבל",
+       "date": "היום",
+       "place": "אתר מחנה המעפילים עתלית",
+       "credit": "ישראל פרקר, PikiWiki – CC BY 2.5 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:142523_atlit_illegal_immigrant_camp_residential_hut_PikiWiki_Israel.jpg",
+       "use": "4.3: הצריף שבו האח מעביר את השיעור. הקירות, הגג, החלונות",
+       "caveat": "שחזור במוזיאון. בלי הבובה ובלי הסידור המוזיאוני",
+       "pinned": false
+      },
+      {
+       "id": "S4-A08",
+       "label": "A8",
+       "src": "research/station-04/a-atlit-camp-1945/08_reconstructed-barracks-exterior_atlit-museum_today.jpg",
+       "title": "צריפים משוחזרים, מבחוץ",
+       "shows": "שני צריפי עץ ארוכים עם גגות פח וחלונות בשורה, עצי אורן מאחור",
+       "date": "היום",
+       "place": "אתר מחנה המעפילים עתלית",
+       "credit": "ישראל פרקר, PikiWiki – CC BY 2.5 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:142559_atlit_in_the_illegal_immigrant_camp_complex_PikiWiki_Israel.jpg",
+       "use": "הצורה והפרופורציות של צריף",
+       "caveat": "צבע אפור כהה ושבילים מרוצפים של המוזיאון. בלי עמודי חשמל ובלי עצים שגדלו אחרי 1945",
+       "pinned": false
+      },
+      {
+       "id": "S4-A09",
+       "label": "A9",
+       "src": "research/station-04/a-atlit-camp-1945/09_old-wooden-barrack_atlit_1948-55.jpg",
+       "title": "צריף עץ ישן במחנה",
+       "shows": "צריף עץ נטוש עם גג פח גלי, חלונות פתוחים, עצים צפופים מאחוריו",
+       "date": "1948–1955",
+       "place": "מחנה עתלית",
+       "credit": "Unknown author, PikiWiki – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:143088_immigrant_camp_in_atlit_PikiWiki_Israel.jpg",
+       "use": "המרקם של העץ והפח בצריף אמיתי מהתקופה",
+       "caveat": "צריף נטוש אחרי שהמחנה נסגר",
+       "pinned": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "n": 5,
    "parts": [
     {

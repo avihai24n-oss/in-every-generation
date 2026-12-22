@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>סצנה 1 · תמונות ירושלים בימי בית שני</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap">
+<script src="i18n/en.js"></script><script src="i18n.js"></script>
+<script src="research/data.js"></script>
+<style>
+:root{--c:#1F6F6B;--soft:#EBF5F3;--line:#e2e2e2;--faint:#777}
+*{box-sizing:border-box}
+body{margin:0;font-family:Heebo,sans-serif;background:#fff;color:#111;line-height:1.6}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid #000;padding:14px 28px 14px 150px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:21px;margin:0;font-weight:700}
+header .sub{color:var(--faint);font-size:14px}
+header .sp{flex:1}
+button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid #000;border-radius:999px;background:#fff;cursor:pointer}
+button.pri{background:var(--c);border-color:var(--c);color:#fff}
+main{max-width:1400px;margin:0 auto;padding:24px 28px 80px}
+.shot{border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:26px}
+.shot.active{box-shadow:0 0 0 2px var(--c)}
+.shot h2{margin:0 0 4px;font-size:20px}
+.shot h2 .n{display:inline-block;background:#000;color:#fff;border-radius:999px;width:30px;height:30px;text-align:center;line-height:30px;margin-inline-end:8px;font-size:16px}
+.shot .what{margin:0 0 6px;font-size:15.5px}
+.shot .tip{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:14.5px;margin:10px 0}
+.shot .gap{background:#fff6e5;border-radius:10px;padding:10px 14px;font-size:14.5px;margin:10px 0}
+.lbl{font-weight:600;font-size:14px;margin:14px 0 6px;color:#333}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.ref{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fafafa}
+.ref img{width:100%;height:130px;object-fit:cover;display:block;cursor:zoom-in}
+.ref .cap{padding:6px 9px;font-size:12.5px;line-height:1.4}
+.ref .cap b{font-size:12px;color:var(--c)}
+.ref .x{position:absolute;top:6px;inset-inline-start:6px;padding:2px 8px;font-size:12px;background:#fff}
+.ref.on{outline:3px solid var(--c)}
+.ref .use{position:absolute;top:6px;inset-inline-end:6px;padding:2px 9px;font-size:12px;background:#fff}
+.ref.on .use{background:var(--c);color:#fff;border-color:var(--c)}
+textarea{width:100%;min-height:90px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #bbb;border-radius:10px;resize:vertical}
+.status{font-size:13px;color:var(--faint);margin-top:6px}
+.pool{border-top:2px solid #000;margin-top:40px;padding-top:18px}
+.pool h2{margin:0 0 4px}
+.pool .hint{color:var(--faint);font-size:14px;margin-bottom:12px}
+.pool .grp{font-weight:700;margin:18px 0 8px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;flex-direction:column;gap:10px;color:#fff;padding:20px}
+#lb img{max-width:94vw;max-height:84vh}
+#lb .t{font-size:15px;max-width:900px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>סצנה 1 · ירושלים בימי בית שני: תמונות לוקיישן</h1>
+  <span class="sub">5 תמונות שמכינים ביחד, בלי דמויות. מתחת לכל תמונה: הרפרנסים מהמחקר, ומקום לכתוב איך ליצור אותה.</span>
+  <span class="sp"></span>
+  <button id="copy" class="pri">העתק את כל ההוראות</button>
+  <a href="index.html"><button>חזרה לדשבורד</button></a>
+</header>
+<main id="main"></main>
+<div id="lb"><img><div class="t"></div></div>
+<script>
+const SHOTS=[
+ {k:'1',title:'שוט עילי של ירושלים העתיקה',
+  what:'כל העיר מלמעלה: הר הבית והמקדש, החומות, העיר העליונה והתחתונה, והעמקים מסביב. בסיס לשוט 1.1.',
+  tip:'המבנה של העיר בא מהמודל במוזיאון ישראל (A1, A2, A5). המראה האמיתי, עם עשן, אור ובלאי, בא מסרט השבת (B1, B2) ומ-autovids (C1). כל שאר התמונות נבנות על אותו מבנה, ולכן מתחילים מזו.',
+  refs:['S1-A01','S1-A02','S1-A03','S1-A05','S1-B01','S1-B02','S1-C01']},
+ {k:'2',title:'פוקוס על בית המקדש ממבט עילי',
+  what:'רק הר הבית והמקדש מתוך העיר, מלמעלה. ההיכל הלבן והזהב, העזרות, הסטווים והמזבח.',
+  tip:'כדאי לייצר את התמונה הזו מתמונה 1 המאושרת, כדי שהמקדש יהיה בדיוק אותו מקדש שרואים בעיר.',
+  refs:['S1-A01','S1-A06','S1-A07','S1-A08','S1-A09','S1-C01','S1-C07']},
+ {k:'3',title:'הכניסה בחומות העיר, מגובה הרצפה',
+  what:'שער בחומה מגובה העיניים, מבחוץ, כמו שעולה רגל רואה אותו כשהוא מגיע. בסיס לשוט 1.2.',
+  tip:'החומה הראשונה ושלושת המגדלים של הורדוס (A4, A12) הם הצד המערבי, שם עולי הרגל מיהודה ומהחוף נכנסו. המרקם של האבן בגובה הרחוב בא מ-C2 ו-B3.',
+  gap:'אין במחקר אף תמונה של שער מגובה הרצפה. כאן נצטרך לבנות את השער מהמודל ומהמרקם, או לחפש רפרנס נוסף (למשל שער האיסיים או שער הגיא).',
+  refs:['S1-A04','S1-A12','S1-A11','S1-A10','S1-C02','S1-B03']},
+ {k:'4',title:'השוק והסחר בתוך העיר, בלי דמויות',
+  what:'רחוב אבן במדרגות עם חנויות משני הצדדים: דוכנים, כדים של שמן, תבלינים, כלובי יונים. ריק מאנשים. בסיס לשוט 1.3.',
+  tip:'הרחוב המרוצף מתחת לקשת רובינסון (C2) הוא השוק המתועד ליד הר הבית, ושומר על אותו מבנה כמו השאר. הסחורה מ-B5.',
+  refs:['S1-C02','S1-B05','S1-B03','S1-B04','S1-A13']},
+ {k:'5',title:'מקווה',
+  what:'מקווה חצוב בסלע, בלי דמויות. בסיס לשוט 1.4.',
+  tip:'איפה זה מתאים: למרגלות המדרגות הדרומיות של הר הבית, ליד שערי חולדה. בחפירות העופל נמצאו שם עשרות מקוואות, ודרכם עברו עולי הרגל לפני העלייה להר. זה גם מתאים לתסריט (המדרגות הגדולות ברקע). אפשרות שנייה: מקווה פרטי בבית עשיר בעיר העליונה (הרובע ההרודיאני). אפשרות שלישית: ברכת השילוח בקצה עיר דוד (A5).',
+  refs:['S1-C03','S1-C08','S1-A10','S1-A05','S1-A14','S1-C09']}
+];
+const R={};(window.RESEARCH.stations.find(s=>s.n===1).parts||[]).forEach(p=>(p.images||[]).forEach(im=>R[im.id]={...im,part:p.label}));
+const KEY='scene1-images-v1';
+const st=JSON.parse(localStorage.getItem(KEY)||'{}');
+SHOTS.forEach(s=>{st[s.k]=st[s.k]||{text:'',refs:[...s.refs],on:[]}});
+const save=()=>localStorage.setItem(KEY,JSON.stringify(st));
+let active='1';
+function card(id,k){const im=R[id];if(!im)return'';const on=st[k].on.includes(id);
+ return `<div class="ref ${on?'on':''}" data-id="${id}" data-k="${k}">
+ <img src="${im.src}" loading="lazy" data-big="${id}">
+ <button class="use" data-use="${id}" data-k="${k}">${on?'✓ רפרנס':'+ רפרנס'}</button>
+ <button class="x" data-rm="${id}" data-k="${k}" title="הסר מהתמונה הזו">✕</button>
+ <div class="cap"><b>${im.label}</b> ${im.title}</div></div>`}
+function render(){
+ const m=document.getElementById('main');
+ m.innerHTML=SHOTS.map(s=>`<section class="shot ${active===s.k?'active':''}" data-shot="${s.k}">
+  <h2><span class="n">${s.k}</span>${s.title}</h2>
+  <p class="what">${s.what}</p>
+  <div class="tip">${s.tip}</div>${s.gap?`<div class="gap">⚠ ${s.gap}</div>`:''}
+  <div class="lbl">רפרנסים מהמחקר (לחיצה על "+ רפרנס" מסמנת שנשתמש בה ביצירה)</div>
+  <div class="refs">${st[s.k].refs.map(id=>card(id,s.k)).join('')}</div>
+  <div class="lbl">איך ליצור את התמונה</div>
+  <textarea data-text="${s.k}" placeholder="כתוב כאן: זווית, שעה ביום, מה חשוב שיופיע, מה לא...">${st[s.k].text}</textarea>
+  <div class="status">${st[s.k].on.length} רפרנסים מסומנים · נשמר אוטומטית בדפדפן</div>
+ </section>`).join('')+
+ `<section class="pool"><h2>כל התמונות של ירושלים מהמחקר (תחנה 1)</h2>
+  <div class="hint">לחיצה על "+ הוסף" מוסיפה את התמונה לתמונה הפעילה (המסגרת הירוקה, כרגע תמונה ${active}). לחיצה על תמונה בחלק העליון הופכת אותה לפעילה.</div>
+  ${window.RESEARCH.stations.find(s=>s.n===1).parts.map(p=>`<div class="grp">${p.id} · ${p.label}</div><div class="refs">${p.images.map(im=>`<div class="ref"><img src="${im.src}" loading="lazy" data-big="${im.id}"><button class="use" data-add="${im.id}">+ הוסף</button><div class="cap"><b>${im.label}</b> ${im.title}</div></div>`).join('')}</div>`).join('')}
+ </section>`;
+}
+document.addEventListener('click',e=>{const t=e.target;
+ const sec=t.closest('.shot');if(sec&&sec.dataset.shot!==active){active=sec.dataset.shot;document.querySelectorAll('.shot').forEach(x=>x.classList.toggle('active',x.dataset.shot===active));document.querySelector('.pool .hint').innerHTML=`לחיצה על "+ הוסף" מוסיפה את התמונה לתמונה הפעילה (המסגרת הירוקה, כרגע תמונה ${active}). לחיצה על תמונה בחלק העליון הופכת אותה לפעילה.`}
+ if(t.dataset.use&&t.dataset.k){const a=st[t.dataset.k].on,i=a.indexOf(t.dataset.use);i<0?a.push(t.dataset.use):a.splice(i,1);save();render();return}
+ if(t.dataset.rm){const s=st[t.dataset.k];s.refs=s.refs.filter(x=>x!==t.dataset.rm);s.on=s.on.filter(x=>x!==t.dataset.rm);save();render();return}
+ if(t.dataset.add){const s=st[active];if(!s.refs.includes(t.dataset.add))s.refs.push(t.dataset.add);save();render();document.querySelector(`[data-shot="${active}"]`).scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(t.dataset.big){const im=R[t.dataset.big];const lb=document.getElementById('lb');lb.querySelector('img').src=im.src;lb.querySelector('.t').innerHTML=`<b>${im.label} · ${im.title}</b><br>${im.shows||''}<br><small>${im.credit||''}</small>`;lb.style.display='flex';return}
+ if(t.closest('#lb'))document.getElementById('lb').style.display='none';
+});
+document.addEventListener('input',e=>{const k=e.target.dataset.text;if(k){st[k].text=e.target.value;save()}});
+document.getElementById('copy').onclick=()=>{
+ const txt=SHOTS.map(s=>`תמונה ${s.k}: ${s.title}\nרפרנסים: ${st[s.k].on.map(id=>R[id].label).join(', ')||'—'}\nהוראות: ${st[s.k].text||'—'}`).join('\n\n');
+ navigator.clipboard.writeText(txt).then(()=>{const b=document.getElementById('copy');b.textContent='הועתק ✓';setTimeout(()=>b.textContent='העתק את כל ההוראות',1500)})};
+render();
+</script>
+</body>
+</html>

@@ -11,7 +11,14 @@
  *    יש שם גם "רענן טיקטים מהעורך" (POST /api/tickets/sync).
  *  - באוויר (GitHub Pages): אין גישה לעורך. הלחיצה נרשמת ב-israel/tickets-status.json בגיטהאב
  *    ({ ticketId: { status, by, at } }), באותה דרך שבה collab.js שומר (COLLAB.loadFile / saveFile),
- *    מוצגת מיד עם "ממתין לסנכרון", ונכנסת לעורך בריצה הבאה של sync_tickets.py.
+ *    מוצגת מיד עם "ממתין לסנכרון", ונכנסת לעורך בריצה הבאה של tools/sync_tickets.py.
+ *
+ * הכפתור "רענן" (אחד, בשני המצבים) משווה בין העורך לדשבורד ומביא מה שהשתנה:
+ *  - באוויר: מפעיל את ה-workflow "Tickets sync" בגיטהאב (.github/workflows/tickets-sync.yml) עם
+ *    הטוקן שהדשבורד כבר שומר בדפדפן (צריך לו הרשאת Actions), עוקב אחרי הריצה, ואם משהו השתנה
+ *    מחכה שהאתר יפרסם את tickets.json החדש. "אין שינויים" מזוהה כך: ה-sha של israel/tickets.json
+ *    בגיטהאב לפני הריצה ואחריה זהה (הריצה לא עשתה קומיט).
+ *  - בשרת המקומי: POST /api/tickets/sync מריץ את אותו סקריפט על המחשב.
  *
  * אנגלית: הטקסטים של הממשק נכתבים כאן בשתי השפות (T). טקסט ההערה עצמו עובר דרך i18n.js.
  */
@@ -36,13 +43,18 @@
     return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + '.' + d.getFullYear() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
 
-  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=3';
+  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=4';
   document.head.appendChild(css);
 
   var DATA = null;      /* tickets.json, או null כשאין קובץ */
   var TITLES = {};      /* מספר שוט -> הכותרת שלו ב"רואים שומעים" */
   var filter = COLLECT ? 'all' : 'open';
-  var busy = false, msg = '';
+  var busy = false, msg = '', info = '';
+  var GH = 'https://api.github.com/repos/avihai24n-oss/in-every-generation', WF = '/actions/workflows/tickets-sync.yml';
+  var RUNKEY = 'ieg-tickets-run', CHKKEY = 'ieg-tickets-checked';
+  var lastRunAt = 0;    /* באוויר: מתי הסתיימה הריצה האחרונה של ה-workflow */
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   var PENDING = {};     /* באוויר: שינויי סטטוס שמחכים לסנכרון. ticketId -> { status, by, at } */
   var saving = {}, cardMsg = {};
 
@@ -94,7 +106,7 @@
       ? '<video controls playsinline preload="none"' + (t.poster ? ' poster="' + esc(t.poster) + '"' : '') + ' src="' + esc(t.video) + (at ? '#t=' + at : '') + '" data-at="' + at + '"></video>'
       /* כל הטיקטים של הטייק תוקנו: הסרטון ירד מהדשבורד, נשארה תמונה מהרגע של ההערה */
       : t.poster ? '<button type="button" class="tk-still" data-poster aria-label="' + T('הגדל את התמונה', 'Enlarge the picture') + '"><img loading="lazy" alt="" src="' + esc(t.poster) + '"></button>' +
-        (t.videoRemoved ? '<div class="tk-gone">' + (fixed ? T('הסרטון הוסר אחרי התיקון', 'The video was removed after the fix') : T('הסרטון יחזור בסנכרון הבא', 'The video comes back on the next sync')) + '</div>' : '')
+        (t.videoRemoved ? '<div class="tk-gone">' + (fixed ? T('הסרטון הוסר אחרי התיקון', 'The video was removed after the fix') : T('הסרטון יחזור ברענון הבא', 'The video comes back on the next refresh')) + '</div>' : '')
         : '<div class="tk-novid">' + T('אין תצוגה מקדימה לטייק הזה', 'No preview for this take') + '</div>';
     var edit = DATA && DATA.projectId
       ? '<a class="btn tk-edit" target="_blank" rel="noopener" href="' + esc(EDITOR_URL + '?project=' + encodeURIComponent(DATA.projectId) + '&ticket=' + encodeURIComponent(t.id)) + '">' + T('פתח בעורך', 'Open in editor') + ' ↗</a>' : '';
@@ -112,7 +124,7 @@
         '<button type="button" class="open" data-set="open" aria-pressed="' + !fixed + '"' + (sv ? ' disabled' : '') + '>' + T('לא תוקן', 'Not fixed') + '</button>' +
         '<button type="button" class="fixed" data-set="fixed" aria-pressed="' + fixed + '"' + (sv ? ' disabled' : '') + '>' + T('תוקן', 'Fixed') + '</button></span>'
         : '<span class="tk-chip ' + (fixed ? 'fixed' : 'open') + '">' + (fixed ? T('תוקן', 'Fixed') : T('לא תוקן', 'Not fixed')) + '</span>') +
-      (sv ? '<span class="tk-wait">' + T('שומר…', 'Saving…') + '</span>' : wait ? '<span class="tk-wait" title="' + T('ייכנס לעורך בסנכרון הבא', 'Goes into the editor on the next sync') + '">' + T('ממתין לסנכרון', 'Waiting for sync') + (wait.by ? ' · ' + esc(wait.by) : '') + '</span>' : '') + '</div>' +
+      (sv ? '<span class="tk-wait">' + T('שומר…', 'Saving…') + '</span>' : wait ? '<span class="tk-wait" title="' + T('ייכנס לעורך בלחיצה הבאה על רענן', 'Goes into the editor on the next Refresh') + '">' + T('ממתין לסנכרון', 'Waiting for sync') + (wait.by ? ' · ' + esc(wait.by) : '') + '</span>' : '') + '</div>' +
       (cardMsg[t.id] ? '<div class="tk-msg" role="alert">' + esc(cardMsg[t.id]) + '</div>' : '') +
       '<p class="tk-text" dir="auto">' + esc(t.text) + '</p>' +
       (imgs ? '<div class="tk-imgs">' + imgs + '</div>' : '') +
@@ -126,6 +138,7 @@
     var list = DATA ? DATA.tickets : [];
     var nOpen = list.filter(function (t) { return eff(t) !== 'fixed'; }).length, nFixed = list.length - nOpen;
     paintStat(list.length, nOpen);
+    setTimeout(paintRefresh, 0);
     var shown = list.filter(function (t) { return filter === 'all' || (filter === 'fixed') === (eff(t) === 'fixed'); });
     var fb = function (id, he, en, n) { return '<button type="button" class="btn" data-f="' + id + '" aria-pressed="' + (filter === id) + '">' + T(he, en) + '<i>' + n + '</i></button>'; };
     var groups = [], by = {};
@@ -148,12 +161,12 @@
     host.innerHTML = '<div class="shead"><h2>' + T('טיקטים', 'Tickets') + '</h2><span class="count">' + nOpen + T(' פתוחים', ' open') + ' · ' + nFixed + T(' תוקנו', ' fixed') + '</span></div><div class="rule"></div>' +
       '<p class="sintro">' + T('הערות שאביחי כותב על טייקים בעורך, עם הסרטון והרגע בשוט. ', 'Notes Avihai writes on takes in the editor, with the video and the moment in the shot. ') +
       (LOCAL ? T('לחיצה על "תוקן" או "לא תוקן" נשמרת ישר בעורך.', 'A click on "Fixed" or "Not fixed" is saved straight into the editor.')
-        : CAN ? T('לחיצה על "תוקן" או "לא תוקן" נרשמת כאן מיד, ונכנסת לעורך בסנכרון הבא מהמחשב של אביחי.', 'A click on "Fixed" or "Not fixed" is recorded here at once, and goes into the editor on the next sync from Avihai\'s computer.')
+        : CAN ? T('לחיצה על "תוקן" או "לא תוקן" נרשמת כאן מיד, ונכנסת לעורך בלחיצה הבאה על "רענן".', 'A click on "Fixed" or "Not fixed" is recorded here at once, and goes into the editor on the next "Refresh".')
           : T('הסטטוס משתנה בעורך.', 'The status is changed in the editor.')) + '</p>' +
       '<div class="tk-bar">' + fb('open', 'פתוחים', 'Open', nOpen) + fb('fixed', 'תוקנו', 'Fixed', nFixed) + fb('all', 'הכול', 'All', list.length) +
-      '<span class="tk-side">' + (DATA && DATA.syncedAt ? '<span class="tk-sync">' + T('עודכן לאחרונה: ', 'Last updated: ') + when(DATA.syncedAt) + '</span>' : '') +
-      (LOCAL ? '<button type="button" class="btn tk-refresh"' + (busy ? ' disabled' : '') + '>' + (busy ? T('מרענן…', 'Refreshing…') : T('רענן טיקטים מהעורך', 'Refresh tickets from the editor')) + '</button>' : '') +
-      (msg ? '<span class="tk-msg" role="alert">' + esc(msg) + '</span>' : '') + '</span></div>' +
+      '<span class="tk-side"><span class="tk-sync"></span>' +
+      (CANREFRESH ? '<button type="button" class="btn tk-refresh" title="' + T('משווה בין העורך לדשבורד ומביא מה שהשתנה', 'Compares the editor with the dashboard and brings what changed') + '">' + T('רענן', 'Refresh') + '</button>' : '') +
+      '<span class="tk-rf" role="status" aria-live="polite"></span></span></div>' +
       '<div class="tk-list">' + body + '</div>';
   }
 
@@ -260,19 +273,157 @@
       if (DATA) DATA.tickets.sort(cmp);
     }).catch(function () { DATA = null; }).then(loadPending).then(draw);
   }
+  /* ---------- רענן: משווה בין העורך לדשבורד ---------- */
+  var CANREFRESH = LOCAL || !!CO;
+  function checkedAt() { return Math.max(+lsGet(CHKKEY) || 0, lastRunAt, DATA ? ms(DATA.syncedAt) : 0); }
+  /* שורת המצב ליד הכפתור מתעדכנת במקום, בלי לצייר מחדש את הרשימה (סרטון שמתנגן לא נקטע) */
+  function paintRefresh() {
+    var b = host.querySelector('.tk-refresh'), st = host.querySelector('.tk-rf'), sy = host.querySelector('.tk-sync');
+    if (b) { b.disabled = busy; b.textContent = busy ? T('מרענן…', 'Refreshing…') : T('רענן', 'Refresh'); }
+    if (sy) { var c = checkedAt(); sy.textContent = c ? T('נבדק לאחרונה: ', 'Last checked: ') + when(new Date(c).toISOString()) : ''; }
+    if (st) {
+      st.className = 'tk-rf' + (msg ? ' err' : '');
+      st.innerHTML = msg || esc(info);
+    }
+  }
+  function say(text) { info = text; msg = ''; paintRefresh(); }
+  function fail(html) { busy = false; msg = html; info = ''; lsSet(RUNKEY, null); paintRefresh(); }
+  /* "נוספו 3 הערות, עודכנה 1" */
+  function describe(j) {
+    var c = (j && j.changes) || (j && j.lastSync) || null;
+    if (j && j.changed === false) return T('אין שינויים, הדשבורד מעודכן', 'No changes, the dashboard is up to date');
+    if (!c) return T('הדשבורד עודכן', 'The dashboard was updated');
+    var n = function (x) { return Array.isArray(x) ? x.length : +x || 0; }, parts = [];
+    var a = n(c.added), ch = n(c.changed), st = n(c.statusChanged), rm = n(c.removed);
+    if (a) parts.push(a === 1 ? T('נוספה הערה אחת', '1 note added') : T('נוספו ' + a + ' הערות', a + ' notes added'));
+    if (ch) parts.push(ch === 1 ? T('עודכנה 1', '1 updated') : T('עודכנו ' + ch, ch + ' updated'));
+    if (st) parts.push(T('שונה סטטוס של ' + st, st + ' changed status'));
+    if (rm) parts.push(rm === 1 ? T('הוסרה 1', '1 removed') : T('הוסרו ' + rm, rm + ' removed'));
+    return parts.length ? parts.join(', ') : T('הדשבורד עודכן', 'The dashboard was updated');
+  }
+  function done(text) { busy = false; lsSet(RUNKEY, null); lsSet(CHKKEY, String(Date.now())); info = text; msg = ''; return load(); }
+
   function refresh() {
-    if (busy || !LOCAL) return;
-    busy = true; msg = ''; draw();
+    if (busy || !CANREFRESH) return;
+    busy = true; say(T('בודק מה חדש בעורך…', 'Checking what is new in the editor…'));
+    if (LOCAL) return refreshLocal();
+    refreshLive();
+  }
+  function refreshLocal() {
     fetch('/api/tickets/sync', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.error || j.ok === false) throw new Error(j.error || 'HTTP ' + r.status); return j; }); })
-      .then(function (j) { if (j.warnings && j.warnings.length) msg = j.warnings.join(' · '); })
-      .catch(function (e) { msg = T('הרענון נכשל: ', 'The refresh failed: ') + e.message; })
-      .then(function () { busy = false; return load(); })
-      .then(function () { if (window.COLLAB && window.COLLAB.refreshStatus) window.COLLAB.refreshStatus(); });
+      .then(function (j) { return done(describe(j) + (j.warnings && j.warnings.length ? ' · ' + j.warnings.join(' · ') : '')); })
+      .catch(function (e) { fail(esc(T('הרענון נכשל: ', 'The refresh failed: ') + e.message)); })
+      .then(function () { if (CO && CO.refreshStatus) CO.refreshStatus(); });
+  }
+
+  /* --- באוויר: ה-workflow בגיטהאב --- */
+  function tok() { return lsGet('ieg-github-token') || ''; }
+  function gh(path, opt) {
+    opt = opt || {};
+    var h = { Accept: 'application/vnd.github+json' }, t = tok();
+    if (t) h.Authorization = 'Bearer ' + t;
+    if (opt.body) h['Content-Type'] = 'application/json';
+    return fetch(GH + path, { method: opt.method || 'GET', headers: h, body: opt.body, cache: 'no-store' });
+  }
+  function ghJson(path) { return gh(path).then(function (r) { return r.ok ? r.json() : r.status === 404 ? null : Promise.reject(new Error('GitHub ' + r.status)); }); }
+  function wait(msec) { return new Promise(function (res) { setTimeout(res, msec); }); }
+  /* tickets.json כפי שהוא עכשיו בגיטהאב: ה-sha שלו, ומה שכתוב בו */
+  function ghTickets() {
+    return ghJson('/contents/israel/tickets.json?ref=main&t=' + Date.now()).then(function (j) {
+      if (!j) return { sha: null, doc: null };
+      var doc = null;
+      try { var b = atob(String(j.content || '').replace(/\s/g, '')), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); doc = JSON.parse(new TextDecoder().decode(u)); } catch (e) {}
+      return { sha: j.sha, doc: doc };
+    });
+  }
+  var PERM = T('לטוקן של גיטהאב אין הרשאה להפעיל את הרענון. צריך טוקן עם הרשאת Actions (קריאה וכתיבה) על הריפו.', 'The GitHub token may not start the refresh. It needs the Actions permission (read and write) on the repository.');
+  function refreshLive() {
+    var before, lastId = 0;
+    Promise.resolve(CO.ensureAuth ? CO.ensureAuth() : true).then(function () {
+      if (!tok()) throw { say: T('כדי לרענן מהאתר צריך טוקן של גיטהאב (פעם אחת בדפדפן הזה).', 'Refreshing from the site needs a GitHub token (once in this browser).') };
+      return ghTickets();
+    }).then(function (t) {
+      before = t.sha;
+      return gh(WF + '/runs?per_page=1&t=' + Date.now());
+    }).then(function (r) {
+      if (r.status === 404) throw { say: T('הרענון עוד לא הותקן בריפו (ה-workflow "Tickets sync" חסר), או שלטוקן אין גישה אליו.', 'The refresh is not installed in the repository yet (the "Tickets sync" workflow is missing), or the token cannot see it.') };
+      if (r.status === 401) throw { say: T('הטוקן של גיטהאב לא תקף.', 'The GitHub token is not valid.') };
+      return r.ok ? r.json() : { workflow_runs: [] };
+    }).then(function (j) {
+      lastId = ((j.workflow_runs || [])[0] || {}).id || 0;
+      return gh(WF + '/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
+    }).then(function (r) {
+      if (r.status === 401) throw { say: T('הטוקן של גיטהאב לא תקף.', 'The GitHub token is not valid.') };
+      if (r.status === 403 || r.status === 404) throw { say: PERM };
+      if (!r.ok) throw new Error('GitHub ' + r.status);
+      var run = { lastId: lastId, before: before || '', at: Date.now(), id: 0 };
+      lsSet(RUNKEY, JSON.stringify(run));
+      return follow(run);
+    }).catch(function (e) { fail(esc(e && e.say ? e.say : T('הרענון נכשל: ', 'The refresh failed: ') + ((e && e.message) || e))); });
+  }
+  /* עוקב אחרי ריצה שהתחילה (גם אחרי טעינה מחדש של הדף) */
+  function follow(run) {
+    var link = function (r) { return r && r.html_url ? ' <a href="' + esc(r.html_url) + '" target="_blank" rel="noopener">' + T('לפרטי הריצה', 'Run details') + '</a>' : ''; };
+    function step() {
+      if (Date.now() - run.at > 15 * 60000) throw { say: T('הרענון לא הסתיים אחרי רבע שעה. נסה שוב.', 'The refresh did not finish after 15 minutes. Try again.') };
+      if (!run.id) {
+        return ghJson(WF + '/runs?event=workflow_dispatch&per_page=10&t=' + Date.now()).then(function (j) {
+          var mine = ((j && j.workflow_runs) || []).filter(function (r) { return r.id > run.lastId; }).sort(function (a, b) { return a.id - b.id; })[0];
+          if (mine) { run.id = mine.id; lsSet(RUNKEY, JSON.stringify(run)); }
+          else if (Date.now() - run.at > 90000) throw { say: T('גיטהאב לא התחיל את הרענון. נסה שוב.', 'GitHub did not start the refresh. Try again.') };
+          return wait(run.id ? 0 : 3000).then(step);
+        });
+      }
+      return ghJson('/actions/runs/' + run.id + '?t=' + Date.now()).then(function (r) {
+        if (!r) throw new Error('GitHub 404');
+        if (r.status !== 'completed') {
+          say(r.status === 'in_progress' ? T('בודק מה חדש בעורך…', 'Checking what is new in the editor…') : T('ממתין בתור בגיטהאב…', 'Waiting in line on GitHub…'));
+          return wait(4000).then(step);
+        }
+        if (r.conclusion === 'success') return finish(run);
+        /* נכשל: האם חסרים הסודות? */
+        return ghJson('/actions/runs/' + run.id + '/jobs').catch(function () { return null; }).then(function (j) {
+          var bad = '';
+          ((j && j.jobs) || []).forEach(function (job) { (job.steps || []).forEach(function (s) { if (s.conclusion === 'failure' && !bad) bad = s.name; }); });
+          throw { html: (/secrets/i.test(bad) ? T('הרענון נכשל: בריפו חסרים הסודות של העורך (OUR_EDITOR_API, OUR_EDITOR_CLIENT_ID, OUR_EDITOR_CLIENT_SECRET).', 'The refresh failed: the editor secrets are missing in the repository (OUR_EDITOR_API, OUR_EDITOR_CLIENT_ID, OUR_EDITOR_CLIENT_SECRET).')
+            : r.conclusion === 'cancelled' ? T('הרענון בוטל.', 'The refresh was cancelled.') : T('הרענון נכשל בגיטהאב.', 'The refresh failed on GitHub.')) + link(r) };
+        });
+      });
+    }
+    return step().catch(function (e) { fail(e && e.html ? e.html : esc(e && e.say ? e.say : T('הרענון נכשל: ', 'The refresh failed: ') + ((e && e.message) || e))); });
+  }
+  /* הריצה הצליחה: אותו sha = אין שינויים. אחרת מחכים שהאתר יפרסם את הקובץ החדש */
+  function finish(run) {
+    return ghTickets().then(function (t) {
+      lastRunAt = Date.now();
+      if ((t.sha || '') === run.before) return done(describe({ changed: false }));
+      var want = t.doc && t.doc.lastSync && t.doc.lastSync.at, line = describe(t.doc || {}), tries = 0;
+      say(line + ' · ' + T('מחכה שהאתר יתעדכן…', 'waiting for the site to update…'));
+      function published() {
+        return fetch('tickets.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (j) {
+          if (j && j.lastSync && want && j.lastSync.at === want) return done(line);
+          if (++tries > 60) { busy = false; lsSet(RUNKEY, null); lsSet(CHKKEY, String(Date.now())); say(line + ' · ' + T('האתר יתעדכן בדקות הקרובות, ואז צריך לטעון את הדף מחדש.', 'the site will update in a few minutes; then reload the page.')); return; }
+          return wait(5000).then(published);
+        });
+      }
+      return published();
+    });
+  }
+  /* בטעינה: ריצה שהתחילה לפני טעינה מחדש של הדף ממשיכה, ו"נבדק לאחרונה" מגיע מגיטהאב */
+  function resume() {
+    if (LOCAL || !CO) return;
+    var run = null; try { run = JSON.parse(lsGet(RUNKEY) || 'null'); } catch (e) {}
+    if (run && run.at && Date.now() - run.at < 15 * 60000 && tok()) { busy = true; info = T('בודק מה חדש בעורך…', 'Checking what is new in the editor…'); paintRefresh(); follow(run); }
+    else lsSet(RUNKEY, null);
+    ghJson(WF + '/runs?status=completed&per_page=1').then(function (j) {
+      var r = j && (j.workflow_runs || [])[0];
+      if (r && r.conclusion === 'success') { lastRunAt = ms(r.updated_at); paintRefresh(); }
+    }).catch(function () {});
   }
   fetch('seehear.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     ((j && j.chapters) || []).forEach(function (c) { (c.scenes || []).forEach(function (s) { if (s.id && s.title) TITLES[s.id] = String(s.title).replace(/<[^>]*>/g, ''); }); });
     if (DATA) draw();
   }).catch(function () {});
-  load();
+  load().then(resume);
 })();

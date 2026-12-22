@@ -1,11 +1,17 @@
 {
- "syncedAt": "2026-12-17T10:16:39+02:00",
+ "syncedAt": "2026-12-17T12:49:02Z",
  "project": "הסיפור של ישראל",
  "projectId": "prj_9f39ecf9e31c",
- "projectUpdatedAt": "2026-12-17T10:16:32+02:00",
- "count": 2,
- "open": 2,
+ "count": 5,
+ "open": 5,
  "fixed": 0,
+ "lastSync": {
+  "at": "2026-12-17T12:49:02Z",
+  "added": [],
+  "removed": 0,
+  "changed": [],
+  "statusChanged": []
+ },
  "tickets": [
   {
    "id": "tkt_mxr8n2ap4pirb6",
@@ -15,7 +21,7 @@
    "text": "היד שלו נראת קצת מוזר איך שהיא אוחזת נראה קצת מוזר, לשקול לעשות שוב אם אתה מצליח.\nגם ראה תמונה 2 הוא אוחז בצורה אחרת",
    "timeSec": 5.42,
    "author": "אביחי",
-   "date": "2026-12-17T09:28:46+02:00",
+   "date": "2026-12-17T07:28:46Z",
    "status": "open",
    "fixedAt": null,
    "onTimeline": true,
@@ -42,7 +48,7 @@
    "text": "הספר צריך להיות סגור כמו בסצנה החדשה",
    "timeSec": null,
    "author": "אביחי",
-   "date": "2026-12-17T09:30:17+02:00",
+   "date": "2026-12-17T07:30:17Z",
    "status": "open",
    "fixedAt": null,
    "onTimeline": true,
@@ -56,6 +62,60 @@
      "name": "image.png"
     }
    ]
+  },
+  {
+   "id": "tkt_mxre8i8u9pgayp",
+   "take": "שוט-ב-חזית-הכרכרה-draft.mp4",
+   "shot": null,
+   "takeNo": null,
+   "text": "אין שיירה מאחורה, יש פה רק עגלה אחת",
+   "timeSec": null,
+   "author": "עידו",
+   "date": "2026-12-17T10:05:25Z",
+   "status": "open",
+   "fixedAt": null,
+   "onTimeline": true,
+   "video": "tickets/takes/ast_c955b21c96bc.mp4",
+   "videoRemoved": false,
+   "poster": "tickets/tkt_mxre8i8u9pgayp/poster-1000.jpg",
+   "durationSec": 4.03,
+   "images": []
+  },
+  {
+   "id": "tkt_mxre9pdd6q54vz",
+   "take": "שוט-ד-ערבה-90-מעלות-draft.mp4",
+   "shot": null,
+   "takeNo": null,
+   "text": "אולי להפוך את המסע בדרך ליותר איטי, פחות שהם ידהרו",
+   "timeSec": null,
+   "author": "עידו",
+   "date": "2026-12-17T10:06:21Z",
+   "status": "open",
+   "fixedAt": null,
+   "onTimeline": true,
+   "video": "tickets/takes/ast_3a436db40e39.mp4",
+   "videoRemoved": false,
+   "poster": "tickets/tkt_mxre9pdd6q54vz/poster-1000.jpg",
+   "durationSec": 6.03,
+   "images": []
+  },
+  {
+   "id": "tkt_mxre8z7pqzkxbq",
+   "take": "שוט-ה-ספינה-draft.mp4",
+   "shot": null,
+   "takeNo": null,
+   "text": "הסירה נראת רע, צריך שוט חדש",
+   "timeSec": 1.63,
+   "author": "עידו",
+   "date": "2026-12-17T10:05:47Z",
+   "status": "open",
+   "fixedAt": null,
+   "onTimeline": true,
+   "video": "tickets/takes/ast_3be927bfb0cc.mp4",
+   "videoRemoved": false,
+   "poster": "tickets/tkt_mxre8z7pqzkxbq/poster-1630.jpg",
+   "durationSec": 4.03,
+   "images": []
   }
  ]
 }
