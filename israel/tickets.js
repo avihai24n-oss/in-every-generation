@@ -20,6 +20,9 @@
  *    בגיטהאב לפני הריצה ואחריה זהה (הריצה לא עשתה קומיט).
  *  - בשרת המקומי: POST /api/tickets/sync מריץ את אותו סקריפט על המחשב.
  *
+ * קישור לטיקט: #tickets/<ticketId> פותח את הטאב על הכרטיס שלו. הערת לקוח ב"תיקונים" מקשרת לשם
+ * (window.TICKETS.link), והכרטיס מקשר חזרה להערה (window.FIXES.ofTicket ב-index.html).
+ *
  * אנגלית: הטקסטים של הממשק נכתבים כאן בשתי השפות (T). טקסט ההערה עצמו עובר דרך i18n.js.
  */
 (function () {
@@ -43,7 +46,7 @@
     return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + '.' + d.getFullYear() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
 
-  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=4';
+  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=5';
   document.head.appendChild(css);
 
   var DATA = null;      /* tickets.json, או null כשאין קובץ */
@@ -57,6 +60,7 @@
   function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   var PENDING = {};     /* באוויר: שינויי סטטוס שמחכים לסנכרון. ticketId -> { status, by, at } */
   var saving = {}, cardMsg = {};
+  var loaded = false, focusId = '';   /* הטיקט שהקישור הצביע עליו */
 
   var host = document.createElement('section'); host.id = 'tickets';
   pane.appendChild(host);
@@ -98,9 +102,18 @@
   /* ---------- ציור ---------- */
   /* אפשר לשנות סטטוס: בשרת המקומי תמיד, באוויר דרך מנגנון השמירה של collab.js */
   var CAN = LOCAL || !!(CO && CO.loadFile && CO.saveFile);
+  function shotLabel(t, shot) {
+    var s = t.shot || shot;
+    return s ? T('שוט ', 'Shot ') + '<bdi>' + esc(s) + '</bdi>' + (t.takeNo != null ? ' · ' + T('טייק ', 'Take ') + t.takeNo : '') : '';
+  }
+  /* הקישור חזרה להערת הלקוח. שם הסבב והנושא באים מ-index.html, ו-i18n.js מתרגם אותם */
+  function clientLink(t) {
+    var c = window.FIXES && window.FIXES.ofTicket(t.id);
+    return c ? '<a class="tk-client" href="' + esc(c.hash) + '">' + T('לקוח', 'Client') + ' · <span>' + esc(c.round) + '</span> · <span>' + esc(c.topic) + '</span></a>' : '';
+  }
   function card(t, i) {
     var fixed = eff(t) === 'fixed', wait = pend(t), sv = !!saving[t.id];
-    var label = t.shot ? T('שוט ', 'Shot ') + '<bdi>' + esc(t.shot) + '</bdi>' + (t.takeNo != null ? ' · ' + T('טייק ', 'Take ') + t.takeNo : '') : T('טייק בלי מספר שוט', 'Take without a shot number');
+    var label = shotLabel(t) || T('טייק בלי מספר שוט', 'Take without a shot number');
     var at = t.timeSec != null ? Math.max(0, t.timeSec) : 0;
     var media = t.video
       ? '<video controls playsinline preload="none"' + (t.poster ? ' poster="' + esc(t.poster) + '"' : '') + ' src="' + esc(t.video) + (at ? '#t=' + at : '') + '" data-at="' + at + '"></video>'
@@ -117,7 +130,7 @@
     var imgs = (t.images || []).map(function (im, k) {
       return '<button type="button" data-img="' + k + '" aria-label="' + T('הגדל תמונה ', 'Enlarge picture ') + (k + 1) + '"><img loading="lazy" alt="" src="' + esc(im.src) + '"></button>';
     }).join('');
-    return '<article class="tk-card ' + (fixed ? 'fixed' : 'open') + '" data-i="' + i + '" data-id="' + esc(t.id) + '">' +
+    return '<article class="tk-card ' + (fixed ? 'fixed' : 'open') + (t.id === focusId ? ' focus' : '') + '" data-i="' + i + '" data-id="' + esc(t.id) + '">' +
       '<div class="tk-media">' + media + '</div>' +
       '<div class="tk-body"><div class="tk-top"><span class="tk-label">' + label + '</span>' + moment +
       (CAN ? '<span class="tk-seg" role="group" aria-label="' + T('סטטוס הטיקט', 'Ticket status') + '">' +
@@ -126,6 +139,7 @@
         : '<span class="tk-chip ' + (fixed ? 'fixed' : 'open') + '">' + (fixed ? T('תוקן', 'Fixed') : T('לא תוקן', 'Not fixed')) + '</span>') +
       (sv ? '<span class="tk-wait">' + T('שומר…', 'Saving…') + '</span>' : wait ? '<span class="tk-wait" title="' + T('ייכנס לעורך בלחיצה הבאה על רענן', 'Goes into the editor on the next Refresh') + '">' + T('ממתין לסנכרון', 'Waiting for sync') + (wait.by ? ' · ' + esc(wait.by) : '') + '</span>' : '') + '</div>' +
       (cardMsg[t.id] ? '<div class="tk-msg" role="alert">' + esc(cardMsg[t.id]) + '</div>' : '') +
+      clientLink(t) +
       '<p class="tk-text" dir="auto">' + esc(t.text) + '</p>' +
       (imgs ? '<div class="tk-imgs">' + imgs + '</div>' : '') +
       '<div class="tk-meta">' + meta + '</div>' +
@@ -168,13 +182,49 @@
       (CANREFRESH ? '<button type="button" class="btn tk-refresh" title="' + T('משווה בין העורך לדשבורד ומביא מה שהשתנה', 'Compares the editor with the dashboard and brings what changed') + '">' + T('רענן', 'Refresh') + '</button>' : '') +
       '<span class="tk-rf" role="status" aria-live="polite"></span></span></div>' +
       '<div class="tk-list">' + body + '</div>';
+    if (loaded) document.dispatchEvent(new CustomEvent('tickets-loaded'));
   }
+
+  /* ---------- קישור ישיר לטיקט: #tickets/<ticketId> ---------- */
+  window.TICKETS = {
+    ready: function () { return loaded && !!DATA; },
+    /* הקישור שמופיע ליד הערת לקוח. טיקט שכבר לא ברשימה: הטייק שלו ירד מהטיימליין */
+    link: function (id, shot) {
+      var t = DATA && DATA.tickets.filter(function (x) { return x.id === id; })[0];
+      if (!t) return '<span class="tkl gone no-i18n"><span>' + (shot ? T('שוט ', 'Shot ') + '<bdi>' + esc(shot) + '</bdi>: ' : '') + T('הטייק ירד מהטיימליין', 'The take left the timeline') + '</span></span>';
+      var fixed = eff(t) === 'fixed';
+      return '<a class="tkl no-i18n ' + (fixed ? 'fixed' : 'open') + '" href="#tickets/' + esc(id) + '" title="' + esc(t.take) + '"><span>' + T('טיקט', 'Ticket') + ' · ' + (shotLabel(t, shot) || esc(t.take)) + '</span><i>' + (fixed ? T('תוקן', 'Fixed') : T('לא תוקן', 'Not fixed')) + '</i></a>';
+    }
+  };
+  function hashId() { var h = location.hash.slice(1).split('/'); return h[0] === 'tickets' && h[1] ? h[1] : ''; }
+  var stopScroll = 0;
+  function goTicket() {
+    var id = hashId(), had = focusId;
+    focusId = id;
+    if (!loaded || (!id && !had)) return;
+    var t = id && DATA && DATA.tickets.filter(function (x) { return x.id === id; })[0];
+    if (id && !t) { focusId = ''; draw(); say(T('הטיקט הזה כבר לא ברשימה.', 'This ticket is no longer in the list.')); return; }
+    /* הסינון עובר ל"הכול" רק כשהוא מסתיר את הטיקט */
+    if (t && filter !== 'all' && (filter === 'fixed') !== (eff(t) === 'fixed')) filter = 'all';
+    draw();
+    if (!t) return;
+    /* התמונות של הכרטיסים שמעל נטענות אחרי הציור ומזיזות את הדף: חוזרים לכרטיס, עד שהמשתמש גולל בעצמו */
+    var n = ++stopScroll;
+    [0, 250, 700, 1400].forEach(function (d) { setTimeout(function () {
+      var c = n === stopScroll && !pane.hidden && host.querySelector('.tk-card.focus');
+      if (c) c.scrollIntoView({ block: 'center' });
+    }, d); });
+  }
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { stopScroll++; }, { passive: true, capture: true }); });
+  window.addEventListener('hashchange', goTicket);
 
   host.addEventListener('click', function (e) {
     var f = e.target.closest('[data-f]');
-    if (f) { filter = f.dataset.f; draw(); return; }
+    if (f) { filter = f.dataset.f; focusId = ''; draw(); return; }
     if (e.target.closest('.tk-refresh')) { refresh(); return; }
     var c = e.target.closest('.tk-card'); if (!c) return;
+    /* "אחורה" בדפדפן חוזר לכרטיס הזה */
+    if (e.target.closest('.tk-client')) { if (!e.metaKey && !e.ctrlKey && !e.shiftKey) history.replaceState(null, '', '#tickets/' + c.dataset.id); return; }
     var st = e.target.closest('[data-set]');
     if (st) { if (st.getAttribute('aria-pressed') !== 'true') setStatus(DATA.tickets[+c.dataset.i], st.dataset.set); return; }
     var s = e.target.closest('[data-seek]');
@@ -271,7 +321,7 @@
     return fetch('tickets.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       DATA = j && Array.isArray(j.tickets) ? j : null;
       if (DATA) DATA.tickets.sort(cmp);
-    }).catch(function () { DATA = null; }).then(loadPending).then(draw);
+    }).catch(function () { DATA = null; }).then(loadPending).then(function () { loaded = true; draw(); });
   }
   /* ---------- רענן: משווה בין העורך לדשבורד ---------- */
   var CANREFRESH = LOCAL || !!CO;
@@ -425,5 +475,5 @@
     ((j && j.chapters) || []).forEach(function (c) { (c.scenes || []).forEach(function (s) { if (s.id && s.title) TITLES[s.id] = String(s.title).replace(/<[^>]*>/g, ''); }); });
     if (DATA) draw();
   }).catch(function () {});
-  load().then(resume);
+  load().then(function () { goTicket(); resume(); });
 })();

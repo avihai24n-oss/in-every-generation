@@ -261,6 +261,15 @@ a.ts:hover{color:#000}
 .fx-ch.fold .cnt{margin-inline-start:0}
 .fx-about{font-size:16px;line-height:1.6;margin:10px 0 12px}
 .onlyopen .fx-ch li.done,.onlyopen .fx-ch.alldone{display:none}
+.fx-ch.focus{border-color:#6A4C93;box-shadow:0 0 0 1px #6A4C93}
+.fx-tks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fx-tks:empty{display:none}
+.tkl{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;line-height:1.3;color:#6A4C93;background:#F3EFF8;border:1px solid #DCD2EA;border-radius:999px;padding:5px 12px;text-decoration:none}
+a.tkl:hover,a.tkl:focus-visible{border-color:#6A4C93}
+.tkl i{font-style:normal;font-weight:400;color:#946512}
+.tkl.fixed i{color:var(--ok-ink)}
+span.tkl{background:none;border-color:transparent;padding-inline:0;font-weight:400;color:var(--faint)}
+.fx-ch li.done .fx-tks{text-decoration:none;display:inline-flex}
 .fx-open{border:1px solid #000;border-radius:var(--r);padding:16px 18px;margin:22px 0 0}
 .fx-open h3{font-size:18px;letter-spacing:.02em;margin:0 0 6px}
 .fx-open ul{margin:0;padding-inline-start:20px}
@@ -321,7 +330,7 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 }
 @media (max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px}.grid.wide{grid-template-columns:1fr}.top{padding-top:40px}}
 @media (max-width:760px){ /* רואים שומעים: כל שורה הופכת לכרטיס */ #seehear .tw{overflow-x:visible} #seehear table{min-width:0} #seehear table,#seehear tbody{display:block} #seehear thead{display:none} #seehear tbody tr[data-id]{display:grid;grid-template-columns:auto 1fr auto;column-gap:12px;padding:14px 14px 6px;border-bottom:1px solid var(--edge)} #seehear tbody tr[data-id]:last-child{border-bottom:0} #seehear tbody tr[data-id] td{display:block;width:auto;min-width:0;padding:0;border:0} #seehear tbody tr[data-id] td.dn{grid-column:1;grid-row:1;width:auto} #seehear tbody tr[data-id] td.n{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:auto;font-size:21px} #seehear tbody tr[data-id] td[data-k="time"]{grid-column:3;grid-row:1;align-self:center;width:auto;font-size:13px} #seehear tbody tr[data-id] td[data-k="title"]{grid-column:1/-1;width:auto;margin-top:6px;font-size:18px} #seehear tbody tr[data-id] td[data-k="see"], #seehear tbody tr[data-id] td[data-k="vo_en"], #seehear tbody tr[data-id] td[data-k="vo_he"]{grid-column:1/-1;margin-top:12px;padding-top:10px;border-top:1px solid var(--edge-soft)} #seehear tbody tr[data-id] td[data-k]::before{display:block;direction:rtl;text-align:right;font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:13px;letter-spacing:.03em;color:var(--faint);margin-bottom:4px} #seehear tbody tr[data-id] td[data-k="see"]::before{content:"מה רואים"} #seehear tbody tr[data-id] td[data-k="vo_en"]::before{content:"קריינות (English)"} #seehear tbody tr[data-id] td[data-k="vo_he"]::before{content:"קריינות (עברית)"} /* ההערה: התווית יושבת מעל התא (במרווח של margin-top), כך שהתא עצמו הוא רק ה-textarea ו-growNote ממשיך לעבוד כמו שהוא */ #seehear tbody tr[data-id] td.notes{grid-column:1/-1;position:relative;margin:40px 0 8px;min-height:48px;border-inline-start:0} #seehear tbody tr[data-id] td.notes::before{content:"הערות";position:absolute;top:-24px;right:0;margin:0} #seehear tbody tr[data-id] td.notes .note-in{border:1px solid var(--edge-soft);border-radius:var(--r-s);padding:10px;font-size:16px} #seehear tbody tr[data-id] td.notes .note-state{bottom:4px} /* כפתורי מגע בגודל 40 */ #seehear tbody tr[data-id] .ck{width:40px;height:40px;font-size:20px} #seehear tbody tr[data-id] td.n .row-edit, #seehear tbody tr[data-id] td.n .cm-btn{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;margin:0;font-size:16px;padding:0 10px} #seehear tbody tr[data-id] .row-tools{flex-direction:row;margin:0} #seehear tbody tr[data-id] .row-tools button{min-height:40px;font-size:14px} #seehear tbody tr[data-id] .more{min-height:40px;padding:6px 12px;font-size:13px} #seehear tbody tr[data-id] .vo-t{font-size:13px} #seehear tbody tr.gap,#seehear tbody tr.addrow,#seehear tbody tr:not([data-id]){display:block} #seehear tbody tr.gap td,#seehear tbody tr.addrow td,#seehear td.ch-empty{display:block} #seehear tbody tr.gap td{height:auto;padding:4px 0} #seehear .ch-meta{font-size:13px} #seehear .sh-tools button{min-height:40px} #seehear .sh-add{min-height:40px} #seehear .sh-del{min-width:40px;min-height:40px;font-size:16px} /* מצב עריכה: ריווח פנימי כדי שהמסגרת המקווקוות לא תשב על הטקסט */ #seehear.editing tbody tr[data-id] td.ce,#seehear tbody tr.rowedit td.ce{padding:8px} #seehear tbody tr.rowedit{box-shadow:inset 0 0 0 2px #1F6F6B} /* מקום לכפתורים הצפים של collab.js (cb-dock) בתחתית, שלא יסתירו את השוט האחרון */ #p-seehear{padding-bottom:150px} /* פרק פתוח: הכותרת עוטפת יפה */ #seehear .ch-head{padding:14px 12px} #seehear .ch-meta{margin-inline-start:0;flex-basis:100%} }
-@media (max-width:760px){.prog{word-spacing:normal}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}.fx-ch.fold{padding-bottom:12px}.fx-tog{flex:1 0 100%;min-height:40px}.fx-own{flex:1}.fx-own select{min-height:40px;font-size:16px}}
+@media (max-width:760px){.prog{word-spacing:normal}a.tkl{min-height:40px;box-sizing:border-box}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}.fx-ch.fold{padding-bottom:12px}.fx-tog{flex:1 0 100%;min-height:40px}.fx-own{flex:1}.fx-own select{min-height:40px;font-size:16px}}
 .crow{padding:22px 0 26px;border-bottom:1px solid var(--edge-soft)}.crow:last-child{border-bottom:0}
 .cgroup{font-size:22px;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}.cgroup span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--faint);word-spacing:-.32em}
 .crow .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
@@ -561,13 +570,13 @@ const PROJECT = {
       groups: [
         { n: 1, key: 'family', owner: 'עדו', title: 'אמא ובת במסע', sc: '⁦2.4–2.7⁩', about: 'היום רק נתן ושמואל יוצאים לדרך. מיכאל רוצה שגם אמא ובת יעזבו את הבית וייסעו איתם לארץ. צריך לבנות את שתי הדמויות, ואז לשלב אותן בסצנת הבית ובשוטי המסע.', items: [
           { id: 'f', text: '<b>לבנות את שתי הדמויות:</b> האמא (אשתו של שמואל) והבת (אחות של נתן).' },
-          { id: 'e', text: '<b>לשלב אותן בבית ובמסע.</b> לעצור את שוט 2.7 עד שהדמויות מוכנות, ולבדוק אם הן צריכות להיראות גם בטיוטת השלג.' },
+          { id: 'e', tickets: ['tkt_my020maijk14mv', { id: 'tkt_my020maisw5h5b', shot: '2.7' }], text: '<b>לשלב אותן בבית ובמסע.</b> לעצור את שוט 2.7 עד שהדמויות מוכנות, ולבדוק אם הן צריכות להיראות גם בטיוטת השלג.' },
         ]},
         { n: 2, key: 's24', owner: 'עדו', title: 'השורה של נתן', sc: '2.4', about: 'המילים "the holy books" יורדות. נתן אומר רק: "Dad… why are you packing?". התסריט כבר עודכן.', items: [
-          { id: 'g', ts: 2921, text: '<b>לתקן את הסאונד בסרטון.</b> כנראה מספיק לחתוך, בלי טייק חדש.' },
+          { id: 'g', ts: 2921, tickets: ['tkt_mxr8ozwtrby3uv'], text: '<b>לייצר את הטייק מחדש</b> עם השורה החדשה, בלי "the holy books".' },
         ]},
         { n: 3, key: 's26', owner: 'עדו', title: 'הספר על השולחן', sc: '2.6', about: 'במקום סידור צריך להיות חומש תורה, סגור. מיכאל ביקש שיהיה כתוב עליו תנ"ך. לפני שמייצרים, מחכים לכיתוב המדויק.', items: [
-          { id: 'h', ts: 2144, text: '<b>להחליף את הספר בשוט,</b> אחרי שהכיתוב נסגר.' },
+          { id: 'h', ts: 2144, tickets: ['tkt_my020maicpmnf7'], text: '<b>להחליף את הספר בשוט,</b> אחרי שהכיתוב נסגר.' },
         ]},
         { n: 4, key: 'saba', owner: 'אביחי', title: 'סבא ויונתן: עלילה משלהם', sc: 'חלקי החדר', about: 'הם כבר לא רק מספרים את הסיפור, אלא חלק מהסרט. מתחילים בחדר, ממשיכים לסעודת ליל הסדר עם המשפחה, ובסוף נכנסים לבית הכנסת.', items: [
           { id: 'a', ts: 2742, text: '<b>לכתוב את העלילה בתסריט:</b> חדר, ליל הסדר, בית הכנסת.' },
@@ -575,7 +584,7 @@ const PROJECT = {
           { id: 'c', ts: 2796, text: '<b>"לשנה הבאה בירושלים הבנויה".</b> המשפחה אומרת את זה יחד בסוף הסדר, לפני הכניסה לבית הכנסת.' },
         ]},
         { n: 5, key: 's16', owner: 'אביחי', title: 'הרומאים', sc: '1.6', about: 'הרעיון נשאר, אבל שני השוטים הרגישו למיכאל מאולצים, והשני גם קולנועי מדי לסרט.', items: [
-          { id: 'd', ts: 2579, text: '<b>שוטים חדשים.</b> לצלם מגבוה יותר ולהראות את החורבן של כל העיר.' },
+          { id: 'd', ts: 2579, tickets: ['tkt_my020mai7tanjo', 'tkt_mxx96cbc3xgc8p'], text: '<b>שוטים חדשים.</b> לצלם מגבוה יותר ולהראות את החורבן של כל העיר.' },
         ]},
         { n: 6, key: 'aliyah1', owner: 'אביחי', title: 'העלייה הראשונה (⁦1881–1903⁩)', sc: 'חדש, לפני פרק 3', about: 'היא חסרה בסרט, ולמיכאל היא חשובה מאוד. נתן נשאר עם תלמידי הגר״א, והעלייה הראשונה נכנסת בין הסיפור שלו למעפילים.', items: [
           { id: 'i', ts: 2518, text: '<b>להוסיף כמה תמונות או קטע קצר,</b> בלי להפוך את הסרט לדוקומנטרי.' },
@@ -788,6 +797,7 @@ const PROJECT = {
     if (id === 'synopsis') { var f = $('#syn-frame'); if (!f.src) { /* ההתאמה מתחילה כבר כשהמסמך נקרא (DOMContentLoaded), ולא מחכה לטעינת הלוגואים והפונטים */ var tries = 0, poll = setInterval(function () { var d; try { d = f.contentDocument; } catch (e) { clearInterval(poll); return; } if (f._fit || ++tries > 100) { clearInterval(poll); return; } if (d && d.body && d.readyState !== 'loading' && d.URL.indexOf(P.scriptFile.path) >= 0) f.onload(); }, 100); f.onload = function () { if (f._fit) return f._fit(); try { var d = f.contentDocument; d.documentElement.classList.add('embed'); d.body.style.overflow = 'hidden'; var fit = function () { if ($('#p-synopsis').hidden) return; f.style.height = Math.ceil(d.body.getBoundingClientRect().height) + 'px'; }; f._fit = fit; fit(); if (d.fonts) d.fonts.ready.then(fit); if (window.ResizeObserver) new ResizeObserver(fit).observe(d.body); window.addEventListener('resize', fit); setTimeout(fit, 400); setTimeout(fit, 1500); } catch (e) {} }; f.src = P.scriptFile.path; } else if (f._fit) f._fit(); }
     var el = anchor && document.getElementById(anchor);
     if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
+    if (id === 'fixes' && anchor) focusFix(anchor);
     var active = $('.tab[aria-selected="true"]');
     if (active && active.scrollIntoView) active.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
@@ -1171,7 +1181,7 @@ const PROJECT = {
         return '<div class="fx-ch' + (fold ? ' fold' + (open ? ' open' : '') : '') + '"' + (g.key ? ' data-g="' + esc(g.key) + '"' : '') + '><div class="fx-head">' +
           (fold ? '<button type="button" class="fx-tog" aria-expanded="' + open + '">' + head + '</button>' + ownerHtml(r, g) : head) + '<span class="cnt"></span></div><div class="fx-body"' + (fold && !open ? ' hidden' : '') + '>' + (fold ? '<p class="fx-about">' + g.about + '</p>' : '') + '<ul>' + g.items.map(function (it) {
           var ts = it.ts != null ? (r.recording ? ' <a class="ts" target="_blank" rel="noopener" href="' + esc(r.recording + it.ts) + '">' + mmss(it.ts) + '</a>' : ' <span class="ts">' + mmss(it.ts) + '</span>') : '';
-          return '<li data-id="' + esc(it.id) + '"><button type="button" class="ck" aria-pressed="false" aria-label="סמן כבוצע"></button><div class="tx">' + (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') + it.text + ts + '</div></li>';
+          return '<li data-id="' + esc(it.id) + '"><button type="button" class="ck" aria-pressed="false" aria-label="סמן כבוצע"></button><div class="tx">' + (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') + it.text + ts + (it.tickets ? '<div class="fx-tks" data-tks="' + esc(it.id) + '"></div>' : '') + '</div></li>';
         }).join('') + '</ul></div></div>';
       }).join('') + '</div>' + (r.open && r.open.length ? '<div class="fx-open"><h3>פתוח להחלטה</h3><ul>' + r.open.map(function (o) { return '<li>' + o + '</li>'; }).join('') + '</ul></div>' : '');
     $('#fx-list').addEventListener('click', function (e) {
@@ -1182,6 +1192,9 @@ const PROJECT = {
         bx.classList.toggle('open', on); tg.setAttribute('aria-expanded', on); $('.fx-body', bx).hidden = !on;
         return;
       }
+      var tk = e.target.closest('a.tkl');
+      /* "אחורה" בדפדפן חוזר לנושא הזה, ולא לראש הדף */
+      if (tk) { if (!e.metaKey && !e.ctrlKey && !e.shiftKey) history.replaceState(null, '', '#fixes/' + r.id + '.' + tk.closest('.fx-ch').dataset.g); return; }
       var b = e.target.closest('.ck'); if (!b) return;
       var id = b.closest('li').dataset.id, it = null;
       r.groups.forEach(function (g) { g.items.forEach(function (x) { if (x.id === id) it = x; }); });
@@ -1197,7 +1210,7 @@ const PROJECT = {
     });
     var ob = $('#fx-open');
     ob.addEventListener('click', function () { var on = ob.getAttribute('aria-pressed') !== 'true'; ob.setAttribute('aria-pressed', on); $('#round-body').classList.toggle('onlyopen', on); });
-    paintRound();
+    paintRound(); paintTickets();
   }
   /* האחראי על כל נושא: ברירת המחדל ב-owner, ושינוי בדף נשמר לכולם (collab.js) */
   var OWNERS = ['אביחי', 'עדו', 'שניהם', 'עוד לא נקבע'], OKEY = 'fixes-unfolded';
@@ -1215,6 +1228,36 @@ const PROJECT = {
     });
   }
   document.addEventListener('collab-loaded', paintOwners);
+  /* הערת לקוח על טייק קיים מחוברת לטיקט שלו בעורך: tickets: ['tkt_…'] או { id, shot } כשבשם הקובץ אין מספר שוט.
+     הטיקטים נכתבים עם tools/client_tickets.py. הקישור עצמו מצויר ב-tickets.js (window.TICKETS). */
+  function ticketRef(x) { return typeof x === 'string' ? { id: x } : x; }
+  function paintTickets() {
+    var r = currentRound();
+    if (!window.TICKETS || !TICKETS.ready()) return;
+    $$('#fx-list .fx-tks').forEach(function (el) {
+      var id = el.dataset.tks, it = null;
+      r.groups.forEach(function (g) { g.items.forEach(function (x) { if (x.id === id) it = x; }); });
+      el.innerHTML = it ? it.tickets.map(function (x) { x = ticketRef(x); return TICKETS.link(x.id, x.shot); }).join('') : '';
+    });
+  }
+  document.addEventListener('tickets-loaded', paintTickets);
+  /* לאיזו הערת לקוח שייך הטיקט (הקישור חזרה מהכרטיס שלו) */
+  window.FIXES = { ofTicket: function (tid) {
+    var hit = null;
+    P.rounds.forEach(function (r) { r.groups.forEach(function (g) { g.items.forEach(function (it) { (it.tickets || []).forEach(function (x) {
+      x = ticketRef(x);
+      if (!hit && x.id === tid) hit = { hash: '#fixes/' + r.id + '.' + g.key, round: r.title, topic: g.title, shot: x.shot || '' };
+    }); }); }); });
+    return hit;
+  } };
+  /* #fixes/r2.s24: הסבב והנושא, פתוח */
+  function focusFix(a) {
+    var m = String(a).split('.'), r = P.rounds.filter(function (x) { return x.id === m[0]; })[0];
+    if (!r || !r.groups.some(function (g) { return g.key && g.key === m[1]; })) return;
+    var o = getJ(OKEY, {}); o[a] = true; setJ(OKEY, o); setJ(RKEY, r.id); drawRound();
+    var bx = $('#fx-list .fx-ch[data-g="' + m[1] + '"]');
+    bx.classList.add('focus'); bx.scrollIntoView({ block: 'center' });
+  }
   function paintRound() {
     var r = currentRound(), d = fixDone(), done = 0, all = 0;
     $$('#fx-list .fx-ch').forEach(function (box, gi) {
