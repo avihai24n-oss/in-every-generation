@@ -203,7 +203,13 @@
   function myName() { return ls(K.name) || ''; }
   function seen() { try { return JSON.parse(ls(K.seen) || '{}'); } catch (e) { return {}; } }
   function markSeen(ids) { var s = seen(); ids.forEach(function (i) { s[i] = 1; }); ls(K.seen, JSON.stringify(s)); }
-  function list() { return Object.keys(C.items).map(function (k) { return C.items[k]; }).filter(function (c) { return !c.deleted; }); }
+  /* אחראי על נושא בתיקונים: רשומה אחת לנושא באותו קובץ, עם מזהה קבוע. לא מוצגת כהערה */
+  function isOwner(c) { return String(c.key || '').indexOf('owner:') === 0; }
+  function owner(k) { var c = C.items['owner-' + k]; return c && !c.deleted ? c.text : null; }
+  function setOwner(k, name, label) {
+    return sendOp({ type: 'add', item: { id: 'owner-' + k, key: 'owner:' + k, label: label || '', parent: null, author: myName(), text: name, at: new Date().toISOString(), resolved: false } });
+  }
+  function list() { return Object.keys(C.items).map(function (k) { return C.items[k]; }).filter(function (c) { return !c.deleted && !isOwner(c); }); }
   function threads(key) {
     var all = list(), roots = all.filter(function (c) { return !c.parent && (!key || c.key === key); });
     roots.sort(function (a, b) { return a.at < b.at ? -1 : 1; });
@@ -229,7 +235,7 @@
     return out;
   }
   function setIf(el, prop, v) { if (el[prop] !== v) el[prop] = v; }
-  function paintAll() { paintButtons(); if (drawer.classList.contains('open')) renderDrawer(); }
+  function paintAll() { paintButtons(); document.dispatchEvent(new CustomEvent('collab-loaded')); if (drawer.classList.contains('open')) renderDrawer(); }
   function paintButtons() {
     anchors().forEach(function (a) {
       if (!a.host) return;
@@ -431,5 +437,5 @@
     if (j) setTimeout(function () { jump(j); }, 300);
   });
 
-  window.COLLAB = { local: LOCAL, keeper: !!KEEPER, loadFile: loadFile, saveFile: saveFile, ensureAuth: ensureAuth, refreshStatus: refreshStatus };
+  window.COLLAB = { local: LOCAL, keeper: !!KEEPER, loadFile: loadFile, saveFile: saveFile, ensureAuth: ensureAuth, refreshStatus: refreshStatus, owner: owner, setOwner: setOwner, reload: loadComments };
 })();

@@ -245,6 +245,21 @@ td.open .clamp{display:block;-webkit-line-clamp:unset}
 .tag{display:inline-block;font-family:var(--f-mono);font-size:11px;border:1px solid var(--edge);border-radius:var(--r-xs);padding:0 6px;margin-inline-end:6px;text-decoration:none}
 a.ts{font-family:var(--f-mono);font-size:12px;color:var(--faint);white-space:nowrap;direction:ltr;unicode-bidi:isolate}
 a.ts:hover{color:#000}
+.fx-ch.fold{padding-bottom:16px}
+.fx-ch.fold.open{padding-bottom:6px}
+.fx-ch.fold .fx-head{align-items:center;margin:0}
+.fx-ch.fold .fx-head h3{margin:0}
+.fx-tog{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:9px;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:start;cursor:pointer}
+.fx-tog::before{content:"";align-self:center;width:8px;height:8px;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(45deg);transition:transform .15s;margin-inline:2px 4px}
+[dir="ltr"] .fx-tog::before{transform:rotate(-135deg)}
+.fx-ch.fold.open .fx-tog::before{transform:rotate(-45deg)}
+.fx-tog:focus-visible,.fx-own select:focus-visible{outline:2px solid #000;outline-offset:3px}
+.fx-own{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--faint)}
+.fx-own select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--edge);border-radius:var(--r-s);padding:5px 9px;cursor:pointer}
+.fx-own select:hover{border-color:#000}
+.fx-own .er{color:#a3341f}
+.fx-ch.fold .cnt{margin-inline-start:0}
+.fx-about{font-size:16px;line-height:1.6;margin:10px 0 12px}
 .onlyopen .fx-ch li.done,.onlyopen .fx-ch.alldone{display:none}
 .fx-open{border:1px solid #000;border-radius:var(--r);padding:16px 18px;margin:22px 0 0}
 .fx-open h3{font-size:18px;letter-spacing:.02em;margin:0 0 6px}
@@ -306,7 +321,7 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 }
 @media (max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px}.grid.wide{grid-template-columns:1fr}.top{padding-top:40px}}
 @media (max-width:760px){ /* רואים שומעים: כל שורה הופכת לכרטיס */ #seehear .tw{overflow-x:visible} #seehear table{min-width:0} #seehear table,#seehear tbody{display:block} #seehear thead{display:none} #seehear tbody tr[data-id]{display:grid;grid-template-columns:auto 1fr auto;column-gap:12px;padding:14px 14px 6px;border-bottom:1px solid var(--edge)} #seehear tbody tr[data-id]:last-child{border-bottom:0} #seehear tbody tr[data-id] td{display:block;width:auto;min-width:0;padding:0;border:0} #seehear tbody tr[data-id] td.dn{grid-column:1;grid-row:1;width:auto} #seehear tbody tr[data-id] td.n{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:auto;font-size:21px} #seehear tbody tr[data-id] td[data-k="time"]{grid-column:3;grid-row:1;align-self:center;width:auto;font-size:13px} #seehear tbody tr[data-id] td[data-k="title"]{grid-column:1/-1;width:auto;margin-top:6px;font-size:18px} #seehear tbody tr[data-id] td[data-k="see"], #seehear tbody tr[data-id] td[data-k="vo_en"], #seehear tbody tr[data-id] td[data-k="vo_he"]{grid-column:1/-1;margin-top:12px;padding-top:10px;border-top:1px solid var(--edge-soft)} #seehear tbody tr[data-id] td[data-k]::before{display:block;direction:rtl;text-align:right;font-family:var(--f-head);font-weight:600;font-stretch:75%;font-size:13px;letter-spacing:.03em;color:var(--faint);margin-bottom:4px} #seehear tbody tr[data-id] td[data-k="see"]::before{content:"מה רואים"} #seehear tbody tr[data-id] td[data-k="vo_en"]::before{content:"קריינות (English)"} #seehear tbody tr[data-id] td[data-k="vo_he"]::before{content:"קריינות (עברית)"} /* ההערה: התווית יושבת מעל התא (במרווח של margin-top), כך שהתא עצמו הוא רק ה-textarea ו-growNote ממשיך לעבוד כמו שהוא */ #seehear tbody tr[data-id] td.notes{grid-column:1/-1;position:relative;margin:40px 0 8px;min-height:48px;border-inline-start:0} #seehear tbody tr[data-id] td.notes::before{content:"הערות";position:absolute;top:-24px;right:0;margin:0} #seehear tbody tr[data-id] td.notes .note-in{border:1px solid var(--edge-soft);border-radius:var(--r-s);padding:10px;font-size:16px} #seehear tbody tr[data-id] td.notes .note-state{bottom:4px} /* כפתורי מגע בגודל 40 */ #seehear tbody tr[data-id] .ck{width:40px;height:40px;font-size:20px} #seehear tbody tr[data-id] td.n .row-edit, #seehear tbody tr[data-id] td.n .cm-btn{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;margin:0;font-size:16px;padding:0 10px} #seehear tbody tr[data-id] .row-tools{flex-direction:row;margin:0} #seehear tbody tr[data-id] .row-tools button{min-height:40px;font-size:14px} #seehear tbody tr[data-id] .more{min-height:40px;padding:6px 12px;font-size:13px} #seehear tbody tr[data-id] .vo-t{font-size:13px} #seehear tbody tr.gap,#seehear tbody tr.addrow,#seehear tbody tr:not([data-id]){display:block} #seehear tbody tr.gap td,#seehear tbody tr.addrow td,#seehear td.ch-empty{display:block} #seehear tbody tr.gap td{height:auto;padding:4px 0} #seehear .ch-meta{font-size:13px} #seehear .sh-tools button{min-height:40px} #seehear .sh-add{min-height:40px} #seehear .sh-del{min-width:40px;min-height:40px;font-size:16px} /* מצב עריכה: ריווח פנימי כדי שהמסגרת המקווקוות לא תשב על הטקסט */ #seehear.editing tbody tr[data-id] td.ce,#seehear tbody tr.rowedit td.ce{padding:8px} #seehear tbody tr.rowedit{box-shadow:inset 0 0 0 2px #1F6F6B} /* מקום לכפתורים הצפים של collab.js (cb-dock) בתחתית, שלא יסתירו את השוט האחרון */ #p-seehear{padding-bottom:150px} /* פרק פתוח: הכותרת עוטפת יפה */ #seehear .ch-head{padding:14px 12px} #seehear .ch-meta{margin-inline-start:0;flex-basis:100%} }
-@media (max-width:760px){.prog{word-spacing:normal}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}}
+@media (max-width:760px){.prog{word-spacing:normal}.ck{width:36px;height:36px;font-size:20px}.fx-ch{padding:12px 14px 4px}.fx-ch li{gap:10px}.fx-head .n,.fx-head h3{font-size:18px}.round{min-height:44px;align-items:center}#fx-open{min-height:40px}a.ts{display:inline-block;padding:8px 4px;margin:-8px 0}.fx-ch.fold{padding-bottom:12px}.fx-tog{flex:1 0 100%;min-height:40px}.fx-own{flex:1}.fx-own select{min-height:40px;font-size:16px}}
 .crow{padding:22px 0 26px;border-bottom:1px solid var(--edge-soft)}.crow:last-child{border-bottom:0}
 .cgroup{font-size:22px;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}.cgroup span{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--faint);word-spacing:-.32em}
 .crow .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
@@ -420,6 +435,7 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
    gap       הפס שבין סצנה לבאה, למשל כמה שנים עברו. אפשר להשמיט.
    ready/done סימון התחלתי של "מוכן" ו"בוצע". סימון בדפדפן גובר עליו.
    ts        השנייה בהקלטה. נפתח עם recording של אותו סבב.
+   about     תיאור של נושא בתיקונים. נושא עם about נפתח ונסגר בלחיצה, ויש לו key (קבוע, לא משנים) ו-owner (האחראי ההתחלתי; שינוי בדף נשמר לכולם ב-comments.json).
    סבב תיקונים חדש = עוד אובייקט ב-rounds. הסבב האחרון נפתח ראשון.
    scriptFile הקובץ של התסריט, שנפתח מהתפריט בטאב חדש. נתיב יחסי לקובץ הזה.
    ========================================================================== */
@@ -469,7 +485,7 @@ const PROJECT = {
         {"id": "2.1", "time": "1808", "sec": "4", "title": "שקלוב", "see": "שוט אווירי ממבט של רחפן עם dolly in מעל המקום בו הסיפור מתרחש  - <br>ערב חורף. שקלוב מכוסה שלג: בתי עץ נמוכים, כיכר השוק, ובית הכנסת הגדול מאבן לבנה. אורות צהובים בחלונות.", "vo_en": "<b>Grandpa:</b> Natan was seventeen, and his family lived well here.", "vo_he": "<b>סבא:</b> נתן היה בן 17, ולמשפחה שלו היו כאן חיים טובים.", "notes": "שקלוב: עיר מסחר עשירה תחת שלטון רוסי, שני ירידים בשנה, מרכז של דפוס עברי (מחקר תחנה 2, A). הלבוש לפי חלק I במחקר."},
         {"id": "2.2", "time": "1808", "sec": "3", "title": "הרחוב בשלג", "see": "שלג כבד בחוץ. נתן (17), בכובע פרווה ומעיל עם צווארון פרווה, הולך מהר עם ספר תחת הזרוע ברחוב של בתי עץ נמוכים, עם גגות קרשים וגדרות כלונסאות. הוא נכנס לאחד הבתים, בית עץ כמו כל השאר ברחוב, ודופק את השלג מהמגפיים.", "vo_en": "—", "vo_he": "—", "notes": "לפי המחקר (תחנה 2, A): רוב שקלוב הייתה בתי עץ נמוכים עם גגות קרשים או קש וגדרות כלונסאות, ומבני אבן היו מעטים. הבית של המשפחה נראה כמו של השכנים ולא בולט.<br>סאונד: רוח, שלג שנדרס, צעדים. בלי מוזיקה."},
         {"id": "2.3", "time": "1808", "sec": "5", "title": "הכניסה", "see": "נתן נכנס לבית, תולה את המעיל על וו ליד הדלת, הולך לאורך המסדרון ופותח את הדלת של חדר הלימוד של אבא שלו.", "vo_en": "—", "vo_he": "—", "notes": ""},
-        {"id": "2.4", "time": "1808", "sec": "", "title": "הארגזים", "see": "נתן נמצא בחזית הדלת עם חצי דלת פתוחה <br>מתחיל ב behind the soulders מאחורי נתן ורואים את האבא מביט אל נתן תוך כדי שהוא מתחיל לדבר ובזמן שהאבא אורז את אחד סיפרי התורה", "vo_en": "<b>Natan</b> <i>(astonished)</i><b>:</b> Dad… why are you packing away the holy books?<br><b>Shmuel</b> <i>(proudly)</i><b>:</b> Son, we're going to the Holy Land.", "vo_he": "<b>נתן</b> <i>(בהשתאות)</i><b>:</b> אבא, למה אתה אורז את ספרי הקודש?<br><b>שמואל</b> <i>(מלא גאווה)</i><b>:</b> בן, אנחנו עוברים לארץ הקודש.", "notes": ""},
+        {"id": "2.4", "time": "1808", "sec": "", "title": "הארגזים", "see": "נתן נמצא בחזית הדלת עם חצי דלת פתוחה <br>מתחיל ב behind the soulders מאחורי נתן ורואים את האבא מביט אל נתן תוך כדי שהוא מתחיל לדבר ובזמן שהאבא אורז את אחד סיפרי התורה", "vo_en": "<b>Natan</b> <i>(astonished)</i><b>:</b> Dad… why are you packing?<br><b>Shmuel</b> <i>(proudly)</i><b>:</b> Son, we're going to the Holy Land.", "vo_he": "<b>נתן</b> <i>(בהשתאות)</i><b>:</b> אבא, למה אתה אורז?<br><b>שמואל</b> <i>(מלא גאווה)</i><b>:</b> בן, אנחנו עוברים לארץ הקודש.", "notes": ""},
         {"id": "2.5", "time": "1808", "sec": "", "title": "ירושלים?", "see": "נתן לא זז. הוא נכנס צעד לתוך החדר, מול אבא שלו והארגזים.", "vo_en": "<b>Natan:</b> Dad, they say there's plague there, and life is hard. Here we have a home, respect, Torah. I don't want to leave.", "vo_he": "<b>נתן:</b> אבא, שמעתי שיש שם מגפות והחיים שם קשים. כאן יש לנו בית, כבוד, תורה. אני לא רוצה לעזוב.", "notes": ""},
         {"id": "2.6", "time": "1808", "sec": "", "title": "התורה השלמה", "see": "שמואל מצביע על כרך סדר זרעים הפתוח על השולחן. נתן מסתכל על הדף, ואחר כך על אבא שלו.", "vo_en": "<b>Shmuel:</b> All our lives we study how to keep the commandments, and not one of them can be fulfilled here, in exile.<br><b>Natan:</b> And how exactly do we get there, Dad?", "vo_he": "<b>שמואל:</b> כל השנים אנחנו לומדים לקיים מצוות, ואת אף אחת מהן אי אפשר לקיים כאן, בגלות.<br><b>נתן:</b> ואיך בדיוק נגיע לשם, אבא?", "notes": "מצוות התלויות בארץ היו מניע מרכזי של הפרושים, תלמידי הגר\"א. היציאה בחורף מתאימה: הקבוצה הראשונה הגיעה לארץ באלול תקס\"ח (1808)."},
         {"id": "2.7", "time": "1808–1809", "sec": "20", "title": "מונטאז׳ המסע", "see": "קאט חד מהבית למונטאז׳ של המסע. בכל שוט הם במקום אחר, עם כלי תחבורה אחר:<br>1. שקלוב, שלג: מזחלת מכוסה עם שלושה סוסים.<br>2. דרך עפר: עגלון יהודי מוביל את העגלה.<br>3. נהר: המרכבה והסוסים על מעבורת, בלילה.<br>4. הערבה: המרכבה בערבה, עם פרשים שמלווים אותה.<br>בין השוטים: מפה תקופתית בדיו על נייר ישן, וקו המסלול מתקדם עליה מתחנה לתחנה.", "vo_en": "<b>Grandpa:</b> They traveled for more than a year. The road was hard, but they never gave up on reaching the Land of Israel.", "vo_he": "<b>סבא:</b> הם נסעו יותר משנה. בתנאים קשים, ולכל האורך לא ויתרו כדי להגיע לארץ ישראל.", "notes": "מונטאז׳ של כ-20 שניות. כלי התחבורה לפי המחקר: קיביטקה ועגלות מכוסות ביבשה, מעבורות על הנהרות, ספינת מפרש של ספנים יוונים-עות׳מאנים, סירות קטנות לחוף בעכו, ושיירת בהמות בגליל (מחקר C ו-D).<br>המבט בחוף סוגר את הוויכוח מהבית בשקלוב.<br>אפקט מפה: נקודות המסלול לפי הטאב \"מפת המסע\" (תחנות 1–7).<br>המסע ארך כ-15 חודשים ולווה ברעב. לפי רוב המקורות הספינות הגיעו לעכו; לפי מקור עברי אחד, הקבוצה הראשונה נחתה בחיפה. לבדוק לפני שמחליטים."},
@@ -538,6 +554,42 @@ const PROJECT = {
       open: [
         '<b>אורך הסרט:</b> היעד כ-10 דקות. קובע גם את המחיר.',
         '<b>הסיום:</b> האם צריך את יואב ויונתן נכנסים לבית הכנסת היום, או לסיים בגילוי בחדר.',
+      ],
+    },
+    { id: 'r2', title: 'סבב 2', date: '22.12.2026', source: 'מהשיחה עם מיכאל וביה', recording: 'https://fathom.video/calls/943953233?timestamp=',
+      note: 'לחיצה על נושא פותחת את הפירוט. שם האחראי משותף לכולם. הסימונים נשמרים בדפדפן הזה. הזמן שליד כל מטלה פותח את הרגע בהקלטה.',
+      groups: [
+        { n: 1, key: 'family', owner: 'עדו', title: 'אמא ובת במסע', sc: '⁦2.4–2.7⁩', about: 'היום רק נתן ושמואל יוצאים לדרך. מיכאל רוצה שגם אמא ובת יעזבו את הבית וייסעו איתם לארץ. צריך לבנות את שתי הדמויות, ואז לשלב אותן בסצנת הבית ובשוטי המסע.', items: [
+          { id: 'f', text: '<b>לבנות את שתי הדמויות:</b> האמא (אשתו של שמואל) והבת (אחות של נתן).' },
+          { id: 'e', text: '<b>לשלב אותן בבית ובמסע.</b> לעצור את שוט 2.7 עד שהדמויות מוכנות, ולבדוק אם הן צריכות להיראות גם בטיוטת השלג.' },
+        ]},
+        { n: 2, key: 's24', owner: 'עדו', title: 'השורה של נתן', sc: '2.4', about: 'המילים "the holy books" יורדות. נתן אומר רק: "Dad… why are you packing?". התסריט כבר עודכן.', items: [
+          { id: 'g', ts: 2921, text: '<b>לתקן את הסאונד בסרטון.</b> כנראה מספיק לחתוך, בלי טייק חדש.' },
+        ]},
+        { n: 3, key: 's26', owner: 'עדו', title: 'הספר על השולחן', sc: '2.6', about: 'במקום סידור צריך להיות חומש תורה, סגור. מיכאל ביקש שיהיה כתוב עליו תנ"ך. לפני שמייצרים, מחכים לכיתוב המדויק.', items: [
+          { id: 'h', ts: 2144, text: '<b>להחליף את הספר בשוט,</b> אחרי שהכיתוב נסגר.' },
+        ]},
+        { n: 4, key: 'saba', owner: 'אביחי', title: 'סבא ויונתן: עלילה משלהם', sc: 'חלקי החדר', about: 'הם כבר לא רק מספרים את הסיפור, אלא חלק מהסרט. מתחילים בחדר, ממשיכים לסעודת ליל הסדר עם המשפחה, ובסוף נכנסים לבית הכנסת.', items: [
+          { id: 'a', ts: 2742, text: '<b>לכתוב את העלילה בתסריט:</b> חדר, ליל הסדר, בית הכנסת.' },
+          { id: 'b', ts: 2702, text: '<b>לשמור על השאלות של יונתן</b> לאורך כל הסרט. זה מתחבר למסורת של פסח, שבה הילדים שואלים. חלק מהשאלות עוברות לשולחן הסדר.' },
+          { id: 'c', ts: 2796, text: '<b>"לשנה הבאה בירושלים הבנויה".</b> המשפחה אומרת את זה יחד בסוף הסדר, לפני הכניסה לבית הכנסת.' },
+        ]},
+        { n: 5, key: 's16', owner: 'אביחי', title: 'הרומאים', sc: '1.6', about: 'הרעיון נשאר, אבל שני השוטים הרגישו למיכאל מאולצים, והשני גם קולנועי מדי לסרט.', items: [
+          { id: 'd', ts: 2579, text: '<b>שוטים חדשים.</b> לצלם מגבוה יותר ולהראות את החורבן של כל העיר.' },
+        ]},
+        { n: 6, key: 'aliyah1', owner: 'אביחי', title: 'העלייה הראשונה (⁦1881–1903⁩)', sc: 'חדש, לפני פרק 3', about: 'היא חסרה בסרט, ולמיכאל היא חשובה מאוד. נתן נשאר עם תלמידי הגר״א, והעלייה הראשונה נכנסת בין הסיפור שלו למעפילים.', items: [
+          { id: 'i', ts: 2518, text: '<b>להוסיף כמה תמונות או קטע קצר,</b> בלי להפוך את הסרט לדוקומנטרי.' },
+        ]},
+        { n: 7, key: 'later', owner: 'אביחי', title: 'ירושלים ופנורמות', sc: 'משימות להמשך', about: 'דברים שעלו בשיחה ולא שייכים לשוט מסוים בסרט.', items: [
+          { id: 'j', ts: 1778, text: '<b>טבלת השוואה למודל ירושלים.</b> המודל שלנו מול המודל של מוזיאון ישראל ומול מקורות אחרים, ולשלוח למיכאל.' },
+          { id: 'k', ts: 1973, tag: 'לבדוק', text: '<b>וידאו 360</b> של הליכה בירושלים: האם זה אפשרי.' },
+          { id: 'l', ts: 3086, text: '<b>להכניס חיים לכיכר בפנורמה,</b> אחרי שמגיעים קובצי הפנורמות.' },
+        ]},
+      ],
+      open: [
+        '<b>המעבר לליל הסדר:</b> באיזה חלק סבא ויונתן עוברים מהחדר לשולחן.',
+        '<b>המשפחה בסדר:</b> מי יושב ליד השולחן, והאם גם אחות של יונתן שואלת שאלות.',
+        '<b>הכיתוב על הספר (2.6):</b> חומש ותנ"ך הם שני ספרים שונים. לבחור מה כתוב על הכריכה.',
       ],
     },
   ],
@@ -1115,21 +1167,54 @@ const PROJECT = {
     $('#round-body').innerHTML = '<p class="sintro">' + link + 'מסמנים כל מטלה שהסתיימה.</p>' +
       '<div class="fx-bar"><span class="prog" id="fx-prog"></span><span class="fx-track"><i id="fx-fill"></i></span><button type="button" class="btn" id="fx-open" aria-pressed="false">רק מה שפתוח</button></div>' +
       (r.note ? '<p class="note">' + r.note + '</p>' : '') + '<div id="fx-list">' + r.groups.map(function (g) {
-        return '<div class="fx-ch"><div class="fx-head"><span class="n">' + esc(g.n) + '</span><h3>' + esc(g.title) + '</h3>' + (g.sc ? '<span class="sc">' + esc(g.sc) + '</span>' : '') + '<span class="cnt"></span></div><ul>' + g.items.map(function (it) {
+        var fold = !!g.about, open = fold && fixOpen(r, g), head = '<span class="n">' + esc(g.n) + '</span><h3>' + esc(g.title) + '</h3>' + (g.sc ? '<span class="sc">' + esc(g.sc) + '</span>' : '');
+        return '<div class="fx-ch' + (fold ? ' fold' + (open ? ' open' : '') : '') + '"' + (g.key ? ' data-g="' + esc(g.key) + '"' : '') + '><div class="fx-head">' +
+          (fold ? '<button type="button" class="fx-tog" aria-expanded="' + open + '">' + head + '</button>' + ownerHtml(r, g) : head) + '<span class="cnt"></span></div><div class="fx-body"' + (fold && !open ? ' hidden' : '') + '>' + (fold ? '<p class="fx-about">' + g.about + '</p>' : '') + '<ul>' + g.items.map(function (it) {
           var ts = it.ts != null ? (r.recording ? ' <a class="ts" target="_blank" rel="noopener" href="' + esc(r.recording + it.ts) + '">' + mmss(it.ts) + '</a>' : ' <span class="ts">' + mmss(it.ts) + '</span>') : '';
           return '<li data-id="' + esc(it.id) + '"><button type="button" class="ck" aria-pressed="false" aria-label="סמן כבוצע"></button><div class="tx">' + (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') + it.text + ts + '</div></li>';
-        }).join('') + '</ul></div>';
+        }).join('') + '</ul></div></div>';
       }).join('') + '</div>' + (r.open && r.open.length ? '<div class="fx-open"><h3>פתוח להחלטה</h3><ul>' + r.open.map(function (o) { return '<li>' + o + '</li>'; }).join('') + '</ul></div>' : '');
     $('#fx-list').addEventListener('click', function (e) {
+      var tg = e.target.closest('.fx-tog');
+      if (tg) {
+        var bx = tg.closest('.fx-ch'), on = !bx.classList.contains('open'), o = getJ(OKEY, {});
+        o[r.id + '.' + bx.dataset.g] = on; setJ(OKEY, o);
+        bx.classList.toggle('open', on); tg.setAttribute('aria-expanded', on); $('.fx-body', bx).hidden = !on;
+        return;
+      }
       var b = e.target.closest('.ck'); if (!b) return;
       var id = b.closest('li').dataset.id, it = null;
       r.groups.forEach(function (g) { g.items.forEach(function (x) { if (x.id === id) it = x; }); });
       var d = fixDone(); d[r.id + '.' + id] = !isDone(r, it, d); setJ(FKEY, d); paintRound(); drawRounds(); stats();
     });
+    $('#fx-list').addEventListener('change', function (e) {
+      var sel = e.target.closest('.fx-own select'); if (!sel) return;
+      var bx = sel.closest('.fx-ch'), g = r.groups.filter(function (x) { return x.key === bx.dataset.g; })[0], er = $('.er', bx);
+      er.textContent = '';
+      if (!window.COLLAB || !COLLAB.setOwner) { paintOwners(); er.textContent = 'לא נשמר'; return; }
+      sel.disabled = true;
+      COLLAB.setOwner(r.id + '.' + g.key, sel.value, g.title).catch(function (x) { if (x.code !== 'cancel') er.textContent = 'לא נשמר'; return COLLAB.reload(); }).then(function () { sel.disabled = false; paintOwners(); });
+    });
     var ob = $('#fx-open');
     ob.addEventListener('click', function () { var on = ob.getAttribute('aria-pressed') !== 'true'; ob.setAttribute('aria-pressed', on); $('#round-body').classList.toggle('onlyopen', on); });
     paintRound();
   }
+  /* האחראי על כל נושא: ברירת המחדל ב-owner, ושינוי בדף נשמר לכולם (collab.js) */
+  var OWNERS = ['אביחי', 'עדו', 'שניהם', 'עוד לא נקבע'], OKEY = 'fixes-unfolded';
+  function fixOpen(r, g) { return !!getJ(OKEY, {})[r.id + '.' + g.key]; }
+  function ownerOf(r, g) { return (window.COLLAB && COLLAB.owner && COLLAB.owner(r.id + '.' + g.key)) || g.owner || 'עוד לא נקבע'; }
+  function ownerHtml(r, g) {
+    var cur = ownerOf(r, g);
+    return '<label class="fx-own"><span>אחראי</span><select>' + OWNERS.map(function (n) { return '<option value="' + esc(n) + '"' + (n === cur ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') + '</select><span class="er" aria-live="polite"></span></label>';
+  }
+  function paintOwners() {
+    var r = currentRound();
+    $$('#fx-list .fx-ch[data-g]').forEach(function (bx) {
+      var g = r.groups.filter(function (x) { return x.key === bx.dataset.g; })[0], sel = $('.fx-own select', bx);
+      if (g && sel && !sel.disabled) { var v = ownerOf(r, g); if (sel.value !== v) sel.value = v; }
+    });
+  }
+  document.addEventListener('collab-loaded', paintOwners);
   function paintRound() {
     var r = currentRound(), d = fixDone(), done = 0, all = 0;
     $$('#fx-list .fx-ch').forEach(function (box, gi) {
