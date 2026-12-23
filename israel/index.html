@@ -262,14 +262,18 @@ a.ts:hover{color:#000}
 .fx-about{font-size:16px;line-height:1.6;margin:10px 0 12px}
 .onlyopen .fx-ch li.done,.onlyopen .fx-ch.alldone{display:none}
 .fx-ch.focus{border-color:#6A4C93;box-shadow:0 0 0 1px #6A4C93}
-.fx-tks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fx-tks{display:inline-grid;grid-template-columns:minmax(0,1fr);width:100%;gap:10px;margin-top:10px;text-decoration:none}
+.fx-tk{border-inline-start:3px solid #DCD2EA;padding-inline-start:12px}
+.fx-tk-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.fx-tk-s{font-size:12.5px;color:var(--faint)}
+.fx-tk-t{margin:6px 0 2px;font-size:15.5px;line-height:1.6;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.fx-ch li.done .fx-tk-t{color:var(--faint)}
 .fx-tks:empty{display:none}
 .tkl{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;line-height:1.3;color:#6A4C93;background:#F3EFF8;border:1px solid #DCD2EA;border-radius:999px;padding:5px 12px;text-decoration:none}
 a.tkl:hover,a.tkl:focus-visible{border-color:#6A4C93}
 .tkl i{font-style:normal;font-weight:400;color:#946512}
 .tkl.fixed i{color:var(--ok-ink)}
 span.tkl{background:none;border-color:transparent;padding-inline:0;font-weight:400;color:var(--faint)}
-.fx-ch li.done .fx-tks{text-decoration:none;display:inline-flex}
 .fx-open{border:1px solid #000;border-radius:var(--r);padding:16px 18px;margin:22px 0 0}
 .fx-open h3{font-size:18px;letter-spacing:.02em;margin:0 0 6px}
 .fx-open ul{margin:0;padding-inline-start:20px}
@@ -575,8 +579,8 @@ const PROJECT = {
         { n: 2, key: 's24', owner: 'עדו', title: 'השורה של נתן', sc: '2.4', about: 'המילים "the holy books" יורדות. נתן אומר רק: "Dad… why are you packing?". התסריט כבר עודכן.', items: [
           { id: 'g', ts: 2921, tickets: ['tkt_mxr8ozwtrby3uv'], text: '<b>לייצר את הטייק מחדש</b> עם השורה החדשה, בלי "the holy books".' },
         ]},
-        { n: 3, key: 's26', owner: 'עדו', title: 'הספר על השולחן', sc: '2.6', about: 'במקום סידור צריך להיות חומש תורה, סגור. מיכאל ביקש שיהיה כתוב עליו תנ"ך. לפני שמייצרים, מחכים לכיתוב המדויק.', items: [
-          { id: 'h', ts: 2144, tickets: ['tkt_my020maicpmnf7'], text: '<b>להחליף את הספר בשוט,</b> אחרי שהכיתוב נסגר.' },
+        { n: 3, key: 's26', owner: 'עדו', title: 'הספר על השולחן', sc: '2.6', about: 'במקום סידור צריך להיות חומש תורה, סגור. על הכריכה כתוב "תורה". זה גם הספר שממשיך לכל הדורות.', items: [
+          { id: 'h', ts: 2144, tickets: ['tkt_my020maicpmnf7'], text: '<b>להחליף את הספר בשוט</b> לחומש סגור, עם הכיתוב "תורה" על הכריכה.' },
         ]},
         { n: 4, key: 'saba', owner: 'אביחי', title: 'סבא ויונתן: עלילה משלהם', sc: 'חלקי החדר', about: 'הם כבר לא רק מספרים את הסיפור, אלא חלק מהסרט. מתחילים בחדר, ממשיכים לסעודת ליל הסדר עם המשפחה, ובסוף נכנסים לבית הכנסת.', items: [
           { id: 'a', ts: 2742, text: '<b>לכתוב את העלילה בתסריט:</b> חדר, ליל הסדר, בית הכנסת.' },
@@ -598,7 +602,6 @@ const PROJECT = {
       open: [
         '<b>המעבר לליל הסדר:</b> באיזה חלק סבא ויונתן עוברים מהחדר לשולחן.',
         '<b>המשפחה בסדר:</b> מי יושב ליד השולחן, והאם גם אחות של יונתן שואלת שאלות.',
-        '<b>הכיתוב על הספר (2.6):</b> חומש ותנ"ך הם שני ספרים שונים. לבחור מה כתוב על הכריכה.',
       ],
     },
   ],
@@ -1237,7 +1240,8 @@ const PROJECT = {
     $$('#fx-list .fx-tks').forEach(function (el) {
       var id = el.dataset.tks, it = null;
       r.groups.forEach(function (g) { g.items.forEach(function (x) { if (x.id === id) it = x; }); });
-      el.innerHTML = it ? it.tickets.map(function (x) { x = ticketRef(x); return TICKETS.link(x.id, x.shot); }).join('') : '';
+      var html = it ? it.tickets.map(function (x) { x = ticketRef(x); return TICKETS.note(x.id, x.shot); }).join('') : '';
+      if (el._html !== html) { el._html = html; el.innerHTML = html; }
     });
   }
   document.addEventListener('tickets-loaded', paintTickets);

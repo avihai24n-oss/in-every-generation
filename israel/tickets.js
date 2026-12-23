@@ -23,6 +23,9 @@
  * קישור לטיקט: #tickets/<ticketId> פותח את הטאב על הכרטיס שלו. הערת לקוח ב"תיקונים" מקשרת לשם
  * (window.TICKETS.link), והכרטיס מקשר חזרה להערה (window.FIXES.ofTicket ב-index.html).
  *
+ * בשרת המקומי הדף גם מתעדכן לבד: כשנכנסים אליו (או חוזרים אליו) רץ אותו סנכרון ברקע, לכל היותר פעם
+ * ב-AUTO_EVERY בכל הטאבים יחד, ומה שהשתנה מצויר בלי טעינה מחדש (autoSync). באוויר אין רענון אוטומטי.
+ *
  * אנגלית: הטקסטים של הממשק נכתבים כאן בשתי השפות (T). טקסט ההערה עצמו עובר דרך i18n.js.
  */
 (function () {
@@ -46,7 +49,7 @@
     return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + '.' + d.getFullYear() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
 
-  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=5';
+  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'tickets.css?v=6';
   document.head.appendChild(css);
 
   var DATA = null;      /* tickets.json, או null כשאין קובץ */
@@ -60,7 +63,7 @@
   function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   var PENDING = {};     /* באוויר: שינויי סטטוס שמחכים לסנכרון. ticketId -> { status, by, at } */
   var saving = {}, cardMsg = {};
-  var loaded = false, focusId = '';   /* הטיקט שהקישור הצביע עליו */
+  var loaded = false, stale = false, autoRun = null, focusId = '';   /* הטיקט שהקישור הצביע עליו */
 
   var host = document.createElement('section'); host.id = 'tickets';
   pane.appendChild(host);
@@ -106,6 +109,8 @@
     var s = t.shot || shot;
     return s ? T('שוט ', 'Shot ') + '<bdi>' + esc(s) + '</bdi>' + (t.takeNo != null ? ' · ' + T('טייק ', 'Take ') + t.takeNo : '') : '';
   }
+  /* הטקסט של הטיקט בלי שורת הזיהוי "לקוח · סבב 2 · נושא N" */
+  function noteText(t) { return String(t.text || '').replace(/^[ \t]*לקוח · סבב .*$/gm, '').replace(/\n{3,}/g, '\n\n').trim(); }
   /* הקישור חזרה להערת הלקוח. שם הסבב והנושא באים מ-index.html, ו-i18n.js מתרגם אותם */
   function clientLink(t) {
     var c = window.FIXES && window.FIXES.ofTicket(t.id);
@@ -190,19 +195,26 @@
     ready: function () { return loaded && !!DATA; },
     /* הקישור שמופיע ליד הערת לקוח. טיקט שכבר לא ברשימה: הטייק שלו ירד מהטיימליין */
     link: function (id, shot) {
-      var t = DATA && DATA.tickets.filter(function (x) { return x.id === id; })[0];
+      var t = byId(id);
       if (!t) return '<span class="tkl gone no-i18n"><span>' + (shot ? T('שוט ', 'Shot ') + '<bdi>' + esc(shot) + '</bdi>: ' : '') + T('הטייק ירד מהטיימליין', 'The take left the timeline') + '</span></span>';
       var fixed = eff(t) === 'fixed';
       return '<a class="tkl no-i18n ' + (fixed ? 'fixed' : 'open') + '" href="#tickets/' + esc(id) + '" title="' + esc(t.take) + '"><span>' + T('טיקט', 'Ticket') + ' · ' + (shotLabel(t, shot) || esc(t.take)) + '</span><i>' + (fixed ? T('תוקן', 'Fixed') : T('לא תוקן', 'Not fixed')) + '</i></a>';
+    },
+    /* מתחת להערת הלקוח: הקישור, והטקסט העדכני של הטיקט כפי שהוא כתוב בעורך */
+    note: function (id, shot) {
+      var t = byId(id), text = t ? noteText(t) : '';
+      return '<div class="fx-tk"><div class="fx-tk-h">' + this.link(id, shot) + (t ? '<span class="fx-tk-s no-i18n">' + T('הנוסח בטיקט', 'As written in the ticket') + (stale ? ' · ' + T('לא התעדכן', 'not updated') : '') + '</span>' : '') + '</div>' +
+        (text ? '<p class="fx-tk-t" dir="auto">' + esc(text) + '</p>' : '') + '</div>';
     }
   };
+  function byId(id) { return (DATA && DATA.tickets.filter(function (x) { return x.id === id; })[0]) || null; }
   function hashId() { var h = location.hash.slice(1).split('/'); return h[0] === 'tickets' && h[1] ? h[1] : ''; }
   var stopScroll = 0;
   function goTicket() {
     var id = hashId(), had = focusId;
     focusId = id;
     if (!loaded || (!id && !had)) return;
-    var t = id && DATA && DATA.tickets.filter(function (x) { return x.id === id; })[0];
+    var t = id && byId(id);
     if (id && !t) { focusId = ''; draw(); say(T('הטיקט הזה כבר לא ברשימה.', 'This ticket is no longer in the list.')); return; }
     /* הסינון עובר ל"הכול" רק כשהוא מסתיר את הטיקט */
     if (t && filter !== 'all' && (filter === 'fixed') !== (eff(t) === 'fixed')) filter = 'all';
@@ -283,7 +295,7 @@
       if (e && e.code !== 'cancel') cardMsg[t.id] = T('הסטטוס לא נשמר: ', 'The status was not saved: ') + (e.message || e);
     };
     if (LOCAL) {
-      return fetch('/api/tickets/status', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: t.id, status: status }) })
+      return idle().then(function () { return fetch('/api/tickets/status', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: t.id, status: status }) }); })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.error || j.ok === false) throw new Error(j.error || 'HTTP ' + r.status); }); })
         .then(function () { done(); }, done).then(load)
         .then(function () { if (CO && CO.refreshStatus) CO.refreshStatus(); });
@@ -330,7 +342,7 @@
   function paintRefresh() {
     var b = host.querySelector('.tk-refresh'), st = host.querySelector('.tk-rf'), sy = host.querySelector('.tk-sync');
     if (b) { b.disabled = busy; b.textContent = busy ? T('מרענן…', 'Refreshing…') : T('רענן', 'Refresh'); }
-    if (sy) { var c = checkedAt(); sy.textContent = c ? T('נבדק לאחרונה: ', 'Last checked: ') + when(new Date(c).toISOString()) : ''; }
+    if (sy) { var c = checkedAt(); sy.textContent = c ? T('נבדק לאחרונה: ', 'Last checked: ') + when(new Date(c).toISOString()) : ''; if (stale) sy.textContent += (c ? ' · ' : '') + T('לא התעדכן', 'not updated'); }
     if (st) {
       st.className = 'tk-rf' + (msg ? ' err' : '');
       st.innerHTML = msg || esc(info);
@@ -359,10 +371,79 @@
     if (LOCAL) return refreshLocal();
     refreshLive();
   }
+  function syncLocal() {
+    return fetch('/api/tickets/sync', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.error || j.ok === false) throw new Error(j.error || 'HTTP ' + r.status); return j; }); });
+  }
+
+  /* --- בשרת המקומי: רענון ברקע ---
+     השרת מריץ סנכרון אחד בכל פעם. לכן לחיצה על "רענן" או "תוקן" מחכה שהריצה ברקע תסתיים (idle). */
+  var AUTO_EVERY = 3 * 60000, AUTOKEY = 'ieg-tickets-auto', NEWKEY = 'ieg-tickets-new';
+  function idle() { return (autoRun || Promise.resolve()).catch(function () {}); }
+  function autoSync() {
+    if (!LOCAL || COLLECT || busy || autoRun || document.hidden || Object.keys(saving).length) return;
+    var now = Date.now(), last = +lsGet(AUTOKEY) || 0;
+    if (last <= now && now - last < AUTO_EVERY) return;
+    lsSet(AUTOKEY, String(now));   /* לפני הריצה: טאב אחר או טעינה מחדש לא יתחילו עוד אחת */
+    autoRun = syncLocal().then(function (j) {
+      var was = stale; stale = false;
+      lsSet(CHKKEY, String(Date.now()));
+      if (j.changed === false && !was) { paintRefresh(); return; }
+      lsSet(NEWKEY, String(Date.now()));   /* טאבים אחרים של הדשבורד */
+      return true;
+    }, function () { stale = true; return true; }).then(function (redraw) {
+      autoRun = null;
+      if (CO && CO.refreshStatus) CO.refreshStatus();
+      if (redraw) softLoad();
+    });
+  }
+  /* מצייר את מה שהשתנה בלי לזוז: הגלילה נשארת על מה שרואים, וסרטון לא נקטע */
+  var softTimer = 0;
+  function playing() {
+    return !!document.fullscreenElement || [].some.call(host.querySelectorAll('video'), function (v) { return !v.paused && !v.ended; });
+  }
+  function softLoad() {
+    clearTimeout(softTimer);
+    /* בשניות הראשונות הדף עוד חוזר למקום שלו, וסרטון שמתנגן מסתיים קודם */
+    var hold = performance.now() < 3300 ? 3300 - performance.now() : playing() || busy || Object.keys(saving).length ? 1500 : 0;
+    if (hold) { softTimer = setTimeout(softLoad, hold); return; }
+    fetch('tickets.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (j) {
+      if (playing() || busy || Object.keys(saving).length) { softTimer = setTimeout(softLoad, 1500); return; }
+      if (j && Array.isArray(j.tickets)) { DATA = j; DATA.tickets.sort(cmp); }
+      still(draw);
+    });
+  }
+  /* מה שרואים עכשיו למעלה במסך נשאר באותו גובה, גם כשמשהו מעליו נעלם או התארך */
+  function still(fn) {
+    var sel = !pane.hidden ? '#tickets .tk-card' : '#fx-list .fx-ch li', root = document.documentElement;
+    var key = function (e) { return e.dataset.id; }, seen = [].filter.call(document.querySelectorAll(sel), function (e) { var b = e.getBoundingClientRect(); return b.height && b.bottom > 70; })
+      .map(function (e) { return { k: key(e), y: e.getBoundingClientRect().top }; });
+    var y = window.scrollY, vids = {}, act = document.activeElement && host.contains(document.activeElement);
+    [].forEach.call(host.querySelectorAll('.tk-card'), function (c) { var v = c.querySelector('video'); if (v) vids[key(c)] = v; });
+    root.style.overflowAnchor = 'none';
+    fn();
+    /* הסרטון הקיים חוזר לכרטיס שלו: נשאר במקום שבו עצרו אותו, ולא נטען שוב */
+    [].forEach.call(host.querySelectorAll('.tk-card'), function (c) {
+      var v = c.querySelector('video'), o = vids[key(c)];
+      if (v && o && o.getAttribute('src') === v.getAttribute('src')) v.parentNode.replaceChild(o, v);
+    });
+    if (y > 0) {
+      var now = {}; [].forEach.call(document.querySelectorAll(sel), function (e) { now[key(e)] = e; });
+      var left = seen.filter(function (x) { return now[x.k]; });
+      /* עדיף משהו שהראש שלו נראה: כרטיס חתוך למעלה יכול להשתנות בגובה ולהזיז את מה שמתחתיו */
+      var a = left.filter(function (x) { return x.y >= 70; })[0] || left[0];
+      window.scrollTo(0, a ? window.scrollY + now[a.k].getBoundingClientRect().top - a.y : y);
+    }
+    if (act && !host.contains(document.activeElement)) { var b = host.querySelector('.tk-refresh'); if (b) b.focus({ preventScroll: true }); }
+    requestAnimationFrame(function () { root.style.overflowAnchor = ''; });
+  }
+  if (LOCAL && !COLLECT) {
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && loaded) autoSync(); });
+    window.addEventListener('storage', function (e) { if (e.key === NEWKEY && e.newValue && loaded) { stale = false; softLoad(); } });
+  }
   function refreshLocal() {
-    fetch('/api/tickets/sync', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.error || j.ok === false) throw new Error(j.error || 'HTTP ' + r.status); return j; }); })
-      .then(function (j) { return done(describe(j) + (j.warnings && j.warnings.length ? ' · ' + j.warnings.join(' · ') : '')); })
+    idle().then(syncLocal)
+      .then(function (j) { stale = false; lsSet(AUTOKEY, String(Date.now())); return done(describe(j) + (j.warnings && j.warnings.length ? ' · ' + j.warnings.join(' · ') : '')); })
       .catch(function (e) { fail(esc(T('הרענון נכשל: ', 'The refresh failed: ') + e.message)); })
       .then(function () { if (CO && CO.refreshStatus) CO.refreshStatus(); });
   }
@@ -475,5 +556,5 @@
     ((j && j.chapters) || []).forEach(function (c) { (c.scenes || []).forEach(function (s) { if (s.id && s.title) TITLES[s.id] = String(s.title).replace(/<[^>]*>/g, ''); }); });
     if (DATA) draw();
   }).catch(function () {});
-  load().then(function () { goTicket(); resume(); });
+  load().then(function () { goTicket(); resume(); autoSync(); });
 })();
