@@ -16,6 +16,15 @@ pictures changed, status changed. The result goes into tickets.json ("lastSync")
 When nothing changed, no file is touched (the repo stays byte-identical) and the summary says
 "changed": false, so the workflow makes no empty commit.
 
+A ticket whose take LEFT THE TIMELINE is left out ("retired"): it was written on a timeline clip
+(it has a clipId) and no clip uses its take any more: not on the main tracks, not inside any
+compound, not on the tracks waiting behind an open compound; sound alone still counts as use. The
+same rule as retiredTicketIds() in the editor (our-editor/src/model/tickets.ts), which hides it
+too. Nothing is deleted in the editor: when the take is back on the timeline, the ticket is back
+here on the next sync. A note written on a Media item (no clipId) is never retired. The summary
+counts them apart: "retired" = left now because the take left the timeline, "removed" = deleted
+in the editor.
+
 Nothing that already exists is downloaded or encoded again; files of tickets that are gone are
 removed. tickets.json is written to a temp file and renamed, so it is never half written.
 Prints a short JSON summary. Exit code is not 0 when the sync failed.
@@ -172,7 +181,8 @@ def utc(ms):
 
 def read_source(project, source_json):
     """The tickets of the project, as rows: { id, take, text, timeSec, author, date, status,
-    fixedAt, onTimeline, takeKey, takeProxyKey, images: [{ key, name }] }."""
+    fixedAt, onTimeline, retired, takeKey, takeProxyKey, images: [{ key, name }] }. ALL of them:
+    a retired one (its take left the timeline, see the header) is marked, sync() leaves it out."""
     if source_json:
         return json.load(open(source_json, encoding='utf-8'))
     pid = project_id(project)
@@ -205,6 +215,7 @@ def read_source(project, source_json):
             'author': k.get('author') or '', 'date': utc(k.get('createdAt')),
             'status': 'fixed' if fixed else 'open', 'fixedAt': utc(k.get('fixedAt')) if fixed else None,
             'onTimeline': k.get('assetId') in used,
+            'retired': bool(k.get('clipId')) and k.get('assetId') not in used,
             'takeKey': a.get('blobKey') or None, 'takeProxyKey': a.get('proxyKey') or None,
             'images': [{'key': i['key'], 'name': i.get('name') or ''}
                        for i in (k.get('images') if isinstance(k.get('images'), list) else [])
@@ -531,6 +542,10 @@ def sync(site, project, source_json, set_status=None):
         applied, waiting = apply_pending(project, src.get('tickets') or [])
         if applied:
             src = read_source(project, source_json)
+    # tickets whose take left the timeline stay in the editor's document, but not on the dashboard
+    everything = [r for r in src.get('tickets') or [] if r.get('id')]
+    retired = [r for r in everything if r.get('retired')]
+    active = [r for r in everything if not r.get('retired')]
     out_root = os.path.join(isr, 'tickets')
     takes_dir = os.path.join(out_root, 'takes')
     stats = {'videosEncoded': 0, 'videosRestored': 0, 'videosDropped': 0, 'postersMade': 0, 'imagesMade': 0, 'removed': 0}
@@ -567,7 +582,7 @@ def sync(site, project, source_json, set_status=None):
         return waiting.get(row.get('id'), row.get('status')) != 'fixed'
 
     # a take keeps its video on the site only while one of its tickets is open
-    open_takes = {ident_of(r) for r in src.get('tickets') or [] if is_open(r)}
+    open_takes = {ident_of(r) for r in active if is_open(r)}
     sources = {}        # take -> a 480p preview file to read from (site, cache or just encoded) / None
     origin = {}         # take -> 'site' | 'cache' | 'encoded': where that file came from
 
@@ -635,10 +650,11 @@ def sync(site, project, source_json, set_status=None):
             shutil.copyfile(dest, cached + '.part')
             os.replace(cached + '.part', cached)
 
-    for row in src.get('tickets') or []:
-        tid = row.get('id')
-        if not tid:
-            continue
+    for row in retired:     # their files leave below; the preview stays in the cache for a comeback
+        if ident_of(row):
+            save_to_cache(row)
+    for row in active:
+        tid = row['id']
         tdir = os.path.join(out_root, safe(tid))
         shot, take_no = parse_name(row.get('take'), known)
         t = row.get('timeSec') if isinstance(row.get('timeSec'), (int, float)) else None
@@ -721,7 +737,7 @@ def sync(site, project, source_json, set_status=None):
         for d in os.listdir(CACHE):
             if d.startswith('tkt_') and os.path.isdir(os.path.join(CACHE, d)):
                 shutil.rmtree(os.path.join(CACHE, d), ignore_errors=True)
-        live = {safe(ident_of(r)) + '.mp4' for r in src.get('tickets') or [] if ident_of(r)}
+        live = {safe(ident_of(r)) + '.mp4' for r in everything if ident_of(r)}
         for f in (os.listdir(cache_dir) if os.path.isdir(cache_dir) else []):
             if f not in live:
                 os.remove(os.path.join(cache_dir, f))
@@ -730,12 +746,14 @@ def sync(site, project, source_json, set_status=None):
     files_changed = stats['removed'] or stats['videosRestored'] or stats['postersMade'] or stats['imagesMade'] or files_before != listing()
     was = {t.get('id'): t for t in old_doc.get('tickets') or []}
     now_ids = {r['id'] for r in rows}
+    retired_ids = {r['id'] for r in retired}
 
     def content(t):
         return (t.get('text'), t.get('timeSec'), t.get('take'), [i.get('src') for i in t.get('images') or []])
     diff = {
         'added': [r['id'] for r in rows if r['id'] not in was],
-        'removed': sum(1 for i in was if i not in now_ids),
+        'removed': sum(1 for i in was if i not in now_ids and i not in retired_ids),   # deleted in the editor
+        'retired': [i for i in was if i in retired_ids],     # the take left the timeline
         'changed': [r['id'] for r in rows if r['id'] in was and content(r) != content(was[r['id']])],
         'statusChanged': [r['id'] for r in rows if r['id'] in was and r['status'] != was[r['id']].get('status')],
     }
@@ -764,7 +782,7 @@ def sync(site, project, source_json, set_status=None):
                 os.remove(tmp)
     res = dict({'ok': True, 'changed': not same, 'checkedAt': now, 'project': src.get('project') or project,
                 'count': len(rows), 'open': n_open, 'fixed': len(rows) - n_open, 'syncedAt': synced,
-                'changes': diff, 'warnings': warnings}, **stats)
+                'offTimeline': len(retired), 'changes': diff, 'warnings': warnings}, **stats)
     if status_change:
         res['statusChange'] = status_change
     if applied:
@@ -780,8 +798,10 @@ def summary_md(res):
     lines = ['### Tickets sync', '',
              ('**Changes found**' if res['changed'] else '**No changes**: the dashboard already matches the editor.'), '',
              '| | |', '|---|---|',
-             '| Tickets in the editor | %d (%d open, %d fixed) |' % (res['count'], res['open'], res['fixed']),
-             '| Added | %d |' % len(c['added']), '| Removed | %d |' % c['removed'],
+             '| Tickets on the dashboard | %d (%d open, %d fixed) |' % (res['count'], res['open'], res['fixed']),
+             '| Added | %d |' % len(c['added']), '| Removed (deleted in the editor) | %d |' % c['removed'],
+             '| Left: the take left the timeline | %d |' % len(c['retired']),
+             '| Hidden now: the take is not on the timeline | %d |' % res['offTimeline'],
              '| Text / pictures changed | %d |' % len(c['changed']), '| Status changed | %d |' % len(c['statusChanged']),
              '| Status changes applied from the site | %d |' % res.get('appliedFromLive', 0),
              '| Previews encoded / removed | %d / %d |' % (res['videosEncoded'], res['videosDropped'])]
