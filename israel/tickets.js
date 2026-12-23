@@ -360,6 +360,7 @@
     if (a) parts.push(a === 1 ? T('נוספה הערה אחת', '1 note added') : T('נוספו ' + a + ' הערות', a + ' notes added'));
     if (ch) parts.push(ch === 1 ? T('עודכנה 1', '1 updated') : T('עודכנו ' + ch, ch + ' updated'));
     if (st) parts.push(T('שונה סטטוס של ' + st, st + ' changed status'));
+    var off = n(c.retired); if (off) parts.push(off === 1 ? T('ירד 1 מהטיימליין', '1 left the timeline') : T('ירדו ' + off + ' מהטיימליין', off + ' left the timeline'));
     if (rm) parts.push(rm === 1 ? T('הוסרה 1', '1 removed') : T('הוסרו ' + rm, rm + ' removed'));
     return parts.length ? parts.join(', ') : T('הדשבורד עודכן', 'The dashboard was updated');
   }
