@@ -2532,6 +2532,241 @@ window.RESEARCH = {
        "pinned": false
       }
      ]
+    },
+    {
+     "id": "K",
+     "key": "k-jaffa-gate-1837",
+     "label": "שער יפו, 1837",
+     "cards": [
+      "assets/locations/02-natan/jaffa-gate/"
+     ],
+     "topic": "תחנה 2 · K: שער יפו, 1837",
+     "summary": "השער שדרכו השיירה מגיעה לירושלים. צילומי סלצמן מ-1854 הם הקרובים ביותר ל-1837: השער, החומה והאדמה החשופה לפניו, בלי שום תוספת מודרנית.",
+     "notes": {},
+     "avoid": [
+      "ב-1837 בלי כרכרות, בלי דוכנים קבועים ובלי מגדל שעון (נבנה רק ב-1907). החומה שלמה: הפרצה לכביש נעשתה רק ב-1898."
+     ],
+     "sources": [],
+     "images": [
+      {
+       "id": "S2-K01",
+       "label": "K1",
+       "src": "research/station-02/k-jaffa-gate-1837/01_jaffa-gate-outside_1854.jpg",
+       "title": "שער יפו מבחוץ",
+       "shows": "השער, הקשת העיוורת לידו והחומה, מקרוב. זה המבט של מי שמגיע לעיר.",
+       "date": "1854",
+       "place": "ירושלים",
+       "credit": "Auguste Salzmann / Blanquart-Evrard, 1854, The Metropolitan Museum of Art, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9rusalem,_Porte_de_Jaffa,_Vue_ext%C3%A9rieure_MET_DP131353.jpg",
+       "use": "הרפרנס הראשי לשער בשוט 2.8",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-K02",
+       "label": "K2",
+       "src": "research/station-02/k-jaffa-gate-1837/02_jaffa-gate-general-view_1854.jpg",
+       "title": "שער יפו והחומה, מבט רחב",
+       "shows": "השער בתוך קו החומה, עם רחבת אדמה ריקה לפניו.",
+       "date": "1854",
+       "place": "ירושלים",
+       "credit": "Auguste Salzmann / Blanquart-Evrard, 1854, The Metropolitan Museum of Art, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9rusalem,_Porte_de_Jaffa,_Vue_g%C3%A9n%C3%A9rale_MET_DP131354.jpg",
+       "use": "לפריים הרחב: השיירה מאחור, השער והחומה לפניהם",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-K03",
+       "label": "K3",
+       "src": "research/station-02/k-jaffa-gate-1837/03_jaffa-gate-inside_1854.jpg",
+       "title": "שער יפו מבפנים",
+       "shows": "הצד הפנימי של השער, אחרי שנכנסים לעיר.",
+       "date": "1854",
+       "place": "ירושלים",
+       "credit": "Auguste Salzmann / Blanquart-Evrard, 1854, The Metropolitan Museum of Art, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9rusalem,_Porte_de_Jaffa,_Int%C3%A9rieur_MET_DP131355.jpg",
+       "use": "לכניסה לעיר, שוט 2.9",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-K04",
+       "label": "K4",
+       "src": "research/station-02/k-jaffa-gate-1837/04_citadel-tower-of-david_roberts-1839.jpg",
+       "title": "מגדל דוד והחומה, עם שיירה",
+       "shows": "הדרך שעולה אל העיר ליד שער יפו, עם גמלים ואנשים על החיות. שנתיים בלבד אחרי ההגעה של נתן.",
+       "date": "1839",
+       "place": "ירושלים",
+       "credit": "David Roberts, 1839, Cleveland Museum of Art, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Citadel_of_Jerusalem,_without_the_Walls,_Tower_of_David_-_1927.96_-_Cleveland_Museum_of_Art.tif",
+       "use": "לאווירה של הגעת השיירה",
+       "caveat": "ליתוגרפיה: ההר והמגדל מוגזמים קצת",
+       "pinned": true
+      },
+      {
+       "id": "S2-K05",
+       "label": "K5",
+       "src": "research/station-02/k-jaffa-gate-1837/05_jaffa-gate_1896.jpg",
+       "title": "שער יפו מלא אנשים",
+       "shows": "השער בשיא הפעילות: סוחרים, חמור, סוסים ואנשים בלבוש מקומי.",
+       "date": "1896",
+       "place": "ירושלים",
+       "credit": "Underwood & Underwood, 1896, Public Domain",
+       "url": "",
+       "use": "לאבנים של השער ולתחושת ההמולה",
+       "caveat": "ב-1837 בלי כרכרות, בלי דוכנים קבועים ובלי מגדל שעון (נבנה רק ב-1907). החומה שלמה: הפרצה לכביש נעשתה רק ב-1898.",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "L",
+     "key": "l-jerusalem-skyline-1837",
+     "label": "ירושלים מלמעלה, 1837",
+     "cards": [
+      "assets/locations/02-natan/jerusalem-sunset/"
+     ],
+     "topic": "תחנה 2 · L: ירושלים מלמעלה, 1837",
+     "summary": "קו הרקיע של ירושלים בשביל השוט האווירי בשקיעה (2.10): עיר קטנה בתוך חומות, כיפת הסלע ואל-אקצא, גגות עם כיפות אבן נמוכות, והרים חשופים מסביב.",
+     "notes": {},
+     "avoid": [
+      "בלי הכיפה של החורבה (1862) ובלי הכיפה של תפארת ישראל (1872). שתיהן עוד לא נבנו ב-1837.",
+      "אין בתים מחוץ לחומות"
+     ],
+     "sources": [],
+     "images": [
+      {
+       "id": "S2-L01",
+       "label": "L1",
+       "src": "research/station-02/l-jerusalem-skyline-1837/01_jerusalem-from-mount-of-olives_1839.jpg",
+       "title": "ירושלים מהר הזיתים",
+       "shows": "כל העיר בתוך החומות, לפי אחד הצילומים הראשונים של ירושלים (דצמבר 1839).",
+       "date": "1839 (פורסם 1842)",
+       "place": "ירושלים",
+       "credit": "Goupil-Fesquet / Salathé, Lerebours, Public Domain",
+       "url": "https://commons.wikimedia.org/wiki/File:N%C3%B6el-Marie-Paymal_Lerebours_(French_-_J%C3%A9rusalem_-_Google_Art_Project_(cropped).jpg",
+       "use": "הרפרנס הראשי לקו הרקיע בשוט 2.10",
+       "caveat": "תחריט לפי צילום",
+       "pinned": true
+      },
+      {
+       "id": "S2-L02",
+       "label": "L2",
+       "src": "research/station-02/l-jerusalem-skyline-1837/02_jerusalem-from-above_1857.jpg",
+       "title": "ירושלים ממבט גבוה",
+       "shows": "העיר, הר הבית והחומה המזרחית בזווית גבוהה, קרובה למבט של רחפן.",
+       "date": "1857",
+       "place": "ירושלים",
+       "credit": "C. W. M. van de Velde, Le Pays d'Israel, 1857, Public Domain",
+       "url": "https://commons.wikimedia.org/wiki/File:60.Jerusalem.jpg",
+       "use": "לזווית המצלמה בשוט האווירי",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-L03",
+       "label": "L3",
+       "src": "research/station-02/l-jerusalem-skyline-1837/03_jerusalem-from-mount-of-olives_1836.jpg",
+       "title": "ירושלים, שנה לפני שנתן הגיע",
+       "shows": "העיר על הגבעה, עם עצי זית ושמיים דרמטיים.",
+       "date": "1836",
+       "place": "ירושלים",
+       "credit": "John Carne, 1836, Public Domain",
+       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem,_from_the_Mount_of_Olives_-_Carne_John_-_1836.jpg",
+       "use": "לשמיים ולאווירה",
+       "caveat": "תחריט רומנטי, הפרופורציות לא מדויקות",
+       "pinned": true
+      },
+      {
+       "id": "S2-L04",
+       "label": "L4",
+       "src": "research/station-02/l-jerusalem-skyline-1837/04_street-in-jerusalem_c1834.jpg",
+       "title": "רחוב בירושלים",
+       "shows": "סמטה עם קשת מעליה, אבני ריצוף שבורות וכיפת הסלע בסוף הרחוב.",
+       "date": "c.1834",
+       "place": "ירושלים",
+       "credit": "Finden / Callcott after C. Barry, Public Domain",
+       "url": "https://commons.wikimedia.org/wiki/File:Street_in_Jerusalem,_and_House_of_the_Governor,_c._1834_(cropped).jpg",
+       "use": "לרחוב שבו נתן ושמואל הולכים (סוף 2.10 ותחילת 2.11)",
+       "caveat": "",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "M",
+     "key": "m-hurva-courtyard-1837",
+     "label": "חצר החורבה ובית הכנסת הקטן, 1837",
+     "cards": [
+      "assets/locations/02-natan/hurva-courtyard/"
+     ],
+     "topic": "תחנה 2 · M: חצר החורבה ובית הכנסת הקטן, 1837",
+     "summary": "חצר האשכנזים: הריסות ואבנים, ובצד הצפוני בית הכנסת הצנוע \"מנחם ציון\", שנחנך בינואר 1837. זה המקום של 2.11 ו-2.12.",
+     "notes": {},
+     "avoid": [
+      "אין כיפה גדולה: החורבה נבנתה רק ב-1864",
+      "לא לבלבל עם תפארת ישראל, שהיא בית כנסת אחר"
+     ],
+     "sources": [],
+     "images": [
+      {
+       "id": "S2-M01",
+       "label": "M1",
+       "src": "research/station-02/m-hurva-courtyard-1837/01_ashkenazi-courtyard-old-synagogue_1850.jpg",
+       "title": "חצר האשכנזים: ההריסות ובית הכנסת הקטן",
+       "shows": "החצר עצמה, לפני שנבנתה החורבה: בניינים נמוכים עם כיפות אבן קטנות, קיר שבור וערמת אבנים בחזית. הכיתוב במקור: \"בית הכנסת הישן של האשכנזים, עם הבניינים שלו, מצד מערב\".",
+       "date": "פורסם 1850",
+       "place": "ירושלים",
+       "credit": "Joseph Schwarz, A Descriptive Geography of Palestine, Philadelphia: A. Hart, 1850, Public Domain",
+       "url": "https://archive.org/details/descriptivegeogr0000schw/page/n329/mode/1up",
+       "use": "הרפרנס הראשי ל-2.11 ול-2.12. יש בו גם את ההריסות וגם את בית הכנסת הקטן",
+       "caveat": "איור של בן התקופה, לא צילום. לא מסומן בו איזה מהבניינים הוא \"מנחם ציון\"",
+       "pinned": true
+      },
+      {
+       "id": "S2-M02",
+       "label": "M2",
+       "src": "research/station-02/m-hurva-courtyard-1837/02_courtyard-ruins_1872.jpg",
+       "title": "ההריסות בחצר",
+       "shows": "הקשתות והקמרונות השבורים שנשארו בחצר, בחזית התמונה.",
+       "date": "1872 (פורסם)",
+       "place": "ירושלים",
+       "credit": "Philipp Wolff, Jerusalem, 1872, Public Domain",
+       "url": "https://archive.org/details/jerusalem00wolf",
+       "use": "לצורת ההריסות בלבד",
+       "caveat": "הבניין עם הכיפה שמאחור עוד לא היה קיים ב-1837",
+       "pinned": true
+      },
+      {
+       "id": "S2-M03",
+       "label": "M3",
+       "src": "research/station-02/m-hurva-courtyard-1837/03_hurva-ruined-walls_1967-70.jpg",
+       "title": "קירות הרוסים ואבנים",
+       "shows": "קיר החורבה עם קשת וחלון, שרידי מגדלים שבורים, מגדל סידנא עומר, ומבקרים בלבוש שנות ה-60 בחזית",
+       "date": "1967-1970",
+       "place": "ירושלים",
+       "credit": "Roni Kenigsberg, PikiWiki Israel – CC BY 2.5",
+       "url": "https://commons.wikimedia.org/wiki/File:93101_jerusalem_-_the_ruined_synagogue_PikiWiki_Israel.jpg",
+       "use": "לחומר בלבד: אבן ירושלמית שבורה, קשתות פתוחות ושברים על הקרקע",
+       "caveat": "זה ההרס של 1948, לא של 1837. לא להעתיק את הבניין, את האנשים או את הגובה של הקירות",
+       "pinned": true
+      },
+      {
+       "id": "S2-M04",
+       "label": "M4",
+       "src": "research/station-02/m-hurva-courtyard-1837/04_hurva-ruins-through-arch_1967.jpg",
+       "title": "הריסות דרך קשת",
+       "shows": "מבט דרך קשת על קירות החורבה השבורים, ערימות אבן, מעקה ברזל ואנשים בודדים בין ההריסות. שחור-לבן",
+       "date": "1967",
+       "place": "ירושלים",
+       "credit": "Unknown photographer – Public domain (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Hurva_synagogue,_Jerusalem_1967.jpg",
+       "use": "לחומר ולמסגור: מבט על ההריסות דרך קשת",
+       "caveat": "זה ההרס של 1948, לא של 1837",
+       "pinned": true
+      }
+     ]
     }
    ]
   },
