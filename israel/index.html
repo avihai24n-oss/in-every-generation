@@ -362,6 +362,18 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
 .refbody .rleg{margin:22px 0 10px;font-size:15px;font-weight:700;padding-bottom:6px;border-bottom:1px solid var(--edge-soft)}.refbody .rleg:first-child{margin-top:2px}
 .refbody .rempty{color:var(--faint);margin:0}
 .refbody .rlink{display:inline-block;margin-top:14px;font-size:13px;color:var(--ink)}
+/* רפרנסים מתוך התסריט (27.12.2026) */
+.shref{font:inherit;font-family:var(--f-body);font-weight:500;font-stretch:100%;font-size:12px;line-height:1.2;border:1px solid #1F6F6B;background:#fff;color:#1F6F6B;border-radius:999px;padding:4px 9px;cursor:pointer;white-space:nowrap}
+.shref:hover,.shref:focus-visible{background:#1F6F6B;color:#fff}
+#seehear td.n .shref{display:block;margin-top:6px}
+.ch-head .shref{font-size:13px;padding:5px 12px}
+.refback{display:none;font:inherit;font-size:14px;font-weight:500;background:#1F6F6B;color:#fff;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;white-space:nowrap}
+.refmodal.fromscript .refback{display:block}.refmodal.fromscript .refclose{display:none}
+.refhead{gap:12px}
+.refchips{flex:none;display:flex;flex-wrap:wrap;gap:6px;padding:12px 20px;border-bottom:1px solid var(--edge-soft)}
+.refchips[hidden]{display:none}
+.refchips button{font:inherit;font-size:13px;line-height:1.2;border:1px solid #d5d5d5;background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer}
+.refchips button[aria-pressed="true"]{background:#1F6F6B;border-color:#1F6F6B;color:#fff}
 .crow{padding:16px 0 20px}.cgroup{font-size:19px;margin-bottom:10px}
 /* ---------- טלפון: סרגל עליון, בית והסרגל הצף ---------- */
 @media (max-width:760px){
@@ -416,6 +428,11 @@ footer{margin-top:0;padding:22px 0 40px;border-top:1px solid var(--edge);font-si
   .refhead{padding:4px 16px 4px 4px}
   .refhead h3{font-size:17px;line-height:1.3}
   .refclose{width:48px;height:48px;font-size:32px;flex:none}
+  .refmodal.fromscript .refhead{padding:8px 14px}
+  .refback{min-height:40px}
+  .refchips{flex-wrap:nowrap;overflow-x:auto;padding:10px 14px}.refchips button{flex:none;min-height:40px}
+  #seehear tbody tr[data-id] td.n .shref{display:inline-flex;align-items:center;height:40px;margin:0;font-size:14px;padding:0 14px}
+  .ch-head .shref{min-height:40px;font-size:14px}
   .refbody{padding:12px 14px calc(28px + env(safe-area-inset-bottom));overscroll-behavior:contain}
   .refbody .rgrid{grid-template-columns:1fr}
   .refbody figure a{aspect-ratio:auto}.refbody figure img{height:auto}
@@ -511,11 +528,11 @@ const PROJECT = {
       ] },
       { id: 'מ2', kind: 'room', title: 'בחדר: היו הראשונים?', sub: 'היום, לילה · מעבר מפרק 2 לפרק 3', scenes: [
         {"id": "מ2.1", "uid": "מ2.1", "time": "2026", "sec": "", "title": "היו הראשונים?", "see": "מדיום, שניהם על המיטה, לילה. יונתן יושב, ער לגמרי. סבא מגחך, עונה ומתחיל לקום. הוא הולך אל המדף, ואת המשפט השני הוא אומר כבר תוך כדי הליכה.", "vo_en": "<b>Yonatan:</b> So Natan was the first one to come back, right?<br><b>Grandpa:</b> <i>(chuckles)</i> One of the first. Tens of thousands came after him.", "vo_he": "<b>יונתן:</b> אז נתן היה הראשון שחזר, נכון?<br><b>סבא:</b> <i>(מגחך)</i> אחד הראשונים. אחריו באו עשרות אלפים.", "notes": "בלי תמונות. סבא מביא את האלבום תוך כדי הדיאלוג, בלי לעצור אותו."},
-        {"id": "מ2.2", "uid": "מ2.j1", "time": "2026", "sec": "", "title": "למה הם באו?", "see": "סבא בגב אלינו ליד המדף, מחפש באצבע בין הספרים. יונתן שואל מהמיטה. קלוז-אפ: סבא שולף אלבום ישן עם כריכת עץ זית, נעצר ומסתכל עליו. החיוך יורד. הוא חוזר ומתיישב על קצה המיטה, צמוד ליונתן, ופותח את האלבום על הברכיים של שניהם. מעבר לכתפיים שלהם, האלבום ממלא את הפריים: שלוש תמונות באותו עמוד. קאט לפריים מלא: הסירות מול יפו.", "vo_en": "<b>Yonatan:</b> Why did they come?<br><b>Grandpa:</b> Jews all over the world were facing antisemitism. So for the first time, they came home in great numbers.", "vo_he": "<b>יונתן:</b> למה הם באו?<br><b>סבא:</b> יהודים בכל העולם סבלו מאנטישמיות. אז בפעם הראשונה, הם חזרו הביתה בהמוניהם.", "notes": "על \"אנטישמיות\" האלבום עוד סגור, בלי תמונה. הסירות עולות על \"הם חזרו הביתה\"."},
-        {"id": "מ2.3", "uid": "מ2.j2", "time": "2026", "sec": "", "title": "העלייה הראשונה", "see": "סבא ויונתן מסתכלים יחד לתוך האלבום. אותה זווית מעבר לכתפיים, על אותו עמוד. האצבע של סבא עוברת לתמונה של השדה, קאט לפריים מלא: השדות של גדרה. חזרה לאלבום, האצבע עוברת לתמונה של הילדים, קאט לפריים מלא: תלמידי בית הספר העברי.", "vo_en": "<b>Grandpa:</b> That was the First Aliyah. They made the desert bloom, built new towns, and revived the Hebrew language.", "vo_he": "<b>סבא:</b> זו הייתה העלייה הראשונה. הם הפריחו את השממה, הקימו יישובים חדשים, והחיו את השפה העברית.", "notes": "השדה על \"הפריחו את השממה\", התלמידים על \"החיו את השפה העברית\"."},
+        {"id": "מ2.2", "uid": "מ2.j1", "time": "2026", "sec": "", "title": "למה הם באו?", "see": "סבא בגב אלינו ליד המדף, מחפש באצבע בין הספרים. יונתן שואל מהמיטה. קלוז-אפ: סבא שולף אלבום ישן עם כריכת עץ זית, נעצר ומסתכל עליו. החיוך יורד. הוא חוזר ומתיישב על קצה המיטה, צמוד ליונתן, ופותח את האלבום על הברכיים של שניהם. מעבר לכתפיים שלהם, האלבום ממלא את הפריים: יפו לבד בעמוד הימני, ובעמוד השמאלי גדרה ובית הספר העברי, אחת מתחת לשנייה. קאט לפריים מלא: הסירות מול יפו.", "vo_en": "<b>Yonatan:</b> Why did they come?<br><b>Grandpa:</b> Jews all over the world were facing antisemitism. So for the first time, they came home in great numbers.", "vo_he": "<b>יונתן:</b> למה הם באו?<br><b>סבא:</b> יהודים בכל העולם סבלו מאנטישמיות. אז בפעם הראשונה, הם חזרו הביתה בהמוניהם.", "notes": "על \"אנטישמיות\" האלבום עוד סגור, בלי תמונה. הסירות עולות על \"הם חזרו הביתה\"."},
+        {"id": "מ2.3", "uid": "מ2.j2", "time": "2026", "sec": "", "title": "העלייה הראשונה", "see": "סבא ויונתן מסתכלים יחד לתוך האלבום. אותה זווית מעבר לכתפיים. האצבע של סבא עוברת לעמוד השמאלי, לתמונה של השדה למעלה, קאט לפריים מלא: השדות של גדרה. חזרה לאלבום, האצבע יורדת לתמונה של הילדים שמתחתיה, קאט לפריים מלא: תלמידי בית הספר העברי.", "vo_en": "<b>Grandpa:</b> That was the First Aliyah. They made the desert bloom, built new towns, and revived the Hebrew language.", "vo_he": "<b>סבא:</b> זו הייתה העלייה הראשונה. הם הפריחו את השממה, הקימו יישובים חדשים, והחיו את השפה העברית.", "notes": "השדה על \"הפריחו את השממה\", התלמידים על \"החיו את השפה העברית\"."},
         {"id": "מ2.4", "uid": "מ2.j3", "time": "2026", "sec": "", "title": "הדלתות נסגרות", "see": "קלוז-אפ על סבא מעל האלבום הפתוח. הוא מרים את העיניים מהתמונות, והחיוך יורד לאט.", "vo_en": "<b>Grandpa:</b> Years later, the British, who ruled here, shut the doors to new immigrants.", "vo_he": "<b>סבא:</b> שנים אחר כך, הבריטים, ששלטו כאן, סגרו את הדלתות בפני עולים חדשים.", "notes": "בלי תמונה. נשארים על הפנים של סבא."},
         {"id": "מ2.5", "uid": "מ2.j4", "time": "2026", "sec": "", "title": "אף אחד לא הגיע?", "see": "קלוז-אפ על יונתן. הוא מרים את העיניים מהאלבום אל סבא. מודאג, כמעט לוחש.", "vo_en": "<b>Yonatan:</b> So no one came anymore?", "vo_he": "<b>יונתן:</b> אז אף אחד לא הגיע יותר?", "notes": "בלי תמונות. נשארים על הפנים של יונתן."},
-        {"id": "מ2.6", "uid": "מ2.j5", "time": "2026", "sec": "", "title": "לא בדיוק", "see": "סבא שותק רגע ועונה. מעבר לכתפיים, חזרה לאלבום: העמוד שמול התמונות ריק ושחור. המצלמה נכנסת לאט אל הדף השחור עד שהפריים שחור. בתוך השחור מתחילים לשמוע גלים, ומשם יוצאים לים בלילה, 1945 (3.1).", "vo_en": "<b>Grandpa:</b> Not exactly.", "vo_he": "<b>סבא:</b> לא בדיוק.", "notes": "הדף הריק באלבום הוא המעבר לספינת המעפילים."},
+        {"id": "מ2.6", "uid": "מ2.j5", "time": "2026", "sec": "", "title": "לא בדיוק", "see": "סבא שותק רגע ועונה. מעבר לכתפיים, חזרה לאלבום: סבא הופך דף, והעמוד הבא ריק ושחור. המצלמה נכנסת לאט אל הדף השחור עד שהפריים שחור. בתוך השחור מתחילים לשמוע גלים, ומשם יוצאים לים בלילה, 1945 (3.1).", "vo_en": "<b>Grandpa:</b> Not exactly.", "vo_he": "<b>סבא:</b> לא בדיוק.", "notes": "הדף הריק באלבום הוא המעבר לספינת המעפילים."},
       ] },
       { id: '3', title: 'המעפילים', sub: '1945', scenes: [
         {"id": "3.1", "uid": "3.1", "time": "1945", "sec": "", "title": "ים בלילה", "see": "קאט חד מסבא לחושך בים. אור חלש של ירח, גלים קטנים. כיתוב על המסך: 1945. אונייה קטנה, בגודל של ספינת דייג, מתקרבת לחוף בלי אורות. הסיפון מלא אנשים.", "vo_en": "—", "vo_he": "—", "notes": ""},
@@ -694,6 +711,7 @@ const PROJECT = {
       ]},
       { id: 'props', title: 'חפצים', wide: false, intro: 'חפצים שחייבים להיראות אותו דבר בכל התקופות.', cards: [
         { name: 'הסידור המשפחתי', flag: 'לבדיקה', pending: false, images: ['assets/props/siddur/siddur-torah-closed-872-4k.jpg', 'assets/props/siddur/siddur-torah-sheet-873-4k.jpg'], role: 'תחנות 2, 5, 7 והחדר האחרון', text: 'כריכת עור כהה ואבזם נחושת. בעמוד הראשון כל דור כותב את שמו. מקשר בין נתן לאליהו, ובסוף יונתן כותב בו את שמו.', path: 'assets/props/siddur/' },
+        { name: 'האלבום של סבא', flag: 'לבדיקה', pending: false, images: ['research/station-02/n-first-aliyah-album/01_cover.jpg', 'research/station-02/n-first-aliyah-album/02_album-open.jpg', 'research/station-02/n-first-aliyah-album/03a_album-right-page-close.jpg', 'research/station-02/n-first-aliyah-album/03b_album-left-page-close.jpg'], role: 'החדר, אחרי הסיפור של נתן', text: 'אלבום ישן עם כריכת עץ זית. שלוש תמונות מהעלייה הראשונה: הסירות מול יפו בעמוד הימני, והשדות של גדרה ובית הספר העברי בעמוד השמאלי.', shots: ['מ2.2', 'מ2.3'], script: 'מ2.2–מ2.3', path: 'assets/props/album/' },
       ]},
       { id: 'locations', title: 'לוקיישנים', wide: true, byScene: true, unit: 'לוקיישנים', intro: 'מחולק לפי סצנות. כל סצנה מחזיקה כמה לוקיישנים, ונוסיף עוד כשהתסריט יתפתח.', cards: [
         { group: '0 · החדר (מסגרת)', name: 'החדר של יונתן', flag: 'לבנות', pending: false, images: ['assets/locations/00-frame/bedroom/bedroom-489-4k.jpg', 'assets/locations/00-frame/bedroom/bedroom-reverse-519-4k.jpg'], text: 'חדר של ילד בן 9 בירושלים של היום, לילה, קצת מבולגן: מחשב על השולחן, פוסטרים, סקייטבורד בפינה, בגדים על הכיסא. על המדף סידור ותנ״ך לילדים, וכיפה סרוגה על השולחן. מהחלון רואים את אורות ירושלים, עד שסבא סוגר את הווילון. בית ממוצע מחוץ לרובע. חוזרים אליו בין התחנות.', script: '0.2–0.4, 1.8', shots: ['0.2', '0.3', '0.4', '1.8'], path: 'assets/locations/00-frame/bedroom/' },
@@ -764,6 +782,7 @@ const PROJECT = {
 <script src="tickets.js" defer></script>
 <script src="research/data.js"></script>
 <script src="research/refs.js"></script>
+<script src="research/shot-refs.js"></script>
 <script>
 (function () {
   var P = PROJECT;
@@ -939,7 +958,7 @@ const PROJECT = {
       var ce = re ? ' class="ce" contenteditable="true"' : '';
       var rowBtns = editing ? '' : mine ? '<span class="row-tools"><button type="button" class="pri" data-row="save">💾 שמור</button><button type="button" data-row="cancel">ביטול</button></span>' : '<button type="button" class="row-edit" data-row="edit" title="ערוך את השוט הזה" aria-label="ערוך את שוט ' + esc(s.id) + '">✏️</button>';
       rows += '<tr' + (mine ? ' class="rowedit"' : '') + ' data-id="' + esc(s.id) + '" data-uid="' + esc(u) + '" data-idx="' + i + '"><td class="dn">' + (editing ? '<button type="button" class="sh-del" title="מחק שוט" aria-label="מחק שוט">✕</button>' : '<button type="button" class="ck" aria-pressed="false" aria-label="סמן כמוכן"></button>') + '</td>' +
-        '<td class="n' + (editing ? ' ce" contenteditable="true"' : '"') + ' data-k="id">' + esc(s.id) + rowBtns + '</td><td data-k="time"' + ce + '>' + (s.time || '') + '</td><td data-k="sec"' + ce + '>' + (s.sec || '') + '</td><td data-k="title"' + ce + '>' + (s.title || '') + '</td>'.replace('</td>', re || !voBadge([s]) ? '</td>' : '<span class="vo-t" title="זמן קריינות לפי 2 מילים לשנייה">' + voBadge([s]) + '</span></td>') +
+        '<td class="n' + (editing ? ' ce" contenteditable="true"' : '"') + ' data-k="id">' + esc(s.id) + rowBtns + (editing || mine ? '' : refsBtn(ch, s)) + '</td><td data-k="time"' + ce + '>' + (s.time || '') + '</td><td data-k="sec"' + ce + '>' + (s.sec || '') + '</td><td data-k="title"' + ce + '>' + (s.title || '') + '</td>'.replace('</td>', re || !voBadge([s]) ? '</td>' : '<span class="vo-t" title="זמן קריינות לפי 2 מילים לשנייה">' + voBadge([s]) + '</span></td>') +
         SH.columns.map(function (c) {
           if (c.notes) return '<td data-k="' + c.k + '" class="notes"><textarea class="note-in" rows="1" dir="auto" placeholder="כתוב הערה" aria-label="הערה לשוט ' + esc(s.id) + '">' + esc(noteOf(s, notes)) + '</textarea><span class="note-state" aria-live="polite"></span></td>';
           if (re) return '<td data-k="' + c.k + '"' + (c.en ? ' dir="ltr" class="en ce"' : ' class="ce"') + ' contenteditable="true">' + (s[c.k] || '') + '</td>';
@@ -1047,7 +1066,7 @@ const PROJECT = {
     if (shEl && !editing) $$('.ch', shEl).forEach(function (d) { openChs[d.dataset.ch] = d.open; });
     var chapters = SH.chapters.map(function (ch) {
       return '<details class="ch' + (ch.status ? ' dim' : '') + (ch.kind === 'room' ? ' room' : '') + '" data-ch="' + esc(ch.id) + '"' + (openChs[ch.id] || (editing && ch.scenes.length) ? ' open' : '') + '><summary class="ch-head"><span class="ch-chev" aria-hidden="true">‹</span><span class="ch-n">' + esc(ch.id) + '</span><span class="ch-title">' + esc(ch.title) + '</span>' +
-        (ch.sub ? '<span class="ch-sub">' + esc(ch.sub).replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }) + '</span>' : '') + (ch.status ? '<span class="ch-tag ' + esc(ch.status) + '">' + (ch.status === 'cut' ? 'ירד' : 'אופציונלי') + '</span>' : '') + (ch.kind === 'room' ? '<span class="ch-tag room">' + esc(ch.tag || 'מעבר') + '</span>' : '') + '<span class="ch-meta"></span></summary>' +
+        (ch.sub ? '<span class="ch-sub">' + esc(ch.sub).replace(/\d+–\d+/g, function (m) { return '<bdi dir="ltr">' + m + '</bdi>'; }) + '</span>' : '') + (ch.status ? '<span class="ch-tag ' + esc(ch.status) + '">' + (ch.status === 'cut' ? 'ירד' : 'אופציונלי') + '</span>' : '') + (ch.kind === 'room' ? '<span class="ch-tag room">' + esc(ch.tag || 'מעבר') + '</span>' : '') + (editing ? '' : refsBtn(ch)) + '<span class="ch-meta"></span></summary>' +
         '<div class="tw"><table><thead><tr><th class="dn">מוכן</th><th>#</th><th>' + esc(SH.timeLabel) + '</th><th class="sec">שניות</th><th>' + esc(SH.titleLabel) + '</th>' +
         SH.columns.map(function (c) { return '<th>' + esc(c.label) + '</th>'; }).join('') + '</tr></thead><tbody>' + shRows(ch, notes) + '</tbody></table></div></details>';
     }).join('');
@@ -1311,18 +1330,72 @@ const PROJECT = {
     }); });
     return { has: has, parts: parts, n: parts.reduce(function (a, x) { return a + x.ims.length; }, 0) };
   }
+  function refFigure(im) {
+    var src = REF_BASE + im.src;
+    return '<figure><a href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(im.title) + '"></a><figcaption><b>' + esc(im.title) + '</b><div>' + esc(im.shows) + '</div>' +
+      '<div class="rmeta">' + esc(im.place) + ' · ' + esc(im.date) + '</div>' + (im.caveat ? '<div class="rcav">⚠️ ' + esc(im.caveat) + '</div>' : '') + '</figcaption></figure>';
+  }
+  /* ---------- רפרנסים מתוך התסריט: אותן תמונות של מאגר הרפרנסים, לפי שוט (research/shot-refs.js) ---------- */
+  var refAll = null, refFrom = null;
+  function refById(id) {
+    if (!refAll) { refAll = {}; ((window.RESEARCH || {}).stations || []).forEach(function (st) { st.parts.forEach(function (p) { p.images.forEach(function (im) { refAll[im.id] = im; }); }); }); }
+    return refAll[id];
+  }
+  function shotRefs(k, id) {
+    var map = window.SHOT_REFS || {}, on = refIds(), out = [];
+    function add(im) { if (im && (im.pinned || on.indexOf(im.id) >= 0) && out.indexOf(im) < 0) out.push(im); }
+    if (map[k]) map[k].forEach(function (x) { add(refById(x)); });
+    else if (id) P.elements.sections.forEach(function (sec) { sec.cards.forEach(function (c) {
+      if (c.path && (c.shots || []).indexOf(id) >= 0) cardRefs(c.path).parts.forEach(function (x) { x.ims.forEach(add); });
+    }); });
+    return out;
+  }
+  function sceneRefs(ch) {
+    var g = [], all = shotRefs('ch:' + ch.id);
+    if (all.length) g.push({ k: 'scene', name: 'לכל הסצנה', ims: all });
+    ch.scenes.forEach(function (s) { var u = s.uid || s.id, ims = shotRefs(u, s.id); if (ims.length) g.push({ k: u, id: s.id, name: txt(s.title), ims: ims }); });
+    return g;
+  }
+  function refsBtn(ch, s) {
+    var n;
+    if (s) n = shotRefs(s.uid || s.id, s.id).length;
+    else { var seen = []; sceneRefs(ch).forEach(function (g) { g.ims.forEach(function (im) { if (seen.indexOf(im) < 0) seen.push(im); }); }); n = seen.length; }
+    return n ? '<button type="button" class="shref" data-refch="' + esc(ch.id) + '"' + (s ? ' data-refshot="' + esc(s.uid || s.id) + '"' : '') + '>רפרנסים (' + n + ')</button>' : '';
+  }
+  function openSceneRefs(chId, only) {
+    var ch = SH.chapters.filter(function (c) { return c.id === chId; })[0]; if (!ch) return;
+    var gs = sceneRefs(ch), chips = $('.refchips', refModal);
+    $('h3', refModal).innerHTML = '<span>רפרנסים</span> · <span>' + esc(ch.title) + '</span>';
+    chips.hidden = gs.length < 2;
+    chips.innerHTML = '<button type="button" data-chip="" aria-pressed="' + !only + '">כל הסצנה</button>' + gs.map(function (g) {
+      return '<button type="button" data-chip="' + esc(g.k) + '" aria-pressed="' + (g.k === only) + '">' + (g.id ? '<bdi>' + esc(g.id) + '</bdi> · ' : '') + '<span>' + esc(g.name) + '</span></button>';
+    }).join('');
+    chips.dataset.ch = chId;
+    var rb = $('.refbody', refModal);
+    rb.innerHTML = gs.filter(function (g) { return !only || g.k === only; }).map(function (g) {
+      return '<h4 class="rleg">' + (g.id ? '<bdi>' + esc(g.id) + '</bdi> · ' : '') + '<span>' + esc(g.name) + '</span></h4><div class="rgrid">' + g.ims.map(refFigure).join('') + '</div>';
+    }).join('');
+    rb.scrollTop = 0;
+    refModal.classList.add('fromscript'); refModal.hidden = false; document.body.style.overflow = 'hidden';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.shref'), c = e.target.closest('.refchips [data-chip]');
+    if (b) { e.preventDefault(); refFrom = b; openSceneRefs(b.dataset.refch, b.dataset.refshot || ''); $('.refback', refModal).focus({ preventScroll: true }); }
+    else if (c) { openSceneRefs(c.parentNode.dataset.ch, c.dataset.chip); var on = $('.refchips [aria-pressed="true"]', refModal); if (on) { on.focus({ preventScroll: true }); on.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } }
+  });
   function refButton(c) {
     var r = cardRefs(c.path); if (!r.has) return '';
     return '<button type="button" class="refbtn-card" data-card="' + esc(c.path) + '" data-name="' + esc(c.name) + '">ראה רפרנסים (' + r.n + ')</button>';
   }
   var refModal = document.createElement('div'); refModal.className = 'refmodal'; refModal.hidden = true;
-  refModal.innerHTML = '<div class="refbox" role="dialog" aria-modal="true"><div class="refhead"><h3></h3><button type="button" class="refclose" aria-label="סגור">×</button></div><div class="refbody"></div></div>';
+  refModal.innerHTML = '<div class="refbox" role="dialog" aria-modal="true"><div class="refhead"><h3></h3><button type="button" class="refclose" aria-label="סגור">×</button><button type="button" class="refback">חזרה לתסריט</button></div><div class="refchips" hidden></div><div class="refbody"></div></div>';
   document.body.appendChild(refModal);
-  function closeRefs() { refModal.hidden = true; document.body.style.overflow = ''; }
+  function closeRefs() { refModal.hidden = true; document.body.style.overflow = ''; if (refFrom && refFrom.isConnected) refFrom.focus({ preventScroll: true }); refFrom = null; }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('.refbtn-card');
     if (b) {
       e.preventDefault();
+      refModal.classList.remove('fromscript'); $('.refchips', refModal).hidden = true;
       var r = cardRefs(b.dataset.card), legN = 0;
       refModal.querySelector('h3').textContent = 'רפרנסים · ' + b.dataset.name;
       refModal.querySelector('.refbody').innerHTML = (r.n ? r.parts.reduce(function (out, x) {
@@ -1332,15 +1405,13 @@ const PROJECT = {
       }, []).map(function (x) {
         var num = x.leg && !/^המפה/.test(x.leg) ? (legN = (legN || 0) + 1) + ' · ' : '';
         return (x.leg ? '<h4 class="rleg">' + num + esc(x.leg) + '</h4>' : '') + '<div class="rgrid">' + x.ims.map(function (im) {
-          var src = REF_BASE + im.src;
-          return '<figure><a href="' + esc(src) + '" data-lb><img loading="lazy" src="' + esc(src) + '" alt="' + esc(im.title) + '"></a><figcaption><b>' + esc(im.title) + '</b><div>' + esc(im.shows) + '</div>' +
-            '<div class="rmeta">' + esc(im.place) + ' · ' + esc(im.date) + '</div>' + (im.caveat ? '<div class="rcav">⚠️ ' + esc(im.caveat) + '</div>' : '') + '</figcaption></figure>';
+          return refFigure(im);
         }).join('') + '</div>';
       }).join('') : '<p class="rempty">עוד לא נבחרו רפרנסים ללוקיישן הזה.</p>') + '<a class="rlink" href="' + REF_BASE + 'research.html">לבחירת רפרנסים מהמחקר ←</a>';
       refModal.hidden = false; document.body.style.overflow = 'hidden';
       return;
     }
-    if (!refModal.hidden && (e.target === refModal || e.target.closest('.refclose'))) closeRefs();
+    if (!refModal.hidden && (e.target === refModal || e.target.closest('.refclose, .refback'))) closeRefs();
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !refModal.hidden && document.querySelector('.llb') && document.querySelector('.llb').hidden !== false) closeRefs(); });
   function groupRows(s, card) {

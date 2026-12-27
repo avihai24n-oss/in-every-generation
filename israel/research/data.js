@@ -2766,6 +2766,119 @@ window.RESEARCH = {
        "pinned": true
       }
      ]
+    },
+    {
+     "id": "N",
+     "key": "n-first-aliyah-album",
+     "label": "האלבום של סבא: העלייה הראשונה",
+     "cards": [
+      "assets/props/album/"
+     ],
+     "topic": "תחנה 2 · N: האלבום של סבא, העלייה הראשונה",
+     "summary": "האלבום שסבא מוציא מהמדף בחדר: כריכת עץ זית, יפו לבד בעמוד הימני, וגדרה ובית הספר העברי בעמוד השמאלי. שלוש התמונות נמצאות כאן גם בפריים מלא, 16:9.",
+     "notes": {},
+     "avoid": [],
+     "sources": [],
+     "images": [
+      {
+       "id": "S2-N01",
+       "label": "N1",
+       "src": "research/station-02/n-first-aliyah-album/01_cover.jpg",
+       "title": "האלבום סגור: כריכת עץ זית",
+       "shows": "הכריכה של האלבום, כמו שסבא שולף אותו מהמדף.",
+       "date": "היום",
+       "place": "החדר של יונתן",
+       "credit": "TodoAI, לפי אלבומי עץ זית מירושלים",
+       "url": "",
+       "use": "מ2.2: סבא שולף את האלבום",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-N02",
+       "label": "N2",
+       "src": "research/station-02/n-first-aliyah-album/02_album-open.jpg",
+       "title": "האלבום פתוח",
+       "shows": "שני העמודים: יפו מימין, וגדרה ובית הספר העברי משמאל, אחת מתחת לשנייה.",
+       "date": "היום",
+       "place": "החדר של יונתן",
+       "credit": "TodoAI",
+       "url": "",
+       "use": "מ2.2 ו-מ2.3: האלבום על הברכיים של סבא ויונתן",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-N03",
+       "label": "N3",
+       "src": "research/station-02/n-first-aliyah-album/03a_album-right-page-close.jpg",
+       "title": "העמוד הימני: יפו, מקרוב",
+       "shows": "הסירות מול יפו, לבד בעמוד.",
+       "date": "היום",
+       "place": "החדר של יונתן",
+       "credit": "TodoAI",
+       "url": "",
+       "use": "מ2.2: מעבר לכתפיים, לפני הקאט לפריים מלא",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-N04",
+       "label": "N4",
+       "src": "research/station-02/n-first-aliyah-album/03b_album-left-page-close.jpg",
+       "title": "העמוד השמאלי: גדרה ובית הספר, מקרוב",
+       "shows": "השדות של גדרה למעלה, ותלמידי בית הספר העברי מתחתיהם.",
+       "date": "היום",
+       "place": "החדר של יונתן",
+       "credit": "TodoAI",
+       "url": "",
+       "use": "מ2.3: האצבע של סבא עוברת מהשדה לילדים",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S2-N05",
+       "label": "N5",
+       "src": "research/station-02/n-first-aliyah-album/04_full-frame_boats.jpg",
+       "title": "פריים מלא: הסירות מול יפו",
+       "shows": "סירות משוטים מלאות אנשים, והעיר יפו מאחור.",
+       "date": "בערך 1911",
+       "place": "יפו",
+       "credit": "G.E. Franklin, Palestine Depicted and Described",
+       "url": "https://commons.wikimedia.org/wiki/File:Landing_at_Jaffa.jpg",
+       "use": "מ2.2: הקאט לפריים מלא",
+       "caveat": "השוליים הורחבו ב-AI ל-16:9. מרכז התמונה הוא הצילום המקורי. צולם כ-29 שנים אחרי 1882.",
+       "pinned": true
+      },
+      {
+       "id": "S2-N06",
+       "label": "N6",
+       "src": "research/station-02/n-first-aliyah-album/05_full-frame_fields.jpg",
+       "title": "פריים מלא: השדות של גדרה",
+       "shows": "איש מול השדות, וגדרה על הגבעה באופק.",
+       "date": "לפני 1899",
+       "place": "גדרה",
+       "credit": "מתוך ספר שיצא ב-1899, צלם לא ידוע",
+       "url": "https://commons.wikimedia.org/wiki/File:Gedera1_(before_1899.jpg",
+       "use": "מ2.3: הקאט לשדה",
+       "caveat": "השוליים הורחבו ב-AI ל-16:9. מרכז התמונה הוא הצילום המקורי.",
+       "pinned": true
+      },
+      {
+       "id": "S2-N07",
+       "label": "N7",
+       "src": "research/station-02/n-first-aliyah-album/06_full-frame_school.jpg",
+       "title": "פריים מלא: בית הספר העברי",
+       "shows": "תלמידי בית הספר העברי מצולמים יחד.",
+       "date": "1905",
+       "place": "ראשון לציון",
+       "credit": "בית הספר חביב, צלם לא ידוע",
+       "url": "",
+       "use": "מ2.3: הקאט לילדים",
+       "caveat": "השוליים הורחבו ב-AI ל-16:9. מרכז התמונה הוא הצילום המקורי. המקור המדויק של הצילום עוד לא תועד.",
+       "pinned": true
+      }
+     ]
     }
    ]
   },
