@@ -2883,6 +2883,396 @@ window.RESEARCH = {
    ]
   },
   {
+   "n": 3,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-palmach-fighters-1945",
+     "label": "לוחמי הפלמ\"ח וההגנה, 1945: פנים ולבוש",
+     "cards": [
+      "assets/characters/commander-1945/",
+      "assets/characters/teacher-fighter-1945/"
+     ],
+     "topic": "לוחמי הפלמ\"ח וההגנה, 1945: פנים ולבוש",
+     "summary": "לפלמ\"ח לא היו מדים אחידים. הלוחמים לבשו חולצות חאקי פתוחות עם שרוולים מקופלים, חגורת עור ומכנסי עבודה, בלי דרגות.",
+     "notes": {},
+     "avoid": [
+      "מדים אחידים, דרגות וסמלים",
+      "כומתות וקסדות מ-1948"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "כיתה בפלמ\"ח",
+       "url": "https://commons.wikimedia.org/wiki/File:ZalmanPalmachKPP.jpg"
+      },
+      {
+       "n": 2,
+       "title": "חוליה מפלוגת הסער המיוחדת של ההגנה",
+       "url": "https://commons.wikimedia.org/wiki/File:Hagana_special_attack_squad.jpg"
+      },
+      {
+       "n": 3,
+       "title": "מפקדים בפלמ\"ח",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945_-_-131623.jpg"
+      },
+      {
+       "n": 4,
+       "title": "אורי טהון (במרכז) בסיור בגליל",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A9%D7%97%D7%A8_%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA_-_%D7%A1%D7%99%D7%95%D7%A8_%D7%91%D7%92%D7%9C%D7%99%D7%9C_-_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%90%D7%95%D7%A8%D7%99_%D7%98%D7%94%D7%95%D7%9F_-_%D7%A1%D7%99%D7%95%D7%A8_%D7%91%D7%92%D7%9C%D7%99%D7%9C_%D7%91-1945_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%90-148653.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S3-A01",
+       "label": "A1",
+       "src": "research/station-03/a-palmach-fighters-1945/01_palmach-squad_1945.jpg",
+       "title": "כיתה בפלמ\"ח",
+       "shows": "לוחמים צעירים בחולצות חאקי פתוחות, מכנסיים קצרים או ארוכים וכובעי בד. אין שניים שלבושים אותו דבר",
+       "date": "1945",
+       "place": "ארץ ישראל",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:ZalmanPalmachKPP.jpg",
+       "use": "פנים, גוף ולבוש של הלוחמים",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-A02",
+       "label": "A2",
+       "src": "research/station-03/a-palmach-fighters-1945/02_hagana-assault-squad_undated.jpg",
+       "title": "חוליה מפלוגת הסער המיוחדת של ההגנה",
+       "shows": "גברים בחולצות עם שני כיסי חזה ושרוולים מקופלים. בשורה הקדמית גברים מבוגרים יותר, אחד מהם עם שפם",
+       "date": "התאריך לא ידוע",
+       "place": "ארץ ישראל",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Hagana_special_attack_squad.jpg",
+       "use": "הפנים, השפם והבגדים של הלוחם שנכנס כמורה",
+       "caveat": "יחידה של ההגנה, לא של הפלמ\"ח",
+       "pinned": true
+      },
+      {
+       "id": "S3-A03",
+       "label": "A3",
+       "src": "research/station-03/a-palmach-fighters-1945/03_palmach-commanders_dafna_1945.jpg",
+       "title": "מפקדים בפלמ\"ח",
+       "shows": "מפקדים יושבים, חלקם עם משקפיים, בחולצות חאקי פשוטות",
+       "date": "1945",
+       "place": "קיבוץ דפנה",
+       "credit": "Wikimedia Commons · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945_-_-131623.jpg",
+       "use": "הפנים והנוכחות של המפקד",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-A04",
+       "label": "A4",
+       "src": "research/station-03/a-palmach-fighters-1945/04_uri-tahon-galilee_1945.jpg",
+       "title": "אורי טהון (במרכז) בסיור בגליל",
+       "shows": "האיש במרכז: חולצת חאקי עם כיס, חגורה ומכנסיים כהים, בלי דרגה",
+       "date": "1945",
+       "place": "הגליל",
+       "credit": "Wikimedia Commons · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A9%D7%97%D7%A8_%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA_-_%D7%A1%D7%99%D7%95%D7%A8_%D7%91%D7%92%D7%9C%D7%99%D7%9C_-_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%90%D7%95%D7%A8%D7%99_%D7%98%D7%94%D7%95%D7%9F_-_%D7%A1%D7%99%D7%95%D7%A8_%D7%91%D7%92%D7%9C%D7%99%D7%9C_%D7%91-1945_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%90-148653.jpg",
+       "use": "הבגדים של המפקד",
+       "caveat": "",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "key": "b-palyam-beach-1945",
+     "label": "אנשי הפלי\"ם והלוחמים בחוף, 1945–1947",
+     "cards": [
+      "assets/characters/palyam-1945/",
+      "assets/characters/beach-fighter-1945/"
+     ],
+     "topic": "אנשי הפלי\"ם והלוחמים בחוף, 1945–1947",
+     "summary": "על הסיפון לבשו חולצות עבודה פתוחות ומכנסיים מוכתמים. מלווי האוניות לא לבשו מדים.",
+     "notes": {},
+     "avoid": [
+      "מדי צי או כובעי מלחים רשמיים",
+      "בגדים נקיים ומגוהצים"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "אנשי הפלי\"ם",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach17433.jpg"
+      },
+      {
+       "n": 2,
+       "title": "קורס מפקדי סירות של הפלי\"ם",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach12981.jpg"
+      },
+      {
+       "n": 3,
+       "title": "אנשי הפלי\"ם על סיפון \"עתיד\"",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach17409.jpg"
+      },
+      {
+       "n": 4,
+       "title": "קבוצת צעירים בהכשרה",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945_-_-131795.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S3-B01",
+       "label": "B1",
+       "src": "research/station-03/b-palyam-beach-1945/01_palyam-men_1947.jpg",
+       "title": "אנשי הפלי\"ם",
+       "shows": "שלושה צעירים בסוודרים ובז'קט בהיר",
+       "date": "1947",
+       "place": "לא ידוע",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach17433.jpg",
+       "use": "הפנים של לוחם הפלי\"ם",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-B02",
+       "label": "B2",
+       "src": "research/station-03/b-palyam-beach-1945/02_palyam-boat-course_1945.jpg",
+       "title": "קורס מפקדי סירות של הפלי\"ם",
+       "shows": "שני גברים בסירה: כובע, חולצה מקופלת ומכנסי עבודה",
+       "date": "1945",
+       "place": "ארץ ישראל",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach12981.jpg",
+       "use": "לבוש בסירה בשנת הסצנה",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-B03",
+       "label": "B3",
+       "src": "research/station-03/b-palyam-beach-1945/03_palyam-on-deck-atid_1946.jpg",
+       "title": "אנשי הפלי\"ם על סיפון \"עתיד\"",
+       "shows": "חולצות עבודה פתוחות ומכנסיים בהירים עם כתמי שמן, חבלים וחביות מאחור",
+       "date": "1946",
+       "place": "על סיפון האונייה \"עתיד\"",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach17409.jpg",
+       "use": "הבגדים של לוחם הפלי\"ם",
+       "caveat": "לא לקחת את כלי הנגינה",
+       "pinned": true
+      },
+      {
+       "id": "S3-B04",
+       "label": "B4",
+       "src": "research/station-03/b-palyam-beach-1945/04_palmach-group_dafna_1945.jpg",
+       "title": "קבוצת צעירים בהכשרה",
+       "shows": "בחורים ובחורות בחולצות פתוחות, חלקם בהירי שיער",
+       "date": "1945",
+       "place": "קיבוץ דפנה",
+       "credit": "Wikimedia Commons · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945_-_-131795.jpg",
+       "use": "הפנים של הלוחם בחוף",
+       "caveat": "",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "C",
+     "key": "c-refugees-1945",
+     "label": "העולים והניצולים, 1945: לבוש",
+     "cards": [
+      "assets/characters/brother-1945/",
+      "assets/characters/sister-1945/"
+     ],
+     "topic": "העולים והניצולים, 1945: לבוש",
+     "summary": "ניצולים הגיעו עם מעט מאוד: חולצה מקומטת, מכנסיים גדולים מדי, מזוודה או צרור.",
+     "notes": {},
+     "avoid": [
+      "בגדים חדשים ונקיים",
+      "בגדי אסירים מפוספסים"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "ניצולים צעירים מגיעים לעתלית",
+       "url": "https://commons.wikimedia.org/wiki/File:Atlit_camp_1945.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S3-C01",
+       "label": "C1",
+       "src": "research/station-03/c-refugees-1945/01_young-survivors-arrive-atlit_1945.jpg",
+       "title": "ניצולים צעירים מגיעים לעתלית",
+       "shows": "הבחור עם המזוודה: חולצה דקה מקומטת עם שרוולים מקופלים ומכנסיים כהים רחבים",
+       "date": "15 ביולי 1945",
+       "place": "מחנה עתלית",
+       "credit": "זולטן קלוגר, לע\"מ · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:Atlit_camp_1945.jpg",
+       "use": "בגדי העולה של האח, והלבוש של העולים",
+       "caveat": "צולם ביום, כשלושה חודשים לפני הפריצה",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "D",
+     "key": "d-teachers-1945",
+     "label": "המורים: לבוש אזרחי מסודר, 1945–1947",
+     "cards": [
+      "assets/characters/brother-1945/",
+      "assets/characters/teacher-fighter-1945/"
+     ],
+     "topic": "המורים: לבוש אזרחי מסודר, 1945–1947",
+     "summary": "לאח וללוחם כשהם נכנסים לעתלית כמורים לעברית: חולצה בהירה נקייה, מכנסיים ארוכים עם קפל, אפודה סרוגה.",
+     "notes": {},
+     "avoid": [
+      "חאקי או כל פרט צבאי"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "אנשי הפלי\"ם במילנו",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach7216.jpg"
+      },
+      {
+       "n": 2,
+       "title": "אפודות סרוגות",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945._%D7%9E-131782.jpg"
+      },
+      {
+       "n": 3,
+       "title": "חברי הפלמ\"ח ביישוב",
+       "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_20679_The_Palmach.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S3-D01",
+       "label": "D1",
+       "src": "research/station-03/d-teachers-1945/01_palyam-men-milan_1947.jpg",
+       "title": "אנשי הפלי\"ם במילנו",
+       "shows": "צעירים בחולצות בהירות נקיות ובמכנסיים כהים עם קפל, נראים אזרחים לגמרי",
+       "date": "1947",
+       "place": "מילנו",
+       "credit": "Wikimedia Commons · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Palmach7216.jpg",
+       "use": "החולצה והמכנסיים של שני המורים",
+       "caveat": "לא לקחת את הרקע",
+       "pinned": true
+      },
+      {
+       "id": "S3-D02",
+       "label": "D2",
+       "src": "research/station-03/d-teachers-1945/02_knitted-vests_dafna_1945.jpg",
+       "title": "אפודות סרוגות",
+       "shows": "חמישה צעירים יושבים על גדר אבן, שלושה מהם באפודה סרוגה מעל חולצה",
+       "date": "1945",
+       "place": "קיבוץ דפנה",
+       "credit": "Wikimedia Commons · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_4_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8-%D7%94%D7%A2%D7%95%D7%91%D7%93_%D7%93%D7%A4%D7%A0%D7%94_1948_-_1945._%D7%9E-131782.jpg",
+       "use": "האפודה של האח כמורה",
+       "caveat": "לא לקחת את המכנסיים הקצרים",
+       "pinned": true
+      },
+      {
+       "id": "S3-D03",
+       "label": "D3",
+       "src": "research/station-03/d-teachers-1945/03_palmach-members-village_1945-47.jpg",
+       "title": "חברי הפלמ\"ח ביישוב",
+       "shows": "חולצות לבנות מגוהצות ושיער מסודר",
+       "date": "1945–1947",
+       "place": "ארץ ישראל",
+       "credit": "Wikimedia Commons · Public domain",
+       "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_20679_The_Palmach.jpg",
+       "use": "הופעה מסודרת, ותסרוקות של בנות",
+       "caveat": "",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "E",
+     "key": "e-weapons-1945",
+     "label": "נשק של המחתרות, 1945",
+     "cards": [
+      "assets/characters/palyam-1945/",
+      "assets/characters/beach-fighter-1945/"
+     ],
+     "topic": "נשק של המחתרות, 1945",
+     "summary": "סטן מארק 2 הבריטי היה נשק נפוץ במחתרות, ואקדחי וובלי היו קלים להסתרה. בעדות באתר הפלי\"ם מלווי אונייה משליכים לים את הנשק שלהם לפני שהבריטים עולים.",
+     "notes": {},
+     "avoid": [
+      "נשק מודרני",
+      "נשק גלוי על הסיפון, ליד העולים",
+      "נשק אצל האח והלוחם כשהם מורים: בתסריט משתלטים על הזקיף בידיים, בלי יריות"
+     ],
+     "sources": [
+      {
+       "n": 1,
+       "title": "סטן ליד דמות של לוחם ההגנה",
+       "url": "https://commons.wikimedia.org/wiki/File:Old-Gesher-253.jpg"
+      },
+      {
+       "n": 2,
+       "title": "סטן מארק 2 מקרוב",
+       "url": "https://commons.wikimedia.org/wiki/File:PMsten.JPG"
+      },
+      {
+       "n": 3,
+       "title": "אקדח וובלי וסטן של המחתרת",
+       "url": "https://commons.wikimedia.org/wiki/File:Beyt-gidi-387.jpg"
+      }
+     ],
+     "images": [
+      {
+       "id": "S3-E01",
+       "label": "E1",
+       "src": "research/station-03/e-weapons-1945/01_sten-hagana-display_old-gesher.jpg",
+       "title": "סטן ליד דמות של לוחם ההגנה",
+       "shows": "תצוגה: תת-מקלע סטן על הקיר ולידו צילום של לוחם",
+       "date": "תצוגה של היום",
+       "place": "גשר הישנה",
+       "credit": "Wikimedia Commons · Bukvoed · CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Old-Gesher-253.jpg",
+       "use": "דגם הנשק של הלוחם בחוף",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-E02",
+       "label": "E2",
+       "src": "research/station-03/e-weapons-1945/02_sten-mk2_close.jpg",
+       "title": "סטן מארק 2 מקרוב",
+       "shows": "גוף צינור, קת מתכת פתוחה ומחסנית שיוצאת הצידה, משמאל",
+       "date": "צילום של היום",
+       "place": "לא ידוע",
+       "credit": "Wikimedia Commons · Classiccardinal · CC BY-SA 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:PMsten.JPG",
+       "use": "הפרטים המדויקים של הנשק",
+       "caveat": "",
+       "pinned": true
+      },
+      {
+       "id": "S3-E03",
+       "label": "E3",
+       "src": "research/station-03/e-weapons-1945/03_webley-and-sten_beit-gidi.jpg",
+       "title": "אקדח וובלי וסטן של המחתרת",
+       "shows": "ארון תצוגה: אקדח וובלי בריטי משמאל למטה, מעליו סטן",
+       "date": "תצוגה של היום",
+       "place": "בית גידי, מוזיאון האצ\"ל, תל אביב",
+       "credit": "Wikimedia Commons · CC BY 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Beyt-gidi-387.jpg",
+       "use": "דגם האקדח של לוחם הפלי\"ם",
+       "caveat": "נשק של האצ\"ל, לא של הפלמ\"ח",
+       "pinned": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "n": 4,
    "parts": [
     {
@@ -3262,7 +3652,7 @@ window.RESEARCH = {
      "label": "אליהו בן 7: כיפה וכובע, 1948",
      "cards": [
       "assets/characters/eliyahu-7/",
-      "assets/characters/eliyahu-parents/"
+      "assets/characters/father-1948/"
      ],
      "topic": "תחנה 5 · B: מה אליהו בן 7 חובש על הראש, 1948",
      "summary": "ילדים וגברים ברובע היהודי בשנים 1925–1948. ההמלצה לאליהו: ביום חול כיפת בד שחורה, רכה וגדולה, שמכסה את כל קודקוד הראש. בשבת כובע שחור קטן עם שוליים עגולים, כמו של אבא בקטן. גם קסקט (כובע מצחייה מבד) מתאים, והוא נפוץ בצילומי הפינוי.",
