@@ -1,11 +1,13 @@
-/* people.js: תיוג הדמויות והחפצים בתסריט (רואים שומעים).
+/* people.js: תיוג הדמויות, המקומות והחפצים בתסריט (רואים שומעים).
  *
- * בעמודת "מה רואים", האזכור הראשון של כל דמות בכל שוט מקבל צבע (אחד לכולם) ותמונה עגולה קטנה, ולחיצה עליו פותחת כרטיס קצר בצד: מי זה, בן כמה, ומשפט או שניים.
+ * בעמודת "מה רואים", האזכור הראשון של כל דמות, מקום או חפץ בכל שוט מקבל צבע (אחד לכולם) ותמונה קטנה, ולחיצה עליו פותחת כרטיס קצר בצד: מי זה, בן כמה, ומשפט או שניים.
  * התיוג הוא בתצוגה בלבד. הטקסט ב-seehear.json לא משתנה, ובזמן עריכה של שוט אין תיוג, כך שלא נשמר ממנו כלום.
  *
- * המתג "דמויות וחפצים" בסרגל העליון (רק בעמוד הזה) מכבה את התיוג. הבחירה נשמרת בדפדפן.
+ * המתג "תיוגים" בסרגל העליון (רק בעמוד הזה) מכבה את התיוג. הבחירה נשמרת בדפדפן.
  *
- * דמות חדשה: הסקיל israel-people-tags בודק מה חסר. מוסיפים שורה ב-PEOPLE ושורה ב-RULES.
+ * הקישור אוטומטי: כל כרטיס בעמוד הדמויות והלוקיישנים שיש לו תמונה ושוטים (shots) מתויג לבד, לפי המילים שבשם שלו.
+ * הסקיל israel-people-tags משלים את מה ששם הכרטיס לא תופס: דמות או חפץ = שורה ב-PEOPLE ושורה ב-RULES, מקום = שורה ב-PLACES.
+ * מקום: השם, התמונות והטקסט נלקחים תמיד מהכרטיס. התמונה רחבה.
  * חפץ (ספר, אלבום): אותו דבר, עם item: 1. התמונה שלו מרובעת.
  * תמונה: קובץ ריבועי של הפנים, 280×280, ב-assets/characters/thumbs/<thumb>.jpg. כל עוד אין קובץ, מופיעה האות הראשונה.
  */
@@ -36,10 +38,10 @@
       en: ['Natan', '17 · Shklov, 1836', 'Shmuel\'s son. Leaves a good life and goes up to Jerusalem with his family. An ancestor of Grandpa Eliyahu.'] },
     shmuel: { thumb: 'shmuel', name: 'שמואל', when: 'אבא של נתן · שקלוב, 1836', who: 'תלמיד הגר״א. מחליט לעלות עם המשפחה לארץ ישראל.', imgs: ['shmuel/shmuel-closeup-2k.jpg', 'shmuel/shmuel-sheet-nobelt-4k.jpg'],
       en: ['Shmuel', 'Natan\'s father · Shklov, 1836', 'A disciple of the Vilna Gaon. Decides to take the family to the Land of Israel.'] },
-    brother: { thumb: 'brother-1945', name: 'האח', when: 'בן 20 · 1945', who: 'ניצול שואה שמגיע באונייה עם אחותו. נכנס לעתלית בתור מורה כדי להוציא אותה.', imgs: ['brother-1945/1b-brother-20-oleh-sheet-2k-v2.jpg', 'brother-1945/1c-brother-20-teacher-sheet-2k.jpg'],
-      en: ['The brother', '20 · 1945', 'A Holocaust survivor who arrives by ship with his sister. Enters Atlit as a teacher to get her out.'] },
-    sister: { thumb: 'sister-1945', name: 'האחות', when: 'בת 17 · 1945', who: 'האחות של העולה. הבריטים תופסים אותה בחוף, והיא כלואה בעתלית.', imgs: ['sister-1945/2-sister-17-sheet-2k-v2.jpg'],
-      en: ['The sister', '17 · 1945', 'The brother\'s sister. The British catch her on the beach, and she is held in Atlit.'] },
+    brother: { thumb: 'brother-1945', name: 'יעקב, האח', when: 'בן 20 · 1945', who: 'ניצול שואה שמגיע באונייה עם אחותו. נכנס לעתלית בתור מורה כדי להוציא אותה.', imgs: ['brother-1945/yaakov-oleh-sheet-2k.jpg', 'brother-1945/yaakov-teacher-sheet-2k.jpg'],
+      en: ['Yakov, the brother', '20 · 1945', 'A Holocaust survivor who arrives by ship with his sister. Enters Atlit as a teacher to get her out.'] },
+    sister: { thumb: 'sister-1945', name: 'חנה, האחות', when: 'בת 17 · 1945', who: 'האחות של יעקב. הבריטים תופסים אותה בחוף, והיא כלואה בעתלית.', imgs: ['sister-1945/2-sister-17-sheet-2k-v2.jpg'],
+      en: ['Hannah, the sister', '17 · 1945', 'The brother\'s sister. The British catch her on the beach, and she is held in Atlit.'] },
     commander: { thumb: 'commander-1945', name: 'המפקד', when: 'פלמ״ח · 1945', who: 'המפקד הבכיר, שמציג את תוכנית הפריצה לעתלית.', imgs: ['commander-1945/3-commander-sheet-2k.jpg'],
       en: ['The commander', 'Palmach · 1945', 'The senior commander, who presents the plan to break into Atlit.'] },
     teacherFighter: { thumb: 'teacher-fighter-1945', name: 'הלוחם שנכנס כמורה', when: 'בן 35 עד 40 · 1945', who: 'לוחם פלמ״ח שנכנס לעתלית עם האח, בתור מורה לעברית.', imgs: ['teacher-fighter-1945/4b-fighter-36-teacher-sheet-2k.jpg', 'teacher-fighter-1945/4-fighter-36-sheet-2k-v3.jpg'],
@@ -48,7 +50,7 @@
       en: ['The Palyam fighter', 'On deck · 1945', 'Escorts the immigrants on the ship and gets them ready to land.'] },
     beachFighter: { thumb: 'beach-fighter-1945', name: 'הלוחם בחוף', when: 'החוף · 1945', who: 'מחכה לעולים בחוף, ומושיט יד לניצול שיורד מהסירה.', imgs: ['beach-fighter-1945/6-beach-fighter-sheet-2k-v3.jpg', 'beach-fighter-1945/6b-beach-fighter-sten-2k.jpg'],
       en: ['The fighter on the beach', 'The beach · 1945', 'Waits for the immigrants on the beach, and gives a hand to the survivor getting off the boat.'] },
-    survivor: { thumb: 'survivor-1945', name: 'ניצול השואה', when: 'החוף · 1945', who: 'הזקן שיורד מהסירה הראשונה, עם מספר מקועקע על הזרוע.', imgs: ['survivor-1945/7-survivor-sheet-2k.jpg'],
+    survivor: { thumb: 'survivor-1945', name: 'ניצול השואה', when: 'החוף · 1945', who: 'הזקן שיורד מהסירה הראשונה, עם מספר מקועקע על הזרוע.', imgs: ['survivor-1945/survivor-sheet-2k-v2.jpg'],
       en: ['The Holocaust survivor', 'The beach · 1945', 'The old man who gets off the first boat, with a number tattooed on his arm.'] },
     benGurion: { thumb: 'ben-gurion', name: 'דוד בן-גוריון', when: 'בן 61 · 1948', who: 'מכריז על הקמת המדינה ב-14 במאי 1948, ונהיה ראש הממשלה הראשון.',
       en: ['David Ben-Gurion', '61 · 1948', 'Declares the state on May 14, 1948, and becomes the first prime minister.'] },
@@ -64,7 +66,11 @@
     familyBook: { item: 1, thumb: 'family-book', name: 'הספר המשפחתי', when: 'חומש תורה · עובר מדור לדור', who: 'חומש ישן עם כריכת עור כהה. עובר במשפחה מהבית של נתן ועד סבא אליהו, ובעמוד הראשון כל דור כותב את שמו.', imgs: ['assets/props/siddur/siddur-torah-closed-872-4k.jpg', 'assets/props/siddur/siddur-torah-sheet-873-4k.jpg'],
       en: ['The family book', 'A Torah volume · passed down the generations', 'An old book with a dark leather cover. It passes through the family from Natan\'s home to Grandpa Eliyahu, and each generation writes its name on the first page.'] },
     album: { item: 1, thumb: 'saba-album', name: 'האלבום של סבא', when: 'החדר של יונתן · היום', who: 'אלבום ישן עם כריכת עץ זית, ובו תמונות מהעלייה הראשונה: יפו, גדרה ובית הספר העברי.', imgs: ['research/station-02/n-first-aliyah-album/01_cover.jpg', 'research/station-02/n-first-aliyah-album/02_album-open.jpg', 'research/station-02/n-first-aliyah-album/03a_album-right-page-close.jpg', 'research/station-02/n-first-aliyah-album/03b_album-left-page-close.jpg'],
-      en: ['Grandpa\'s album', 'Yonatan\'s room · today', 'An old album with an olive-wood cover, with pictures from the First Aliyah: Jaffa, Gedera and the Hebrew school.'] }
+      en: ['Grandpa\'s album', 'Yonatan\'s room · today', 'An old album with an olive-wood cover, with pictures from the First Aliyah: Jaffa, Gedera and the Hebrew school.'] },
+    maapilimBoat: { item: 1, thumb: 'maapilim-boat', name: 'סירת המעפילים', when: '1945', who: 'סירת דייג ישנה מעץ, לפי ה"דלין". מביאה את המעפילים עד מול החוף.', imgs: ['assets/props/maapilim-boat/maapilim-boat-2k.jpg'],
+      en: ['The immigrants\' boat', '1945', 'An old wooden fishing boat, based on the "Dalin". It brings the immigrants close to the shore.'] },
+    rubberBoat: { item: 1, thumb: 'rubber-boat', name: 'סירת הגומי', when: '1945', who: 'סירה קטנה עם שני משוטים, שמורידה את האנשים לחוף. יש שתיים כאלה, ובכל אחת לוחם עם נשק.', imgs: ['assets/props/rubber-boat/rubber-boat-2k.jpg'],
+      en: ['The rubber boat', '1945', 'A small boat with two oars that takes the people to the beach. There are two of them, each with an armed fighter.'] }
   };
   /* [פרקים או uid של שוטים (ריק = כל הסרט), הדמות, שמות בעברית, שמות באנגלית]. כשאותה מילה מופיעה פעמיים, הכלל האחרון קובע */
   var RULES = [
@@ -75,11 +81,12 @@
     ['', 'shmuel', 'שמואל', 'Shmuel'],
     ['2', 'shmuel', 'אבא שלו|אבא', 'his father|father|Dad'],
     ['', 'benGurion', 'בן-גוריון', 'Ben-Gurion'],
-    ['3 4', 'brother', 'אח|נער', 'brother'],
-    ['3 4', 'sister', 'אחות|אחותו|אחותי', 'sister'],
-    ['3.2 3.3', 'palyam', 'לוחם פלי"ם|לוחם הפלי"ם|לוחם', 'Palyam fighter|fighter'],
+    ['3 4', 'brother', 'יעקב|אח|נער', 'Yakov|brother'],
+    ['3 4', 'sister', 'חנה|אחות|אחותו|אחותי', 'sister|Hannah'],
+    ['3.2', 'palyam', 'לוחם', 'fighter'],
+    ['3.2 3.4', 'palyam', 'לוחם פלי"ם|לוחם הפלי"ם', 'Palyam fighter'],
     ['3.5', 'beachFighter', 'חייל', 'soldier'],
-    ['3.5', 'survivor', 'זקן', 'old man'],
+    ['3.4 3.5', 'survivor', 'זקן', 'old man'],
     ['3', 'commander', 'מפקד הבכיר|מפקד', 'senior commander|commander'],
     ['4', 'teacherFighter', 'לוחם', 'fighter'],
     ['מ4 מ5 מ6 מ8 9', 'zohara83', 'סבתא זוהרה|זוהרה|סבתא', 'Grandma Zohara|Zohara|Grandma'],
@@ -95,51 +102,155 @@
     ['6 7', 'zohara18', 'זוהרה', 'Zohara'],
     ['', 'familyBook', 'ספר המשפחתי', 'family book'],
     ['5 מ5', 'familyBook', 'ספר', 'book'],
-    ['מ2', 'album', 'אלבום', 'album']
+    ['מ2', 'album', 'אלבום', 'album'],
+    ['3', 'maapilimBoat', 'סירת המעפילים', 'immigrants\' boat|immigrant boat|refugee boat'],
+    ['3', 'rubberBoat', 'סירות גומי|סירת גומי|סירות הגומי|סירת הגומי', 'rubber boats|rubber boat|rubber dinghies|rubber dinghy|inflatable boats'],
+    ['3.5 3.6 3.7', 'rubberBoat', 'סירה', 'boat']
   ];
+  /* מקומות: [פרקים או uid של שוטים, התיקייה של הכרטיס, מילים בעברית, מילים באנגלית, חלק משם הקובץ של התמונה שמתאימה לשוט, שם אחר לתיוג הזה, השם באנגלית].
+   * כשאין בכרטיס תמונה כזאת, השורה מחכה ולא מתייגת. כשאותה מילה מופיעה פעמיים, האחרון קובע */
+  var PLACES = [
+    ['0 מ1 מ2 מ3 מ4.1 מ6 מ8', '00-frame/bedroom', 'חדר', 'bedroom|room'],
+    ['1', '01-jerusalem-ages/second-temple', 'ירושלים|הר הבית|שער החומה|רחוב אבן', 'Jerusalem|Temple Mount|gate in the wall|stone street'],
+    ['1.3', '01-jerusalem-ages/second-temple', 'רחוב אבן', 'stone street', 'market-street'],
+    ['1.5', '01-jerusalem-ages/second-temple', 'הר הבית', 'Temple Mount', 'temple-corner'],
+    ['1.6', '01-jerusalem-ages/second-temple', 'הר הבית', 'Temple Mount', 'temple-burning'],
+    ['1.7', '01-jerusalem-ages/second-temple', 'שער החומה', 'gate in the wall', 'exile-gate'],
+    ['2', '02-natan/shklov-town', 'שקלוב', 'Shklov'],
+    ['2.2', '02-natan/shklov-town', 'רחוב', 'street'],
+    ['2.3 2.7', '02-natan/shklov-home', 'בית', 'house'],
+    ['2.5', '02-natan/shklov-home', 'חדר', 'room'],
+    ['2.j8 2.j9 2.j10', '02-natan/jerusalem-1837', 'שער יפו|ירושלים', 'Jaffa Gate|Jerusalem'],
+    ['2.j11', '02-natan/hurva-1864', 'חורבה', 'Hurva', 'ruin'],
+    ['2.j13 5.2 5.3', '02-natan/hurva-1864', 'כיפת החורבה|חורבה', 'dome of the Hurva|Hurva', '1864'],
+    ['3', '03-maapilim/beach', 'חולות|דיונות|דיונה', 'dunes|dune'],
+    ['3.5', '03-maapilim/beach', 'חוף', 'beach|shore'],
+    ['3', '03-aliyot/kibbutz-hut-1945', 'צריף', 'hut|cabin|shack', 'hut-exterior'],
+    ['3.7a', '03-aliyot/kibbutz-hut-1945', 'מחנה', 'tent camp|camp', 'camp-aerial'],
+    ['3.8b', '03-aliyot/kibbutz-hut-1945', 'צריף', 'hut|cabin|shack', 'hut-door-window'],
+    ['3.8', '03-aliyot/kibbutz-hut-1945', 'פנים', 'inside', 'hut-interior'],
+    ['3.8', '03-aliyot/kibbutz-hut-1945', 'מפה גדולה', 'large map|big map', 'atlit-map', 'מפת מחנה עתלית', 'Map of the Atlit camp'],
+    ['4', '04-atlit/camp-1945', 'מחנה עתלית|מחנה|עתלית', 'Atlit detention camp|Atlit camp|Atlit|camp'],
+    ['4.1', '04-atlit/camp-1945', 'מחנה עתלית|מחנה|עתלית', 'Atlit detention camp|Atlit camp|Atlit|camp', 'gate'],
+    ['4.2', '04-atlit/camp-1945', 'צריפים', 'barracks|huts'],
+    ['4.3', '04-atlit/camp-1945', 'צריף', 'barracks|barrack|hut', 'classroom'],
+    ['4.j5', '04-atlit/camp-1945', 'גדר', 'fence', 'fence'],
+    ['מ4.2', 'seder/dining-room', 'ליל הסדר', 'Seder night'],
+    ['מ4.3', 'seder/dining-room', 'שולחן', 'table'],
+    ['מ5', 'seder/dining-room', 'שולחן הסדר', 'Seder table'],
+    ['5.2', '05-independence/quarter-home', 'שולחן שישי', 'Friday-night table|Friday table'],
+    ['5.3', '05-independence/quarter-home', 'חלון', 'window'],
+    ['5.4', '05-independence/quarter-home', 'בית', 'home'],
+    ['5.5', '05-independence/quarter-ruin', 'חורבה ההרוסה|חורבה', 'ruined Hurva|Hurva']
+  ];
+  /* כרטיסים שנשארו בעמוד אבל אינם בתסריט הנוכחי. אם אחד מהם חוזר לתסריט, מוחקים אותו מכאן */
+  var NOT_IN_SCRIPT = ['natan-46', 'natan-73', 'sheindel-18', 'sheindel-42', 'sheindel'];
 
-  var EN = !!(window.I18N && window.I18N.en), COLLECT = /[?&]i18n=collect\b/.test(location.search);
+  /* ---------- קישור אוטומטי מהכרטיסים שבעמוד הדמויות והלוקיישנים ---------- */
+  var AUTO = []; /* [שוטים לפי המספר בטבלה, מזהה, מילים בעברית, מילים באנגלית] */
+  var LOC = 'assets/locations/', SMALL = /^(של|עם|על|את|לא|the|of|and|a|in|at)$/i;
+  function has(scope, a, b) { var s = scope.split(' '); return s.indexOf(a) >= 0 || s.indexOf(b) >= 0; }
+  function key(c) { return (c.path || c.name).replace(LOC, '').replace(/\/$/, ''); }
+  function words(name) { /* "מחנה עתלית, 1945" => מחנה עתלית | מחנה | עתלית */
+    var out = [];
+    String(name).split(/[:,·()–]| - /).forEach(function (part) {
+      part = part.replace(/\d+/g, '').replace(/\s+/g, ' ').trim(); if (!part) return;
+      [part].concat(part.split(' ')).forEach(function (w) {
+        [w, w.replace(/^ו?ה(?=[א-ת]{3})/, '')].forEach(function (x) { if (x.length > 2 && !SMALL.test(x) && out.indexOf(x) < 0) out.push(x); });
+      });
+    });
+    return out.join('|');
+  }
+  function brief(t) { /* שני המשפטים הראשונים של הכרטיס */
+    var s = String(t || '').replace(/<[^>]+>/g, '').match(/[^.!?]+(?:[.!?]+(?=\s|$)|[.!?]+|$)/g) || [], out = '';
+    for (var i = 0; i < s.length && (i < 2 || out.length < 60) && (out + s[i]).length < 260; i++) out += s[i];
+    return (out || s[0] || '').trim();
+  }
+  function link(sections, tr) {
+    tr = tr || function (s) { return s; }; AUTO.length = 0;
+    (sections || []).forEach(function (sec) {
+      if (['cast', 'props', 'locations'].indexOf(sec.id) < 0) return;
+      (sec.cards || []).forEach(function (c) {
+        var id = key(c), last = id.split('/').pop(), ims = c.images || [], shots = c.shots || [];
+        if (!ims.length || NOT_IN_SCRIPT.indexOf(last) >= 0) return;
+        for (var k in PEOPLE) { /* כבר יש לו שורה ב-PEOPLE */
+          var p = PEOPLE[k]; if (p.card) continue;
+          if (p.name === c.name || p.thumb === last || (p.imgs || []).some(function (s) { return p.item ? ims.indexOf(s) >= 0 : s.split('/')[0] === last && sec.id === 'cast'; })) return;
+        }
+        var place = sec.id === 'locations', nm = tr(c.name);
+        PEOPLE[id] = { card: 1, item: sec.id !== 'cast' ? 1 : 0, place: place ? 1 : 0, name: c.name, when: place ? '' : (c.role || ''), who: brief(c.text), shots: c.script || shots.join(', '), imgs: ims,
+          en: [nm, place ? '' : tr(c.role || ''), brief(tr(c.text || ''))] };
+        if (shots.length) AUTO.push([shots.join(' '), id, words(c.name), nm === c.name ? '' : words(nm)]);
+      });
+    });
+  }
+  function lead(id, view) { return view ? ((PEOPLE[id].imgs || []).filter(function (s) { return s.split('/').pop().indexOf(view) >= 0; })[0] || '') : PEOPLE[id].imgs[0]; }
+  function thumbOf(id, img) { var p = PEOPLE[id]; return !p.card ? A + 'thumbs/' + p.thumb + '.jpg' : p.place ? LOC + 'thumbs/' + (id + '--' + img.split('/').pop().replace(/\.\w+$/, '')).replace(/\//g, '-') + '.jpg' : ''; }
+
+  var WEB = typeof window !== 'undefined', EN = WEB && !!(window.I18N && window.I18N.en), COLLECT = WEB && /[?&]i18n=collect\b/.test(location.search);
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function re(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
-  function info(id) { var p = PEOPLE[id]; return EN ? { name: p.en[0], when: p.en[1], who: p.en[2] } : p; }
+  function info(id, as) { var p = PEOPLE[id]; return EN ? { name: as ? as[1] : p.en[0], when: p.en[1], who: p.en[2] } : { name: as ? as[0] : p.name, when: p.when, who: p.who }; }
 
-  /* ---------- מי מוזכר: לפי הפרק והשוט ---------- */
+  /* ---------- מי מוזכר: לפי הפרק והשוט. מה שכתוב ב-RULES גובר על PLACES, ושניהם על הקישור האוטומטי ---------- */
   var cache = {};
-  function matcher(ch, uid) {
+  function matcher(ch, uid, sid) {
     var k = ch + '|' + uid; if (cache[k]) return cache[k];
     var he = {}, en = {};
-    RULES.forEach(function (r) {
-      var on = r[0] ? r[0].split(' ') : null; if (on && on.indexOf(ch) < 0 && on.indexOf(uid) < 0) return;
-      r[2].split('|').forEach(function (n) { if (n) he[n] = r[1]; });
-      r[3].split('|').forEach(function (n) { if (n) en[n.toLowerCase()] = r[1]; });
+    function put(r, img, as) {
+      var v = { id: r[1], img: img || '', as: as || null };
+      r[2].split('|').forEach(function (n) { if (n) he[n] = v; });
+      r[3].split('|').forEach(function (n) { if (n) en[n.toLowerCase()] = v; });
+    }
+    AUTO.forEach(function (r) { /* רק בשוט שאין לו שורה משלו ב-PLACES */
+      if (has(r[0], sid) && !PLACES.some(function (q) { return q[1] === r[1] && has(q[0], ch, uid); })) put(r, PEOPLE[r[1]].imgs[0]);
     });
+    PLACES.forEach(function (r) {
+      if (!has(r[0], ch, uid) || !PEOPLE[r[1]]) return;
+      var img = lead(r[1], r[4]); if (img) put(r, img, r[5] ? [r[5], r[6]] : null);
+    });
+    RULES.forEach(function (r) { if (!r[0] || has(r[0], ch, uid)) put(r); });
     function alt(o) { return Object.keys(o).sort(function (a, b) { return b.length - a.length; }).map(re).join('|'); }
-    /* בעברית אותיות השימוש הן חלק מהמילה המתויגת (לסבא, כשהמפקד) */
-    var rx = new RegExp('(^|[^\\u0590-\\u05FFA-Za-z])(?:([ושהלבמכ]{0,3})(' + alt(he) + ')(?![\\u0590-\\u05FF])|(' + alt(en) + ')(?![A-Za-z]))', 'gi');
+    /* בעברית אותיות השימוש הן חלק מהמילה המתויגת (לסבא, כשהמפקד). קודם המילה הארוכה: "מחנה" לפני מ+חנה */
+    var rx = new RegExp('(^|[^\\u0590-\\u05FFA-Za-z])(?:([ושהלבמכ]{0,3}?)(' + alt(he) + ')(?![\\u0590-\\u05FF])|(' + alt(en) + ')(?![A-Za-z]))', 'gi');
     return (cache[k] = { rx: rx, he: he, en: en });
   }
-  function tagNode(n, m, seen) {
-    var t = n.nodeValue, last = 0, out = null, x; m.rx.lastIndex = 0;
+  function find(t, m, seen) { /* כל התיוגים בטקסט. פעם אחת בשוט מספיקה */
+    var x, out = []; m.rx.lastIndex = 0;
     while ((x = m.rx.exec(t))) {
-      var id = x[3] ? m.he[x[3]] : m.en[x[4].toLowerCase()], start = x.index + x[1].length, end = m.rx.lastIndex;
-      if (!id || seen[id]) continue;
-      seen[id] = 1; /* פעם אחת בשוט מספיקה */
-      out = out || document.createDocumentFragment();
-      if (start > last) out.appendChild(document.createTextNode(t.slice(last, start)));
-      var s = document.createElement('span'), inf = info(id);
-      s.className = 'pt no-i18n' + (PEOPLE[id].item ? ' it' : ''); s.dataset.p = id; s.tabIndex = 0; s.setAttribute('role', 'button');
-      s.title = inf.name + ' · ' + inf.when;
-      var a = document.createElement('i'); a.className = 'pt-a'; a.dataset.l = inf.name.charAt(0); a.setAttribute('aria-hidden', 'true');
-      s.appendChild(a); s.appendChild(document.createTextNode(t.slice(start, end)));
-      out.appendChild(s); last = end;
+      var hit = x[3] ? m.he[x[3]] : m.en[x[4].toLowerCase()];
+      if (!hit || (x[3] === 'חנה' && /מ$/.test(x[2]))) continue; /* "מחנה" הוא לא מ+חנה */
+      var once = hit.id + (hit.as ? '|' + hit.as[0] : ''); if (seen[once]) continue;
+      seen[once] = 1; out.push({ start: x.index + x[1].length, end: m.rx.lastIndex, hit: hit });
     }
+    return out;
+  }
+  /* הבדיקה של הסקיל (check.js) רצה בלי דפדפן, עם אותם כללים בדיוק */
+  if (!WEB) { module.exports = { PEOPLE: PEOPLE, RULES: RULES, PLACES: PLACES, AUTO: AUTO, NOT_IN_SCRIPT: NOT_IN_SCRIPT, link: link, matcher: matcher, find: find, thumbOf: thumbOf, lead: lead, key: key }; return; }
+  /* global PROJECT */
+  if (typeof PROJECT !== 'undefined') link(PROJECT.elements.sections, EN ? window.I18N.tr : null);
+
+  function tagNode(n, m, seen) {
+    var t = n.nodeValue, last = 0, out = null;
+    find(t, m, seen).forEach(function (f) {
+      var hit = f.hit, id = hit.id;
+      out = out || document.createDocumentFragment();
+      if (f.start > last) out.appendChild(document.createTextNode(t.slice(last, f.start)));
+      var s = document.createElement('span'), inf = info(id, hit.as), p = PEOPLE[id];
+      s.className = 'pt no-i18n' + (p.item ? ' it' : '') + (p.place ? ' pl' : ''); s.dataset.p = id; s.tabIndex = 0; s.setAttribute('role', 'button');
+      if (p.card) { s.dataset.im = hit.img; if (hit.as) s.dataset.as = hit.as[EN ? 1 : 0]; picture(id, hit.img); }
+      s.title = inf.name + (inf.when ? ' · ' + inf.when : '');
+      var a = document.createElement('i'); a.className = 'pt-a'; a.dataset.l = inf.name.charAt(0); a.setAttribute('aria-hidden', 'true');
+      s.appendChild(a); s.appendChild(document.createTextNode(t.slice(f.start, f.end)));
+      out.appendChild(s); last = f.end;
+    });
     if (!out) return;
     if (last < t.length) out.appendChild(document.createTextNode(t.slice(last)));
     n.parentNode.replaceChild(out, n);
   }
   function tagAll(root) {
     [].forEach.call(root.querySelectorAll('tbody tr[data-id]'), function (tr) {
-      var ch = tr.closest('.ch').dataset.ch, m = matcher(ch, tr.dataset.uid);
+      var ch = tr.closest('.ch').dataset.ch, m = matcher(ch, tr.dataset.uid, tr.dataset.id);
       [].forEach.call(tr.querySelectorAll('td[data-k="see"]'), function (td) {
         if (td.isContentEditable || td.getAttribute('contenteditable') === 'true') return;
         var w = document.createTreeWalker(td, NodeFilter.SHOW_TEXT), list = [], seen = {}, n;
@@ -168,8 +279,8 @@
   /* ---------- המתג בסרגל העליון: רק ב"רואים שומעים" (body.wide) ---------- */
   var sw = document.createElement('button');
   sw.type = 'button'; sw.className = 'pt-sw no-i18n'; sw.setAttribute('role', 'switch'); sw.setAttribute('aria-checked', on);
-  sw.title = EN ? 'Show or hide the character and object tags in the script' : 'הצגה או הסתרה של תיוג הדמויות והחפצים בתסריט';
-  sw.innerHTML = '<span>' + (EN ? 'Characters & props' : 'דמויות וחפצים') + '</span><i aria-hidden="true"></i>';
+  sw.title = EN ? 'Show or hide the character, location and prop tags in the script' : 'הצגה או הסתרה של תיוג הדמויות, המקומות והחפצים בתסריט';
+  sw.innerHTML = '<span>' + (EN ? 'Tags' : 'תיוגים') + '</span><i aria-hidden="true"></i>';
   var bar = document.querySelector('header.bar .wrap'); if (bar && !COLLECT) bar.appendChild(sw);
   sw.addEventListener('click', function () {
     on = !on; sw.setAttribute('aria-checked', on); try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) {}
@@ -193,6 +304,7 @@
     '.pt:hover,.pt.on{background:color-mix(in srgb,var(--pc) 20%,#fff)}.pt:focus-visible{outline:2px solid var(--pc);outline-offset:1px}' +
     '.pt-a{display:inline-block;overflow:hidden;width:18px;height:18px;border-radius:50%;margin-inline-end:4px;vertical-align:middle;position:relative;top:-1px;background:var(--pc) center/cover no-repeat;color:#fff;font:600 10px/18px var(--f-body);text-align:center}' +
     '.pt-a::before{content:attr(data-l)}.pt.it,.pt.it .pt-a{border-radius:5px}.pcard.it .pt-a{border-radius:8px}' +
+    '.pt.pl .pt-a{width:30px}.pcard.pl .pt-a{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-bottom:10px}.pcard.pl .pc-top{display:block;padding:0}.pcard.pl .pc-x{z-index:1;top:18px;inset-inline-end:18px;background:rgba(255,255,255,.9)}' +
     '.pcard{position:absolute;z-index:15;box-sizing:border-box;background:#fff;border:1px solid var(--edge);border-top:3px solid var(--pc);border-radius:var(--r);box-shadow:0 10px 30px rgba(0,0,0,.14);padding:14px;font-size:14.5px;line-height:1.55}' +
     '.pcard[hidden]{display:none}.pcard .pc-top{display:flex;gap:12px;align-items:center;margin-bottom:8px;padding-inline-end:22px}' +
     '.pcard .pt-a{flex:0 0 auto;width:64px;height:64px;margin:0;top:0;font-size:26px;line-height:64px}.pcard a.pt-a{cursor:zoom-in}' +
@@ -201,12 +313,14 @@
     '.pcard.sheet{position:fixed;inset:auto 12px 66px;width:auto!important;max-width:420px;margin-inline:auto;z-index:60}';
   document.head.appendChild(css);
   var ready = {};
-  Object.keys(PEOPLE).forEach(function (id) {
-    if (PEOPLE[id].wait) return; /* עוד אין תמונה מאושרת */
-    var im = new Image(), src = A + 'thumbs/' + PEOPLE[id].thumb + '.jpg';
-    im.onload = function () { ready[id] = src; css.sheet.insertRule('[data-p="' + id + '"] .pt-a{background-image:url("' + src + '")}', css.sheet.cssRules.length); css.sheet.insertRule('[data-p="' + id + '"] .pt-a::before{content:none}', css.sheet.cssRules.length); };
-    im.src = src;
-  });
+  function picture(id, img) {
+    var k = id + '|' + (img || ''); if (ready[k]) return; ready[k] = 1;
+    var im = new Image(), sel = '[data-p="' + id + '"]' + (img ? '[data-im="' + img + '"]' : '') + ' .pt-a', big = PEOPLE[id].card && img;
+    im.onload = function () { css.sheet.insertRule(sel + '{background-image:url("' + im.src + '")}', css.sheet.cssRules.length); css.sheet.insertRule(sel + '::before{content:none}', css.sheet.cssRules.length); };
+    im.onerror = function () { if (big) { var b = big; big = ''; im.src = b; } }; /* עוד אין תמונה מוקטנת: התמונה המלאה */
+    im.src = thumbOf(id, img || '') || big;
+  }
+  Object.keys(PEOPLE).forEach(function (id) { if (!PEOPLE[id].wait && !PEOPLE[id].card) picture(id); });
 
   /* ---------- הכרטיס: בצד, מעל עמודת ההערות, בגובה השורה שקוראים ---------- */
   var card = document.createElement('aside'), from = null;
@@ -224,15 +338,17 @@
     card.style.top = (window.scrollY + Math.max(min, Math.min(tr.top - 14, max))) + 'px';
   }
   function openCard(tag) {
-    var id = tag.dataset.p, p = PEOPLE[id], f = info(id);
+    var id = tag.dataset.p, p = PEOPLE[id], f = info(id, tag.dataset.as ? [tag.dataset.as, tag.dataset.as] : null), im0 = tag.dataset.im;
     if (from === tag) { closeCard(); return; }
     closeCard(); from = tag; tag.classList.add('on');
-    var imgs = (p.imgs || []).map(function (s) { return p.item ? s : A + s; });
-    card.classList.toggle('it', !!p.item);
-    card.dataset.p = id; card.setAttribute('aria-label', f.name);
+    var imgs = (p.imgs || []).map(function (s) { return p.item || p.card ? s : A + s; }), when = esc(f.when);
+    if (im0) imgs = [im0].concat(imgs.filter(function (s) { return s !== im0; })); /* קודם התמונה שמתאימה לשוט */
+    if (p.place) when = (EN ? 'Location' : 'לוקיישן') + (p.shots ? ' · ' + (EN ? 'shots ' : 'שוטים ') + '<bdi dir="ltr">' + esc(p.shots) + '</bdi>' : '');
+    card.classList.toggle('it', !!p.item); card.classList.toggle('pl', !!p.place);
+    card.dataset.im = im0 || ''; card.dataset.p = id; card.setAttribute('aria-label', f.name);
     card.innerHTML = '<button type="button" class="pc-x" aria-label="' + (EN ? 'Close' : 'סגירה') + '">×</button><div class="pc-top">' +
       (imgs.length ? '<a class="pt-a" data-lb href="' + esc(imgs[0]) + '" data-l="' + esc(f.name.charAt(0)) + '" aria-label="' + (EN ? 'Large picture' : 'תמונה גדולה') + '"></a>' : '<span class="pt-a" data-l="' + esc(f.name.charAt(0)) + '"></span>') +
-      '<div><b>' + esc(f.name) + '</b><span class="pc-when">' + esc(f.when) + '</span></div></div><p>' + esc(f.who) + '</p>' +
+      '<div><b>' + esc(f.name) + '</b><span class="pc-when">' + when + '</span></div></div><p>' + esc(f.who) + '</p>' +
       (p.wait ? '<p class="pc-wait">' + (EN ? 'Picture not approved yet.' : 'עוד אין תמונה מאושרת.') + '</p>' : '') +
       imgs.slice(1).map(function (s) { return '<a data-lb href="' + esc(s) + '" hidden></a>'; }).join('');
     card.hidden = false; place(tag);
