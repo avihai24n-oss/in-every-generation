@@ -1,45 +1,23 @@
 {
- "syncedAt": "2026-12-23T12:05:43Z",
+ "syncedAt": "2026-12-28T16:41:03Z",
  "project": "הסיפור של ישראל",
  "projectId": "prj_9f39ecf9e31c",
- "count": 9,
- "open": 9,
+ "count": 6,
+ "open": 6,
  "fixed": 0,
  "lastSync": {
-  "at": "2026-12-23T12:05:43Z",
+  "at": "2026-12-28T16:41:03Z",
   "added": [],
   "removed": 0,
   "retired": [
-   "tkt_mxre8i8u9pgayp",
-   "tkt_mxre9pdd6q54vz",
-   "tkt_mxre8z7pqzkxbq"
-  ],
-  "changed": [
+   "tkt_mxx96cbc3xgc8p",
    "tkt_mxr8ozwtrby3uv",
-   "tkt_my020maijk14mv",
    "tkt_my020maicpmnf7"
   ],
+  "changed": [],
   "statusChanged": []
  },
  "tickets": [
-  {
-   "id": "tkt_mxx96cbc3xgc8p",
-   "take": "1.6_T03_romans-temple_happywan_720p_e58ecd20.mp4",
-   "shot": "1.6",
-   "takeNo": 3,
-   "text": "להחליף את השוט למשהו אחר הלקוח מעדיף אולי משהו של שבת ושלווה או נקודת מבט אחרת לחורבן צריך לברר איתו בשיחה בשלישי\n\nלקוח · סבב 2 · נושא 5\nאחרי השיחה: הרעיון נשאר, אבל השוט הרגיש למיכאל מאולץ וגם קולנועי מדי לסרט. לייצר שוט חדש: לצלם מגבוה יותר ולהראות את החורבן של כל העיר.",
-   "timeSec": null,
-   "author": "אביחי",
-   "date": "2026-12-21T12:30:23Z",
-   "status": "open",
-   "fixedAt": null,
-   "onTimeline": true,
-   "video": "tickets/takes/ast_270ba4d3325d.mp4",
-   "videoRemoved": false,
-   "poster": "tickets/tkt_mxx96cbc3xgc8p/poster-1000.jpg",
-   "durationSec": 7.06,
-   "images": []
-  },
   {
    "id": "tkt_my020mai7tanjo",
    "take": "1.6_T06_romans-shot1_happywan_1080p_640f1fd7.mp4",
@@ -127,29 +105,6 @@
    ]
   },
   {
-   "id": "tkt_mxr8ozwtrby3uv",
-   "take": "israel-637 2.4 Natan and Shmuel dialogue - Draft.mp4",
-   "shot": "2.4",
-   "takeNo": null,
-   "text": "הספר צריך להיות סגור כמו בסצנה החדשה + צריך להחליף לחומש\nליצור טייק חדש בלי the holy books\n\nלקוח · סבב 2 · נושא 2\nהמילים \"the holy books\" יורדות. לייצר את הטייק מחדש עם השורה החדשה: \"Dad… why are you packing?\".",
-   "timeSec": null,
-   "author": "אביחי",
-   "date": "2026-12-17T07:30:17Z",
-   "status": "open",
-   "fixedAt": null,
-   "onTimeline": true,
-   "video": "tickets/takes/ast_c19bf9590897.mp4",
-   "videoRemoved": false,
-   "poster": "tickets/tkt_mxr8ozwtrby3uv/poster-1000.jpg",
-   "durationSec": 10.03,
-   "images": [
-    {
-     "src": "tickets/tkt_mxr8ozwtrby3uv/1-tki_mxr8ozwdl0wbfu3j.jpg",
-     "name": "image.png"
-    }
-   ]
-  },
-  {
    "id": "tkt_my020maijk14mv",
    "take": "israel-638 2.5-2.6 Natan and Shmuel dialogue - Draft.mp4",
    "shot": "2.5",
@@ -165,24 +120,6 @@
    "videoRemoved": false,
    "poster": "tickets/tkt_my020maijk14mv/poster-1000.jpg",
    "durationSec": 19.03,
-   "images": []
-  },
-  {
-   "id": "tkt_my020maicpmnf7",
-   "take": "israel-640 2.6 Closed siddur insert - Draft.mp4",
-   "shot": "2.6",
-   "takeNo": null,
-   "text": "לקוח · סבב 2 · נושא 3\nבמקום סידור צריך להיות חומש תורה, סגור. מיכאל ביקש שיהיה כתוב עליו תורה. זה גם הספר שימשיך לכל הדורות",
-   "timeSec": null,
-   "author": "אביחי",
-   "date": "2026-12-23T11:33:17Z",
-   "status": "open",
-   "fixedAt": null,
-   "onTimeline": true,
-   "video": "tickets/takes/ast_47f6d472e8b2.mp4",
-   "videoRemoved": false,
-   "poster": "tickets/tkt_my020maicpmnf7/poster-1000.jpg",
-   "durationSec": 4.04,
    "images": []
   },
   {
