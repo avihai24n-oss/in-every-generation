@@ -86,7 +86,7 @@
     ['3.2', 'palyam', 'לוחם', 'fighter'],
     ['3.2 3.4', 'palyam', 'לוחם פלי"ם|לוחם הפלי"ם', 'Palyam fighter'],
     ['3.5', 'beachFighter', 'חייל', 'soldier'],
-    ['3.4 3.5', 'survivor', 'זקן', 'old man'],
+    ['3.4 3.5', 'survivor', 'זקן', 'old Holocaust survivor|old man'],
     ['3', 'commander', 'מפקד הבכיר|מפקד', 'senior commander|commander'],
     ['4', 'teacherFighter', 'לוחם', 'fighter'],
     ['מ4 מ5 מ6 מ8 9', 'zohara83', 'סבתא זוהרה|זוהרה|סבתא', 'Grandma Zohara|Zohara|Grandma'],
