@@ -11,9 +11,9 @@ name: Tickets sync
 
 on:
   workflow_dispatch:
-  # also by itself: every 30 minutes, 07:00-22:30 Israel time (05-20 UTC)
+  # also by itself: every 5 hours (02:00, 07:00, 12:00, 17:00, 22:00 Israel time)
   schedule:
-    - cron: '*/30 5-20 * * *'
+    - cron: '0 */5 * * *'
 
 # two presses never run together: the second waits for the first
 concurrency:
