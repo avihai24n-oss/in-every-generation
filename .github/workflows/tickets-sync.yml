@@ -1,0 +1,92 @@
+# Tickets sync: brings the review notes ("tickets") from the editor into the dashboard.
+#
+# Started by the "רענן" button in the dashboard's "טיקטים" tab (israel/tickets.js), or by hand
+# from the Actions tab. It runs tools/sync_tickets.py, which compares the editor with what the
+# dashboard has, and commits israel/tickets.json, israel/tickets/ and israel/tickets-status.json
+# only when something changed.
+#
+# Needs three repository secrets (Settings -> Secrets and variables -> Actions):
+#   OUR_EDITOR_API, OUR_EDITOR_CLIENT_ID, OUR_EDITOR_CLIENT_SECRET
+name: Tickets sync
+
+on:
+  workflow_dispatch:
+  # also by itself: every 30 minutes, 07:00-22:30 Israel time (05-20 UTC)
+  schedule:
+    - cron: '*/30 5-20 * * *'
+
+# two presses never run together: the second waits for the first
+concurrency:
+  group: tickets-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync tickets from the editor
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check the editor secrets
+        env:
+          OUR_EDITOR_API: ${{ secrets.OUR_EDITOR_API }}
+          OUR_EDITOR_CLIENT_ID: ${{ secrets.OUR_EDITOR_CLIENT_ID }}
+          OUR_EDITOR_CLIENT_SECRET: ${{ secrets.OUR_EDITOR_CLIENT_SECRET }}
+        run: |
+          missing=""
+          [ -n "$OUR_EDITOR_API" ] || missing="$missing OUR_EDITOR_API"
+          [ -n "$OUR_EDITOR_CLIENT_ID" ] || missing="$missing OUR_EDITOR_CLIENT_ID"
+          [ -n "$OUR_EDITOR_CLIENT_SECRET" ] || missing="$missing OUR_EDITOR_CLIENT_SECRET"
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secrets:$missing. Add them in Settings -> Secrets and variables -> Actions."
+            echo "### Tickets sync failed: missing repository secrets:$missing" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+      - name: Check out the site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+
+      - name: Compare with the editor and sync
+        env:
+          OUR_EDITOR_API: ${{ secrets.OUR_EDITOR_API }}
+          OUR_EDITOR_CLIENT_ID: ${{ secrets.OUR_EDITOR_CLIENT_ID }}
+          OUR_EDITOR_CLIENT_SECRET: ${{ secrets.OUR_EDITOR_CLIENT_SECRET }}
+        run: python3 -B tools/sync_tickets.py --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # only the tickets files, never anything else
+          for p in israel/tickets.json israel/tickets israel/tickets-status.json; do
+            if [ -e "$p" ] || git ls-files --error-unmatch "$p" >/dev/null 2>&1; then
+              git add -A -- "$p"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes: nothing to commit."
+            exit 0
+          fi
+          git commit -q -m "Tickets: sync from editor"
+          # someone may have pushed meanwhile: rebase on the latest main and try again
+          for attempt in 1 2 3; do
+            if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then
+              echo "Pushed."
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::Could not push the tickets to main."
+          exit 1
