@@ -1,21 +1,19 @@
 {
- "syncedAt": "2026-12-28T16:41:03Z",
+ "syncedAt": "2026-12-29T13:27:28Z",
  "project": "הסיפור של ישראל",
  "projectId": "prj_9f39ecf9e31c",
  "count": 6,
- "open": 6,
- "fixed": 0,
+ "open": 5,
+ "fixed": 1,
  "lastSync": {
-  "at": "2026-12-28T16:41:03Z",
+  "at": "2026-12-29T13:27:28Z",
   "added": [],
   "removed": 0,
-  "retired": [
-   "tkt_mxx96cbc3xgc8p",
-   "tkt_mxr8ozwtrby3uv",
-   "tkt_my020maicpmnf7"
-  ],
+  "retired": [],
   "changed": [],
-  "statusChanged": []
+  "statusChanged": [
+   "tkt_my020maijk14mv"
+  ]
  },
  "tickets": [
   {
@@ -113,11 +111,11 @@
    "timeSec": null,
    "author": "אביחי",
    "date": "2026-12-23T11:33:17Z",
-   "status": "open",
-   "fixedAt": null,
+   "status": "fixed",
+   "fixedAt": "2026-12-29T11:20:25Z",
    "onTimeline": true,
-   "video": "tickets/takes/ast_3eee97838cbe.mp4",
-   "videoRemoved": false,
+   "video": null,
+   "videoRemoved": true,
    "poster": "tickets/tkt_my020maijk14mv/poster-1000.jpg",
    "durationSec": 19.03,
    "images": []
