@@ -1,18 +1,20 @@
 {
- "syncedAt": "2026-12-29T13:27:28Z",
+ "syncedAt": "2026-12-29T21:47:55Z",
  "project": "הסיפור של ישראל",
  "projectId": "prj_9f39ecf9e31c",
- "count": 6,
- "open": 5,
- "fixed": 1,
+ "count": 5,
+ "open": 3,
+ "fixed": 2,
  "lastSync": {
-  "at": "2026-12-29T13:27:28Z",
+  "at": "2026-12-29T21:47:55Z",
   "added": [],
   "removed": 0,
-  "retired": [],
+  "retired": [
+   "tkt_mxr8n2ap4pirb6"
+  ],
   "changed": [],
   "statusChanged": [
-   "tkt_my020maijk14mv"
+   "tkt_my020maisw5h5b"
   ]
  },
  "tickets": [
@@ -43,8 +45,8 @@
    "timeSec": 7.0,
    "author": "אביחי",
    "date": "2026-12-23T11:33:17Z",
-   "status": "open",
-   "fixedAt": null,
+   "status": "fixed",
+   "fixedAt": "2026-12-29T15:52:35Z",
    "onTimeline": true,
    "video": "tickets/takes/ast_8ea18e34dee6.mp4",
    "videoRemoved": false,
@@ -72,33 +74,6 @@
     {
      "src": "tickets/tkt_mxx2qpc5piuszj/1-tki_mxx2qpbjddbrbyf3.jpg",
      "name": "743 00-01-41-24.jpg"
-    }
-   ]
-  },
-  {
-   "id": "tkt_mxr8n2ap4pirb6",
-   "take": "israel-529 0.1-0.2 סבא הולך וסוגר וילון - טיוטה 1.mp4",
-   "shot": "0.1",
-   "takeNo": null,
-   "text": "היד שלו נראת קצת מוזר איך שהיא אוחזת נראה קצת מוזר, לשקול לעשות שוב אם אתה מצליח.\nגם ראה תמונה 2 הוא אוחז בצורה אחרת",
-   "timeSec": 5.42,
-   "author": "אביחי",
-   "date": "2026-12-17T07:28:46Z",
-   "status": "open",
-   "fixedAt": null,
-   "onTimeline": true,
-   "video": "tickets/takes/ast_386437da1100.mp4",
-   "videoRemoved": false,
-   "poster": "tickets/tkt_mxr8n2ap4pirb6/poster-5420.jpg",
-   "durationSec": 8.03,
-   "images": [
-    {
-     "src": "tickets/tkt_mxr8n2ap4pirb6/1-tki_mxr8n2a99ddxs9gx.jpg",
-     "name": "israel-529 0.1-0.2 סבא הולך וסוגר וילון - טיוטה 1 00-00-05-12.jpg"
-    },
-    {
-     "src": "tickets/tkt_mxr8n2ap4pirb6/2-tki_mxr8n2ajrdf8sset.jpg",
-     "name": "image.png"
     }
    ]
   },
