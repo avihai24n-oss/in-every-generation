@@ -16,12 +16,14 @@
   var A = 'assets/characters/';
   /* name, when = גיל ותקופה, who = משפט או שניים; en = אותו דבר באנגלית; imgs = התמונות המלאות */
   var PEOPLE = {
-    eliyahu85: { thumb: 'eliyahu-85', name: 'סבא אליהו', when: 'בן 85 · היום', who: 'המספר של הסרט, סבא של יונתן. נולד ברובע היהודי, ורק בסוף מתגלה שהוא הילד מהסיפור.', imgs: ['eliyahu-85/eliyahu-85-closeup-448-4k.jpg', 'eliyahu-85/eliyahu-85-sheet-449-4k.jpg'],
-      en: ['Grandpa Eliyahu', '85 · today', 'The storyteller, Yonatan\'s grandfather. Born in the Jewish Quarter. Only at the end do we learn that he is the boy in the story.'] },
-    eliyahu7: { thumb: 'eliyahu-7', name: 'אליהו הילד', when: 'בן 7 · הרובע היהודי, 1948', who: 'סבא אליהו כשהיה ילד. אבא נלקח לשבי, והספר המשפחתי נשאר אצלו.', imgs: ['eliyahu-7/eliyahu-7-closeup-405-4k.jpg', 'eliyahu-7/eliyahu-7-sheet-414-4k.jpg'],
-      en: ['Eliyahu as a boy', '7 · the Jewish Quarter, 1948', 'Grandpa Eliyahu as a child. His father is taken captive, and the family book stays with him.'] },
-    eliyahu20: { thumb: 'eliyahu-20', name: 'אליהו הצעיר', when: 'בן 20 עד 26 · 1961–1967', who: 'סבא אליהו כחייל צנחן. מתחתן עם זוהרה ונלחם בששת הימים.', imgs: ['eliyahu-20/eliyahu-26-closeup-431-4k.jpg', 'eliyahu-20/eliyahu-26-sheet-432-4k.jpg'],
-      en: ['Young Eliyahu', '20 to 26 · 1961–1967', 'Grandpa Eliyahu as a paratrooper. Marries Zohara and fights in the Six-Day War.'] },
+    eliyahu85: { thumb: 'eliyahu-85', name: 'סבא אליהו', when: 'בן 88 · היום', who: 'המספר של הסרט, סבא של יונתן. נולד ברובע היהודי, ורק בסוף מתגלה שהוא הילד מהסיפור.', imgs: ['eliyahu-85/eliyahu-85-closeup-448-4k.jpg', 'eliyahu-85/eliyahu-85-sheet-449-4k.jpg'],
+      en: ['Grandpa Eliyahu', '88 · today', 'The storyteller, Yonatan\'s grandfather. Born in the Jewish Quarter. Only at the end do we learn that he is the boy in the story.'] },
+    eliyahu7: { thumb: 'eliyahu-7', name: 'אליהו הילד', when: 'בן 10 · הרובע היהודי, 1948', who: 'סבא אליהו כשהיה ילד. אבא נלקח לשבי, והספר המשפחתי נשאר אצלו.', imgs: ['eliyahu-7/eliyahu-7-closeup-405-4k.jpg', 'eliyahu-7/eliyahu-7-sheet-414-4k.jpg'],
+      en: ['Eliyahu as a boy', '10 · the Jewish Quarter, 1948', 'Grandpa Eliyahu as a child. His father is taken captive, and the family book stays with him.'] },
+    eliyahu18: { thumb: 'eliyahu-18', name: 'אליהו הצעיר', when: 'בן 18 · 1956', who: 'סבא אליהו כחייל צנחן, בדרך הביתה לירושלים. פוגש את זוהרה בתחנת האוטובוס.', imgs: ['eliyahu-18/eliyahu-18-paratrooper-closeup-2k.jpg'],
+      en: ['Young Eliyahu', '18 · 1956', 'Grandpa Eliyahu as a young paratrooper on his way home to Jerusalem. Meets Zohara at the bus station.'] },
+    eliyahu20: { thumb: 'eliyahu-20', name: 'אליהו בששת הימים', when: 'בן 29 · 1967', who: 'סבא אליהו כחייל צנחן. נלחם בששת הימים.', imgs: ['eliyahu-20/eliyahu-26-closeup-431-4k.jpg', 'eliyahu-20/eliyahu-26-sheet-432-4k.jpg'],
+      en: ['Eliyahu in 1967', '29 · 1967', 'Grandpa Eliyahu as a paratrooper. Fights in the Six-Day War.'] },
     yonatan: { thumb: 'yonatan', name: 'יונתן', when: 'בן 9 · היום', who: 'הנכד של סבא אליהו, הבן של יואב. השאלות שלו מניעות את הסיפור.', imgs: ['yonatan-9/yonatan-portrait.jpg', 'yonatan-9/yonatan-sheet.jpg'],
       en: ['Yonatan', '9 · today', 'Grandpa Eliyahu\'s grandson, Yoav\'s son. His questions move the story forward.'] },
     yonatanSister: { thumb: 'yonatan-sister', name: 'האחות של יונתן', when: 'בת 13 · היום', who: 'יושבת עם המשפחה בשולחן הסדר.', imgs: ['yonatan-sister-13/yonatan-sister-13-sheet-2k.jpg', 'yonatan-sister-13/yonatan-sister-13-portrait-2k.jpg'],
@@ -30,10 +32,10 @@
       en: ['Yoav, Yonatan\'s father', '51 · today', 'The son of Grandpa Eliyahu and Grandma Zohara.'] },
     yonatanMother: { thumb: 'yonatan-mother', name: 'אמא של יונתן', when: 'בת 43 · היום', who: 'אשתו של יואב.', imgs: ['yonatan-mother-43/yonatan-mother-43-sheet-2k.jpg', 'yonatan-mother-43/yonatan-mother-43-portrait-2k.jpg'],
       en: ['Yonatan\'s mother', '43 · today', 'Yoav\'s wife.'] },
-    zohara83: { thumb: 'zohara-83', name: 'סבתא זוהרה', when: 'בת 83 · היום', who: 'אשתו של סבא אליהו, סבתא של יונתן. הגיעה באונייה ממרוקו ב-1961.', imgs: ['zohara-83/zohara-83-sheet-2k.jpg'],
-      en: ['Grandma Zohara', '83 · today', 'Grandpa Eliyahu\'s wife, Yonatan\'s grandmother. Came by ship from Morocco in 1961.'] },
-    zohara18: { thumb: 'zohara-18', name: 'זוהרה הצעירה', when: 'בת 18 עד 24 · 1961–1967', who: 'מגיעה באונייה ממרוקו, ומתחתנת עם אליהו ב-1964.', imgs: ['zohara-18/zohara-18-closeup-4k.jpg', 'zohara-18/zohara-18-anchor-4k.jpg'],
-      en: ['Young Zohara', '18 to 24 · 1961–1967', 'Comes by ship from Morocco, and marries Eliyahu in 1964.'] },
+    zohara83: { thumb: 'zohara-83', name: 'סבתא זוהרה', when: 'בת 88 · היום', who: 'אשתו של סבא אליהו, סבתא של יונתן. הגיעה באונייה ממרוקו ב-1956.', imgs: ['zohara-83/zohara-83-sheet-2k.jpg'],
+      en: ['Grandma Zohara', '88 · today', 'Grandpa Eliyahu\'s wife, Yonatan\'s grandmother. Came by ship from Morocco in 1956.'] },
+    zohara18: { thumb: 'zohara-18', name: 'זוהרה הצעירה', when: 'בת 18 עד 29 · 1956–1967', who: 'מגיעה באונייה ממרוקו, ומתחתנת עם אליהו.', imgs: ['zohara-18/zohara-18-closeup-4k.jpg', 'zohara-18/zohara-18-anchor-4k.jpg'],
+      en: ['Young Zohara', '18 to 29 · 1956–1967', 'Comes by ship from Morocco, and marries Eliyahu.'] },
     natan: { thumb: 'natan', name: 'נתן', when: 'בן 17 · שקלוב, 1836', who: 'הבן של שמואל. עוזב חיים טובים ועולה עם המשפחה לירושלים. אב קדמון של סבא אליהו.', imgs: ['natan-17/natan-17-anchor-v3-nobelt-4k.jpg', 'natan-17/natan-17-sheet-nobelt-4k.jpg'],
       en: ['Natan', '17 · Shklov, 1836', 'Shmuel\'s son. Leaves a good life and goes up to Jerusalem with his family. An ancestor of Grandpa Eliyahu.'] },
     shmuel: { thumb: 'shmuel', name: 'שמואל', when: 'אבא של נתן · שקלוב, 1836', who: 'תלמיד הגר״א. מחליט לעלות עם המשפחה לארץ ישראל.', imgs: ['shmuel/shmuel-closeup-2k.jpg', 'shmuel/shmuel-sheet-nobelt-4k.jpg'],
@@ -70,7 +72,9 @@
     maapilimBoat: { item: 1, thumb: 'maapilim-boat', name: 'סירת המעפילים', when: '1945', who: 'סירת דייג ישנה מעץ, לפי ה"דלין". מביאה את המעפילים עד מול החוף.', imgs: ['assets/props/maapilim-boat/maapilim-boat-2k.jpg'],
       en: ['The immigrants\' boat', '1945', 'An old wooden fishing boat, based on the "Dalin". It brings the immigrants close to the shore.'] },
     rubberBoat: { item: 1, thumb: 'rubber-boat', name: 'סירת הגומי', when: '1945', who: 'סירה קטנה עם שני משוטים, שמורידה את האנשים לחוף. יש שתיים כאלה, ובכל אחת לוחם עם נשק.', imgs: ['assets/props/rubber-boat/rubber-boat-2k.jpg'],
-      en: ['The rubber boat', '1945', 'A small boat with two oars that takes the people to the beach. There are two of them, each with an armed fighter.'] }
+      en: ['The rubber boat', '1945', 'A small boat with two oars that takes the people to the beach. There are two of them, each with an armed fighter.'] },
+    olimBelongings: { item: 1, thumb: 'olim-belongings', name: 'מה העולים הביאו איתם', when: 'נמל חיפה · 1956', who: 'צרורות, שמיכות מגולגלות, שקים, סלי נצרים וסירים ברשת, לפי צילומים אמיתיים מהנמל. בלי מזוודות.', imgs: ['assets/props/olim-belongings/olim-belongings-2k.jpg', 'research/station-06/b-olim-belongings/01_mother-child-white-bundle_1951.jpg', 'research/station-06/b-olim-belongings/02_gangway-old-woman-bags_1948.jpg', 'research/station-06/b-olim-belongings/04_blanket-roll-and-bags_1948.jpg', 'research/station-06/b-olim-belongings/06_wicker-basket-demijohn_1948.jpg', 'research/station-06/b-olim-belongings/07_tied-sacks-close_1948.jpg'],
+      en: ['What the immigrants brought', 'Haifa port · 1956', 'Bundles, rolled blankets, sacks, wicker baskets and pots in a net, based on real photographs from the port. No suitcases.'] }
   };
   /* [פרקים או uid של שוטים (ריק = כל הסרט), הדמות, שמות בעברית, שמות באנגלית]. כשאותה מילה מופיעה פעמיים, הכלל האחרון קובע */
   var RULES = [
@@ -98,14 +102,16 @@
     ['5', 'mother48', 'אמא', 'mother'],
     ['5', 'sister48', 'אחות|אחותו', 'sister'],
     ['5', 'jordanian', 'חייל ירדני|חייל', 'Jordanian soldier|soldier'],
-    ['6 7', 'eliyahu20', 'אליהו', 'Eliyahu'],
+    ['6', 'eliyahu18', 'אליהו', 'Eliyahu'],
+    ['7', 'eliyahu20', 'אליהו', 'Eliyahu'],
     ['6 7', 'zohara18', 'זוהרה', 'Zohara'],
     ['', 'familyBook', 'ספר המשפחתי', 'family book'],
-    ['5 מ5', 'familyBook', 'ספר', 'book'],
+    ['5 מ5 6 מ6', 'familyBook', 'ספר', 'book'],
     ['מ2', 'album', 'אלבום', 'album'],
     ['3', 'maapilimBoat', 'סירת המעפילים', 'immigrants\' boat|immigrant boat|refugee boat'],
     ['3', 'rubberBoat', 'סירות גומי|סירת גומי|סירות הגומי|סירת הגומי', 'rubber boats|rubber boat|rubber dinghies|rubber dinghy|inflatable boats'],
-    ['3.5 3.6 3.7', 'rubberBoat', 'סירה', 'boat']
+    ['3.5 3.6 3.7', 'rubberBoat', 'סירה', 'boat'],
+    ['6', 'olimBelongings', 'צרורות|צרור|שקים|שק|חפצים', 'bundles|bundle|sacks|sack|belongings'],
   ];
   /* מקומות: [פרקים או uid של שוטים, התיקייה של הכרטיס, מילים בעברית, מילים באנגלית, חלק משם הקובץ של התמונה שמתאימה לשוט, שם אחר לתיוג הזה, השם באנגלית].
    * כשאין בכרטיס תמונה כזאת, השורה מחכה ולא מתייגת. כשאותה מילה מופיעה פעמיים, האחרון קובע */
@@ -137,7 +143,7 @@
     ['4.j5', '04-atlit/camp-1945', 'גדר', 'fence', 'fence'],
     ['מ4.2', 'seder/dining-room', 'ליל הסדר', 'Seder night'],
     ['מ4.3', 'seder/dining-room', 'שולחן', 'table'],
-    ['מ5', 'seder/dining-room', 'שולחן הסדר', 'Seder table'],
+    ['מ5 מ6', 'seder/dining-room', 'שולחן הסדר', 'Seder table'],
     ['5.2', '05-independence/quarter-home', 'שולחן שישי', 'Friday-night table|Friday table'],
     ['5.3', '05-independence/quarter-home', 'חלון', 'window'],
     ['5.4', '05-independence/quarter-home', 'בית', 'home'],

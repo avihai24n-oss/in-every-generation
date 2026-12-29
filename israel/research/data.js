@@ -3870,6 +3870,221 @@ window.RESEARCH = {
    ]
   },
   {
+   "n": 6,
+   "parts": [
+    {
+     "id": "A",
+     "key": "a-immigrant-ships-haifa",
+     "label": "עולים מגיעים באונייה: הירידה והרציף",
+     "cards": [
+      "assets/locations/06-waves/ship/",
+      "assets/characters/zohara-18/"
+     ],
+     "topic": "תחנה 6 · A: עולים מגיעים באונייה, הירידה והרציף",
+     "summary": "שלושה צילומים שאביחי בחר לסצנת הנמל בפרק 6, שבה זוהרה מגיעה ואליהו פוגש אותה. הם נותנים את כבש הירידה, הסיפון הצפוף והמשפחה על הרציף ליד האונייה. בשניים מהם רואים ברקע אדם בכובע מצחייה של מדים.",
+     "notes": {
+      "men_he": "בחורף חליפה או מעיל כהה, ברט או קסקט. בקיץ חולצה בהירה עם שרוול קצר.",
+      "women_he": "שמלות פרחוניות פשוטות ומטפחת קשורה בקיץ. בחורף מטפחת ראש, צעיף ומעיל.",
+      "children_he": "מעילים כהים עם כפתורים, כובעים, ונעליים סגורות."
+     },
+     "avoid": [
+      "לערבב קיץ וחורף: התמונה הראשונה בקיץ, והשלישית בחורף",
+      "הלבוש של תמונה 2, שנראה מוקדם יותר, לסצנה של 1961"
+     ],
+     "sources": [],
+     "images": [
+      {
+       "id": "S6-A01",
+       "label": "A1",
+       "src": "research/station-06/a-immigrant-ships-haifa/01_gangway-family-disembarking.jpg",
+       "title": "משפחה יורדת בכבש",
+       "shows": "אם במטפחת ובשמלה פרחונית, נערה שמחזיקה תינוק וילדים יורדים בכבש עץ. אדם בחליפה כהה מושיט להם יד מלמטה, ומהסיפון נוסעים מסתכלים.",
+       "date": "לא ידוע",
+       "place": "לא ידוע",
+       "credit": "אביחי שלח בצ׳אט, 28.12.2026. המקור והזכויות עוד לא נבדקו",
+       "url": "",
+       "use": "הירידה מהאונייה, והיד שמושטת לעזרה: הבסיס למפגש של אליהו וזוהרה",
+       "caveat": "רפרנס פנימי בלבד. צולם בקיץ.",
+       "pinned": true
+      },
+      {
+       "id": "S6-A02",
+       "label": "A2",
+       "src": "research/station-06/a-immigrant-ships-haifa/02_crowded-deck-immigrants.jpg",
+       "title": "סיפון מלא עולים",
+       "shows": "עשרות צעירים וצעירות צפופים ליד מעקה הסיפון ומסתכלים החוצה, ועוד אנשים בסיפון שמתחת.",
+       "date": "לא ידוע, נראה שנות ה-40",
+       "place": "לא ידוע",
+       "credit": "אביחי שלח בצ׳אט, 28.12.2026. המקור והזכויות עוד לא נבדקו",
+       "url": "",
+       "use": "הצפיפות וההתרגשות על הסיפון ברגע שרואים את הארץ",
+       "caveat": "רפרנס פנימי בלבד. הלבוש והאונייה נראים מוקדמים מ-1961: רק להרכב ולצפיפות.",
+       "pinned": true
+      },
+      {
+       "id": "S6-A03",
+       "label": "A3",
+       "src": "research/station-06/a-immigrant-ships-haifa/03_family-on-pier-ship.jpg",
+       "title": "משפחה על הרציף ליד האונייה",
+       "shows": "משפחה עומדת על הרציף במעילי חורף. מאחוריה אונייה לבנה גדולה עם סירות הצלה, מדרגות ירידה, ואדם בכובע מצחייה.",
+       "date": "לא ידוע, מתאים לתחילת שנות ה-60",
+       "place": "כנראה נמל חיפה",
+       "credit": "אביחי שלח בצ׳אט, 28.12.2026. המקור והזכויות עוד לא נבדקו",
+       "url": "",
+       "use": "הרפרנס הראשי לנמל ב-1961: האונייה, הרציף והלבוש החורפי",
+       "caveat": "רפרנס פנימי בלבד. ייתכן שזה הצילום מארכיון המדינה של משפחה מצפון אפריקה שהגיעה באונייה \"מולדת\" ב-1.12.1961 (D202-125). עוד לא אומת. הקובץ קטן.",
+       "pinned": true
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "key": "b-olim-belongings",
+     "label": "מה העולים הביאו איתם: צרורות, שקים וסלים",
+     "cards": [
+      "assets/props/olim-belongings/",
+      "assets/locations/06-waves/ship/"
+     ],
+     "topic": "תחנה 6 · B: מה העולים הביאו איתם",
+     "summary": "תשעה צילומים אמיתיים, 1948 עד 1955, של עולים והציוד שלהם. רוב הציוד הוא צרורות: סדין קשור, שמיכה מגולגלת בחבל, שקי בד ויוטה, סלי נצרים, בקבוק גדול מצופה נצרים, תיקי בד ורשתות. בחלק מהצילומים יש גם מזוודות, אבל הן המיעוט.",
+     "notes": {},
+     "avoid": [
+      "אונייה מלאה במזוודות תואמות: זה נראה כמו תיירים",
+      "ציוד נקי, חדש או צבעוני"
+     ],
+     "sources": [],
+     "images": [
+      {
+       "id": "S6-B01",
+       "label": "B1",
+       "src": "research/station-06/b-olim-belongings/01_mother-child-white-bundle_1951.jpg",
+       "title": "אמא, תינוקת וצרור לבן",
+       "shows": "אמא עולה יורדת לרציף עם תינוקת על יד אחת וצרור בד לבן קשור ביד השנייה. מאחוריה האונייה והכבש.",
+       "date": "25.6.1951",
+       "place": "נמל חיפה",
+       "credit": "בנו רותנברג, אוסף מיתר, הספרייה הלאומית / ויקישיתוף, CC BY 4.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Haifa_(997008136782705171).jpg",
+       "use": "הרפרנס הראשי: כל מה שיש לה נכנס לסדין קשור אחד",
+       "caveat": "חובה לתת קרדיט אם מפרסמים.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B02",
+       "label": "B2",
+       "src": "research/station-06/b-olim-belongings/02_gangway-old-woman-bags_1948.jpg",
+       "title": "יורדים בכבש עם צרורות",
+       "shows": "זקנה במטפחת ובמעיל יורדת עם שני תיקי בד ביד. מאחוריה אישה עם צרור קשור, וגבר עם בקבוק גדול בתוך קליעת נצרים.",
+       "date": "1948",
+       "place": "נמל חיפה",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:Ontschepen_van_emigranten_(oliem)_uit_Bulgarije_van_het_transportschip_Bulgaria_,_Bestanddeelnr_255-1142.jpg",
+       "use": "איך נושאים את הציוד בירידה: כמה דברים קטנים בכל יד",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B03",
+       "label": "B3",
+       "src": "research/station-06/b-olim-belongings/03_gangway-mother-demijohn_1948.jpg",
+       "title": "אמא עם שני ילדים ובקבוק נצרים",
+       "shows": "אישה בשמלה פרחונית ובמעיל יורדת עם ילדה ביד אחת ובקבוק גדול מצופה נצרים ביד השנייה.",
+       "date": "1948",
+       "place": "נמל חיפה",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:Ontschepen_van_emigranten_(oliem)_uit_Bulgarije_van_het_transportschip_Bulgaria_,_Bestanddeelnr_255-1141.jpg",
+       "use": "משפחה בירידה, וחפץ אחד שמחזיקים קרוב",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B04",
+       "label": "B4",
+       "src": "research/station-06/b-olim-belongings/04_blanket-roll-and-bags_1948.jpg",
+       "title": "שמיכה מגולגלת וקשורה, ותיקים",
+       "shows": "גבר יושב על הציוד שלו. לפניו גליל שמיכות קשור בחבל, תיק בד ושני תיקי קניות מלאים. מאחור יש גם מזוודות.",
+       "date": "1948",
+       "place": "נמל חיפה, אולם הקליטה",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:Emigranten_(oliem)_wachten_na_aankomst_in_Israel_zittend_op_hun_bagage_op_hun_r%E2%80%A6,_Bestanddeelnr_255-1156.jpg",
+       "use": "השמיכה המגולגלת והתיקים המלאים עד הסוף",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו. בתמונה יש גם מזוודות.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B05",
+       "label": "B5",
+       "src": "research/station-06/b-olim-belongings/05_family-sitting-on-luggage_1948.jpg",
+       "title": "יושבים על הציוד ומחכים",
+       "shows": "אישה ואמא עם ילדה יושבות על הציוד: תרמיל בד גדול, סל נצרים ושקי בד מסביב.",
+       "date": "1948",
+       "place": "נמל חיפה, אולם הקליטה",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:Emigranten_(oliem)_wachten_na_aankomst_in_Israel_zittend_op_hun_bagage_op_hun_r%E2%80%A6,_Bestanddeelnr_255-1154.jpg",
+       "use": "ערימת הציוד של משפחה אחת",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B06",
+       "label": "B6",
+       "src": "research/station-06/b-olim-belongings/06_wicker-basket-demijohn_1948.jpg",
+       "title": "סל נצרים גדול ובקבוק",
+       "shows": "משפחה על ספסל. לפניה סל נצרים ארוך עם בגד מקופל, בקבוק מצופה נצרים ותיק עור.",
+       "date": "1948",
+       "place": "נמל חיפה, אולם הקליטה",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:Emigranten_(oliem)_wachten_na_aankomst_in_Israel_zittend_op_hun_bagage_op_hun_r%E2%80%A6,_Bestanddeelnr_255-1155.jpg",
+       "use": "הצורה של הסל ושל הבקבוק מקרוב",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B07",
+       "label": "B7",
+       "src": "research/station-06/b-olim-belongings/07_tied-sacks-close_1948.jpg",
+       "title": "שקים קשורים בחבלים",
+       "shows": "ערימת שקי בד ויוטה תפורים וקשורים בחבלים. פועל במעיל לבן מרסס אותם ב-DDT, והעולים מסתכלים מהסיפון.",
+       "date": "1948",
+       "place": "נמל חיפה, הרציף",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:In_de_haven_van_Haifa_wordt_de_bagage_van_de_emigranten_(oliem)_van_boord_van_he,_Bestanddeelnr_255-1135.jpg",
+       "use": "המרקם של השקים והקשירה",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו. הריסוס הוא פרט אמיתי ורגיש: לא להכניס לסרט בלי החלטה.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B08",
+       "label": "B8",
+       "src": "research/station-06/b-olim-belongings/08_sacks-on-dock-carts_1948.jpg",
+       "title": "השקים על עגלות הרציף",
+       "shows": "שורת סבלים על הכבש מעבירה שקים מיד ליד אל עגלות שטוחות שטרקטור מושך.",
+       "date": "1948",
+       "place": "נמל חיפה, הרציף",
+       "credit": "וילם ואן דה פול, הארכיון הלאומי של הולנד / ויקישיתוף, CC0",
+       "url": "https://commons.wikimedia.org/wiki/File:In_de_haven_van_Haifa_wordt_de_bagage_van_de_emigranten_(oliem)_van_boord_van_he,_Bestanddeelnr_255-1134.jpg",
+       "use": "הרקע של הרציף: לאן הולך הציוד הכבד",
+       "caveat": "צולם ב-1948 ועולים מבולגריה, שמונה שנים לפני הסצנה: לחפצים ולדרך שבה נושאים אותם, לא ללבוש של עולים ממרוקו.",
+       "pinned": true
+      },
+      {
+       "id": "S6-B09",
+       "label": "B9",
+       "src": "research/station-06/b-olim-belongings/09_family-net-bundle-ofakim_1955.jpg",
+       "title": "משפחת עולים באופקים",
+       "shows": "משפחה חדשה באופקים. שני הבנים מחזיקים יחד צרור גדול ברשת, ועל הרצפה מזוודה אחת.",
+       "date": "1955",
+       "place": "אופקים",
+       "credit": "צלם לא ידוע, פיקיויקי ישראל / ויקישיתוף, נחלת הכלל",
+       "url": "https://commons.wikimedia.org/wiki/File:119955_ofakim_in_the_negev_PikiWiki_Israel.jpg",
+       "use": "הכי קרוב לשנת הסצנה (1956): צרור ברשת שנושאים בשניים",
+       "caveat": "לא בנמל. יש בתמונה גם מזוודה אחת. הקובץ קטן.",
+       "pinned": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "n": 7,
    "parts": [
     {
