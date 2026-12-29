@@ -223,6 +223,7 @@ window.I18N_EN = {
 "{0}, אחרי רעידת האדמה של {1}; צפת עצמה כמעט לא נראית": "{0}, after the earthquake of {1}; Safed itself is barely visible",
 "{0}, ערב. כאן הדודה מחכה לזוהרה.": "{0}, evening. This is where the aunt waits for Zohara.",
 "{0}, ערב. רחוב אבן בירושלים, פנס דולק והאוטובוס עומד בתחנה. כאן הדודה מחכה לזוהרה.": "{0}, evening. A stone street in Jerusalem with a streetlamp on and the bus waiting at the stop. This is where the aunt waits for Zohara.",
+"{0}, ערב. רחוב אבן בירושלים, פנס דולק ועמוד של תחנת אוטובוס. כאן הדודה מחכה לזוהרה.": "{0}, evening. A stone street in Jerusalem, a lit streetlamp and a bus-stop pole. This is where the aunt waits for Zohara.",
 "{0}, צנחן": "{0}, paratrooper",
 "{0}. אוטובוס \"אגד\" ירוק ושמנת, קו {1} לירושלים, ועמוד התחנה עם השלט. עוד חסרה תמונה של פנים האוטובוס, לשוט {2}.": "{0}. A green and cream \"Egged\" bus, line {1} to Jerusalem, and the bus-stop pole with its sign. We still need an image of the inside of the bus for shot {2}.",
 "{0}. בים, בין האיים היווניים: ספינת מפרש, המשפחה על הסיפון ברוח.": "{0}. At sea, among the Greek islands: a sailing ship, the family on deck in the wind.",
